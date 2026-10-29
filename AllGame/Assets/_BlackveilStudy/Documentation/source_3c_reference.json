@@ -1,0 +1,7755 @@
+{
+  "source": "D:\\BaiduNetdiskDownload\\Raiders.of.Blackveil.Build.24202833\\Raiders.of.Blackveil.Build.24202833\\RoB_Data\\resources.assets",
+  "unityVersion": "2022.3.62f3",
+  "sha256": "496a02612cd0e8ea56369bce4752be58c45847461c6f549bec6d7fbd91c51ebc",
+  "method": "UnityPy + managed-assembly TypeTreeGenerator; strict full-byte decoding",
+  "cameras": [
+    {
+      "pathId": 30494,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        27.00000762939453
+      ],
+      "rotation": [
+        0.40921521186828613,
+        0.34309709072113037,
+        -0.16950254142284393,
+        0.8283092379570007
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30495,
+      "objectPath": "Angelle/PlayerCameras_Angelle/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        27.00000762939453
+      ],
+      "rotation": [
+        0.40921521186828613,
+        0.34309709072113037,
+        -0.16950254142284393,
+        0.8283092379570007
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30496,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30497,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 30498,
+      "objectPath": "Blaze/PlayerCameras_Blaze/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30499,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30500,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/MainCamera/ParticleCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 1000.0,
+        "cullingMask": 526336
+      }
+    },
+    {
+      "pathId": 30501,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 30502,
+      "objectPath": "Foxley/PlayerCameras_Foxley/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 30503,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 30504,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 30505,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30506,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 30507,
+      "objectPath": "Angelle/PlayerCameras_Angelle/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 30508,
+      "objectPath": "Foxley/PlayerCameras_Foxley/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30509,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30510,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/MainCamera",
+      "type": "UnityEngine.Camera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "fieldOfView": 30.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 600.0,
+        "cullingMask": 4294967295
+      }
+    },
+    {
+      "pathId": 30511,
+      "objectPath": "Blaze/PlayerCameras_Blaze/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 30512,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/ShadowCam",
+      "type": "UnityEngine.Camera",
+      "position": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "rotation": [
+        0.6532815098762512,
+        0.27059805393218994,
+        -0.27059805393218994,
+        0.6532815098762512
+      ],
+      "values": {
+        "fieldOfView": 60.0,
+        "nearClip": 0.30000001192092896,
+        "farClip": 100.0,
+        "cullingMask": 159783936
+      }
+    },
+    {
+      "pathId": 50122,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 50216,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 50233,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 935.2841796875,
+            "y": -398.1452941894531,
+            "z": 595.293701171875
+          }
+        }
+      }
+    },
+    {
+      "pathId": 50467,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 50548,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 50557,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 18304
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 26259
+        }
+      },
+      "followTarget": {
+        "pathId": 18304,
+        "objectPath": "DevChampion/PlayerCameras_DevChampion",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 50568,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 27223
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 19103
+        }
+      },
+      "followTarget": {
+        "pathId": 27223,
+        "objectPath": "Blaze/PlayerCameras_Blaze",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 50603,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 50658,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 50684,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 365.9157409667969,
+            "y": 283.1372985839844,
+            "z": -657.337646484375
+          }
+        }
+      }
+    },
+    {
+      "pathId": 50711,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Ult_In/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 0,
+          "m_PathID": 48326
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 50717,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 50821,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 28166
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 19767
+        }
+      },
+      "followTarget": {
+        "pathId": 28166,
+        "objectPath": "Beatrice/PlayerCameras_Beatrice",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 50824,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 50837,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 50881,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 50915,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 51265,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 51362,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 51488,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 51526,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 51595,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 24288
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 22862
+        }
+      },
+      "followTarget": {
+        "pathId": 24288,
+        "objectPath": "Angelle/PlayerCameras_Angelle",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 51629,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 21923
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 29138
+        }
+      },
+      "followTarget": {
+        "pathId": 21923,
+        "objectPath": "Ironhorn/PlayerCameras_Ironhorn",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 51631,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 51637,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 51659,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 51660,
+      "objectPath": "Foxley/PlayerCameras_Foxley/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 51761,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 21513
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 29547
+        }
+      },
+      "followTarget": {
+        "pathId": 21513,
+        "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 51770,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 24002
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 22398
+        }
+      },
+      "followTarget": {
+        "pathId": 24002,
+        "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 51772,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 51775,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 51794,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Ult_In",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -18.700000762939453,
+        35.400001525878906,
+        -18.700000762939453
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 0,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 21923
+        },
+        "m_Lens": {
+          "FieldOfView": 24.250871658325195,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 1000.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 29026
+        }
+      },
+      "followTarget": {
+        "pathId": 21923,
+        "objectPath": "Ironhorn/PlayerCameras_Ironhorn",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 51806,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 21832
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 29448
+        }
+      },
+      "followTarget": {
+        "pathId": 21832,
+        "objectPath": "Foxley/PlayerCameras_Foxley",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 51859,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        27.00000762939453
+      ],
+      "rotation": [
+        0.40921521186828613,
+        0.34309709072113037,
+        -0.16950254142284393,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 482.0246276855469,
+            "y": -100.73983764648438,
+            "z": -783.9903564453125
+          }
+        }
+      }
+    },
+    {
+      "pathId": 51871,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 51897,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 51907,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 51969,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 51975,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 51989,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 52004,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 52023,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        27.00000762939453
+      ],
+      "rotation": [
+        0.40921521186828613,
+        0.34309709072113037,
+        -0.16950254142284393,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 482.0246276855469,
+            "y": -100.73983764648438,
+            "z": -783.9903564453125
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52037,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Ult_In/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 52073,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52110,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 52304,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 52308,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 25651
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 20733
+        }
+      },
+      "followTarget": {
+        "pathId": 25651,
+        "objectPath": "Shameleon/PlayerCameras_Shameleon",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 52314,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 52379,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 580.57421875,
+            "y": 696.2825927734375,
+            "z": -582.783935546875
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52500,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 52596,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 52621,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 52682,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52724,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 52730,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 52761,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": -828.4031982421875,
+            "y": 924.4222412109375,
+            "z": 863.8162841796875
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52772,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 52796,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": -828.4031982421875,
+            "y": 924.4222412109375,
+            "z": 863.8162841796875
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52803,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 52833,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 52840,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52858,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 52881,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52899,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 813.353515625,
+            "y": 628.5343017578125,
+            "z": -182.01956176757812
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52909,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 52939,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 52967,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 52969,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 52990,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 52995,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 21923
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 26953
+        }
+      },
+      "followTarget": {
+        "pathId": 21923,
+        "objectPath": "Ironhorn/PlayerCameras_Ironhorn",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 52997,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        27.00000762939453
+      ],
+      "rotation": [
+        0.40921521186828613,
+        0.34309709072113037,
+        -0.16950254142284393,
+        0.8283092379570007
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 53032,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        27.00000762939453
+      ],
+      "rotation": [
+        0.40921521186828613,
+        0.34309709072113037,
+        -0.16950254142284393,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 24288
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 20017
+        }
+      },
+      "followTarget": {
+        "pathId": 24288,
+        "objectPath": "Angelle/PlayerCameras_Angelle",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 53116,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 21513
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 26561
+        }
+      },
+      "followTarget": {
+        "pathId": 21513,
+        "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 53125,
+      "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        27.00000762939453
+      ],
+      "rotation": [
+        0.40921521186828613,
+        0.34309709072113037,
+        -0.16950254142284393,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 24002
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 20602
+        }
+      },
+      "followTarget": {
+        "pathId": 24002,
+        "objectPath": "Angelle_VFX_TEST Variant/PlayerCameras_Angelle",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 53161,
+      "objectPath": "Angelle/PlayerCameras_Angelle/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        27.00000762939453
+      ],
+      "rotation": [
+        0.40921521186828613,
+        0.34309709072113037,
+        -0.16950254142284393,
+        0.8283092379570007
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 53168,
+      "objectPath": "Angelle/PlayerCameras_Angelle/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 53224,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 21832
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 26700
+        }
+      },
+      "followTarget": {
+        "pathId": 21832,
+        "objectPath": "Foxley/PlayerCameras_Foxley",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 53330,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 53445,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 53453,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 53546,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 53549,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 53675,
+      "objectPath": "Shameleon/PlayerCameras_Shameleon/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 25651
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 18933
+        }
+      },
+      "followTarget": {
+        "pathId": 25651,
+        "objectPath": "Shameleon/PlayerCameras_Shameleon",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 53791,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 53795,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 53808,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Normal",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 53841,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 53902,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 53914,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 28166
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 22988
+        }
+      },
+      "followTarget": {
+        "pathId": 28166,
+        "objectPath": "Beatrice/PlayerCameras_Beatrice",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 53915,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 53961,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Lobby",
+      "type": "Cinemachine.CinemachineImpulseListener",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ApplyAfter": 2,
+        "m_ChannelMask": 1,
+        "m_Gain": 1.0,
+        "m_Use2DDistance": 0,
+        "m_UseCameraSpace": 1,
+        "m_ReactionSettings": {
+          "m_SecondaryNoise": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AmplitudeGain": 1.0,
+          "m_FrequencyGain": 1.0,
+          "m_Duration": 1.0,
+          "m_NoiseOffsets": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    },
+    {
+      "pathId": 54069,
+      "objectPath": "Blaze/PlayerCameras_Blaze/MainCamera",
+      "type": "Cinemachine.CinemachineBrain",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ShowDebugText": 0,
+        "m_ShowCameraFrustum": 1,
+        "m_IgnoreTimeScale": 0,
+        "m_WorldUpOverride": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_UpdateMethod": 2,
+        "m_BlendUpdateMethod": 1,
+        "m_DefaultBlend": {
+          "m_Style": 1,
+          "m_Time": 2.0,
+          "m_CustomCurve": {
+            "m_Curve": [],
+            "m_PreInfinity": 2,
+            "m_PostInfinity": 2,
+            "m_RotationOrder": 4
+          }
+        },
+        "m_CustomBlends": {
+          "m_FileID": 0,
+          "m_PathID": 48328
+        },
+        "m_CameraCutEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        },
+        "m_CameraActivatedEvent": {
+          "m_PersistentCalls": {
+            "m_Calls": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 54074,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Lobby/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 54077,
+      "objectPath": "Beatrice/PlayerCameras_Beatrice/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachinePipeline",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": ""
+      }
+    },
+    {
+      "pathId": 54172,
+      "objectPath": "DevChampion/PlayerCameras_DevChampion/Camera_Lobby",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 12,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 18304
+        },
+        "m_Lens": {
+          "FieldOfView": 28.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 20.0,
+          "FarClipPlane": 2300.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 29745
+        }
+      },
+      "followTarget": {
+        "pathId": 18304,
+        "objectPath": "DevChampion/PlayerCameras_DevChampion",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 54179,
+      "objectPath": "Blaze/PlayerCameras_Blaze/Camera_Normal",
+      "type": "Cinemachine.CinemachineVirtualCamera",
+      "position": [
+        -27.0,
+        50.709999084472656,
+        -27.0
+      ],
+      "rotation": [
+        0.40921518206596375,
+        0.3430969715118408,
+        -0.16950248181819916,
+        0.8283092975616455
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_ExcludedPropertiesInInspector": [
+          "m_Script"
+        ],
+        "m_LockStageInInspector": [],
+        "m_StreamingVersion": 20170927,
+        "m_Priority": 10,
+        "m_StandbyUpdate": 0,
+        "m_LookAt": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Follow": {
+          "m_FileID": 0,
+          "m_PathID": 27223
+        },
+        "m_Lens": {
+          "FieldOfView": 30.0,
+          "OrthographicSize": 5.0,
+          "NearClipPlane": 0.30000001192092896,
+          "FarClipPlane": 600.0,
+          "Dutch": 0.0,
+          "ModeOverride": 0,
+          "LensShift": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "GateFit": 2,
+          "FocusDistance": 10.0,
+          "m_SensorSize": {
+            "x": 1.0,
+            "y": 1.0
+          }
+        },
+        "m_Transitions": {
+          "m_BlendHint": 0,
+          "m_InheritPosition": 0,
+          "m_OnCameraLive": {
+            "m_PersistentCalls": {
+              "m_Calls": []
+            }
+          }
+        },
+        "m_LegacyBlendHint": 0,
+        "m_ComponentOwner": {
+          "m_FileID": 0,
+          "m_PathID": 23713
+        }
+      },
+      "followTarget": {
+        "pathId": 27223,
+        "objectPath": "Blaze/PlayerCameras_Blaze",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "pathId": 54273,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 54373,
+      "objectPath": "Ironhorn/PlayerCameras_Ironhorn/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 54376,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 54406,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    },
+    {
+      "pathId": 54470,
+      "objectPath": "Foxley/PlayerCameras_Foxley/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineTransposer",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_BindingMode": 4,
+        "m_FollowOffset": {
+          "x": -27.0,
+          "y": 50.709999084472656,
+          "z": -27.0
+        },
+        "m_XDamping": 0.75,
+        "m_YDamping": 0.75,
+        "m_ZDamping": 0.75,
+        "m_AngularDampingMode": 0,
+        "m_PitchDamping": 0.0,
+        "m_YawDamping": 0.0,
+        "m_RollDamping": 0.0,
+        "m_AngularDamping": 0.0
+      }
+    },
+    {
+      "pathId": 54476,
+      "objectPath": "Foxley_VFX_Testy Variant/PlayerCameras_Foxley/Camera_Normal/cm",
+      "type": "Cinemachine.CinemachineBasicMultiChannelPerlin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "m_NoiseProfile": {
+          "m_FileID": 3,
+          "m_PathID": 43002
+        },
+        "m_PivotOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_AmplitudeGain": 0.0,
+        "m_FrequencyGain": 1.0,
+        "mNoiseOffsets": {
+          "x": -629.6326904296875,
+          "y": 628.8397216796875,
+          "z": -474.8114318847656
+        }
+      }
+    }
+  ],
+  "controls": [
+    {
+      "pathId": 50504,
+      "objectPath": "Shameleon",
+      "type": "RR.Game.Character.NetworkChampionShameleon",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "_Hide": {
+          "_value": 0
+        },
+        "CharacterName": "Creature Doe",
+        "CharacterNameKey": "",
+        "_impactVFXTransform": {
+          "m_FileID": 0,
+          "m_PathID": 29573
+        },
+        "_CharacterColliderEnabled": 1,
+        "CanBeHooked": 1,
+        "CanBePushedAway": 1,
+        "TraverseGapsCollisionLayers": {
+          "m_Bits": 0
+        },
+        "_IsFlyingOverGaps": 0,
+        "_TraverseOverGaps": 0,
+        "_debugTargetMarker": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_EffectEventsMaskNetworked": 0,
+        "EffectEventsMaskClient": 0,
+        "FootstepWetFadeDuration": 5.0,
+        "SkinnedMeshRendererObj": {
+          "m_FileID": 0,
+          "m_PathID": 12099
+        },
+        "AnimationEventActionController": {
+          "AnimationEventActions": []
+        },
+        "VFXCharacterScale": 1.75,
+        "HipBoneName": "DEF-HIPS",
+        "CharacterType": 2,
+        "SoulThief_Prefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "IndicatorPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 6021
+        },
+        "DeathCutscenePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 17215
+        },
+        "Attack": {
+          "m_FileID": 0,
+          "m_PathID": 51536
+        },
+        "Dash": {
+          "m_FileID": 0,
+          "m_PathID": 53848
+        },
+        "Power": {
+          "m_FileID": 0,
+          "m_PathID": 53618
+        },
+        "Defensive": {
+          "m_FileID": 0,
+          "m_PathID": 53260
+        },
+        "Special": {
+          "m_FileID": 0,
+          "m_PathID": 54393
+        },
+        "Ultimate": {
+          "m_FileID": 0,
+          "m_PathID": 51105
+        },
+        "Trait": {
+          "m_FileID": 0,
+          "m_PathID": 53688
+        },
+        "AbilityGracePeriod": 3.0,
+        "VFX_Container": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "targetIndicatorVFX": {
+          "m_FileID": 0,
+          "m_PathID": 48190
+        },
+        "_IsNewTalentAvailable": {
+          "_value": 0
+        },
+        "MovementAnimDampTime": 0.05000000074505806,
+        "DeathShaderDuration": 5.0
+      }
+    },
+    {
+      "pathId": 50510,
+      "objectPath": "EnemyDummy",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 0.0,
+        "BaseTurnSpeed": 0.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 50666,
+      "objectPath": "Angelle",
+      "type": "RR.Game.Character.AngelleDashAbility",
+      "position": [
+        -21.549999237060547,
+        0.0,
+        -4.070000171661377
+      ],
+      "rotation": [
+        0.0,
+        -0.7071068286895752,
+        0.0,
+        0.7071068286895752
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dash",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Dash",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 52692
+        },
+        "TalentDivineSwordStack": {
+          "Name": {
+            "key": "angelle-dash-divinestack-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "angelle-dash-divinestack-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 50.0,
+            "rangeMax": 100.0
+          },
+          "param2": {
+            "rangeMin": 0.0,
+            "rangeMax": 0.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 50842,
+      "objectPath": "Angelle_VFX_TEST Variant",
+      "type": "RR.Game.Character.AngelleDashAbility",
+      "position": [
+        -17.06999969482422,
+        0.0,
+        -1.0800000429153442
+      ],
+      "rotation": [
+        -0.0,
+        -0.7071057558059692,
+        -0.0,
+        0.7071079015731812
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dash",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Dash",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 52572
+        },
+        "TalentDivineSwordStack": {
+          "Name": {
+            "key": "angelle-dash-divinestack-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "angelle-dash-divinestack-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 50.0,
+            "rangeMax": 100.0
+          },
+          "param2": {
+            "rangeMin": 0.0,
+            "rangeMax": 0.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 50966,
+      "objectPath": "DevChampion",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 7.0,
+        "BaseTurnSpeed": 2500.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 51067,
+      "objectPath": "ChampionMinionTest",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 8.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 51304,
+      "objectPath": "EnemyRootPrefab",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 5.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 51376,
+      "objectPath": "ChampionMinionDeamon",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 20.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 51643,
+      "objectPath": "EnemyMinionQuincyMinion",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 2.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 51644,
+      "objectPath": "EnemyMinionKitchenServant",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 5.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 51885,
+      "objectPath": "Foxley",
+      "type": "RR.Game.Character.NetworkChampionFoxley",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "_Hide": {
+          "_value": 0
+        },
+        "CharacterName": "Foxley",
+        "CharacterNameKey": "",
+        "_impactVFXTransform": {
+          "m_FileID": 0,
+          "m_PathID": 22188
+        },
+        "_CharacterColliderEnabled": 1,
+        "CanBeHooked": 1,
+        "CanBePushedAway": 1,
+        "TraverseGapsCollisionLayers": {
+          "m_Bits": 0
+        },
+        "_IsFlyingOverGaps": 0,
+        "_TraverseOverGaps": 0,
+        "_debugTargetMarker": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_EffectEventsMaskNetworked": 0,
+        "EffectEventsMaskClient": 0,
+        "FootstepWetFadeDuration": 5.0,
+        "SkinnedMeshRendererObj": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "AnimationEventActionController": {
+          "AnimationEventActions": [
+            {
+              "AnimationEvent": "Foxley_Dead_BowConstraint_Off",
+              "Action": 4,
+              "TargetObject": {
+                "m_FileID": 0,
+                "m_PathID": 10918
+              }
+            }
+          ]
+        },
+        "VFXCharacterScale": 2.0,
+        "HipBoneName": "DEF-HIPS",
+        "CharacterType": 1,
+        "SoulThief_Prefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "IndicatorPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 11960
+        },
+        "DeathCutscenePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 7856
+        },
+        "Attack": {
+          "m_FileID": 0,
+          "m_PathID": 54622
+        },
+        "Dash": {
+          "m_FileID": 0,
+          "m_PathID": 54395
+        },
+        "Power": {
+          "m_FileID": 0,
+          "m_PathID": 50961
+        },
+        "Defensive": {
+          "m_FileID": 0,
+          "m_PathID": 52367
+        },
+        "Special": {
+          "m_FileID": 0,
+          "m_PathID": 50477
+        },
+        "Ultimate": {
+          "m_FileID": 0,
+          "m_PathID": 53535
+        },
+        "Trait": {
+          "m_FileID": 0,
+          "m_PathID": 54503
+        },
+        "AbilityGracePeriod": 3.0,
+        "VFX_Container": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "targetIndicatorVFX": {
+          "m_FileID": 0,
+          "m_PathID": 48155
+        },
+        "_IsNewTalentAvailable": {
+          "_value": 0
+        },
+        "MovementAnimDampTime": 0.05000000074505806,
+        "DeathShaderDuration": 5.0
+      }
+    },
+    {
+      "pathId": 51983,
+      "objectPath": "Foxley",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 9.0,
+        "BaseTurnSpeed": 2000.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52017,
+      "objectPath": "ChampionMinionRoot",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        -24.886402130126953,
+        5.460000038146973,
+        -7.361960411071777
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 11.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52052,
+      "objectPath": "Beatrice",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 9.0,
+        "BaseTurnSpeed": 2000.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52092,
+      "objectPath": "Foxley_VFX_Testy Variant",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        -21.639999389648438,
+        0.0,
+        0.05000000074505806
+      ],
+      "rotation": [
+        -0.0,
+        -0.7071061730384827,
+        -0.0,
+        0.7071074843406677
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 9.0,
+        "BaseTurnSpeed": 2000.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52213,
+      "objectPath": "CandleAmalgamation",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.866025447845459,
+        0.0,
+        0.4999999403953552
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 8.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52220,
+      "objectPath": "EnemyFodder",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 5.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52558,
+      "objectPath": "EnemyFodderRatHead_[DEPRECATED]",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        -27.0,
+        0.0,
+        18.0
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 10.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52559,
+      "objectPath": "EnemyBossWarden",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 12.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52671,
+      "objectPath": "Beatrice",
+      "type": "RR.Game.Character.NetworkChampionBeatrice",
+      "position": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "_Hide": {
+          "_value": 0
+        },
+        "CharacterName": "Creature Doe",
+        "CharacterNameKey": "",
+        "_impactVFXTransform": {
+          "m_FileID": 0,
+          "m_PathID": 22269
+        },
+        "_CharacterColliderEnabled": 1,
+        "CanBeHooked": 1,
+        "CanBePushedAway": 1,
+        "TraverseGapsCollisionLayers": {
+          "m_Bits": 0
+        },
+        "_IsFlyingOverGaps": 0,
+        "_TraverseOverGaps": 0,
+        "_debugTargetMarker": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_EffectEventsMaskNetworked": 0,
+        "EffectEventsMaskClient": 0,
+        "FootstepWetFadeDuration": 5.0,
+        "SkinnedMeshRendererObj": {
+          "m_FileID": 0,
+          "m_PathID": 13809
+        },
+        "AnimationEventActionController": {
+          "AnimationEventActions": []
+        },
+        "VFXCharacterScale": 1.75,
+        "HipBoneName": "DEF-HIPS",
+        "CharacterType": 1,
+        "SoulThief_Prefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "IndicatorPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 11963
+        },
+        "DeathCutscenePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 7827
+        },
+        "Attack": {
+          "m_FileID": 0,
+          "m_PathID": 54404
+        },
+        "Dash": {
+          "m_FileID": 0,
+          "m_PathID": 54371
+        },
+        "Power": {
+          "m_FileID": 0,
+          "m_PathID": 51984
+        },
+        "Defensive": {
+          "m_FileID": 0,
+          "m_PathID": 51393
+        },
+        "Special": {
+          "m_FileID": 0,
+          "m_PathID": 53957
+        },
+        "Ultimate": {
+          "m_FileID": 0,
+          "m_PathID": 50956
+        },
+        "Trait": {
+          "m_FileID": 0,
+          "m_PathID": 54287
+        },
+        "AbilityGracePeriod": 3.0,
+        "VFX_Container": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "targetIndicatorVFX": {
+          "m_FileID": 0,
+          "m_PathID": 48158
+        },
+        "_IsNewTalentAvailable": {
+          "_value": 0
+        },
+        "MovementAnimDampTime": 0.05000000074505806,
+        "DeathShaderDuration": 5.0
+      }
+    },
+    {
+      "pathId": 52723,
+      "objectPath": "EnemyBoss",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 5.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52746,
+      "objectPath": "Ironhorn",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        -7.320000171661377
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 9.0,
+        "BaseTurnSpeed": 2000.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52752,
+      "objectPath": "EnemyBossSow",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.7071068286895752,
+        0.0,
+        0.7071068286895752
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 5.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52839,
+      "objectPath": "EnemyDummy",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 0.0,
+        "BaseTurnSpeed": 0.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 52859,
+      "objectPath": "DevChampion",
+      "type": "RR.Game.Character.DashAbility",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dash",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Dash",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 53582
+        }
+      }
+    },
+    {
+      "pathId": 52971,
+      "objectPath": "ApexSapling",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        4.848999977111816
+      ],
+      "rotation": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 20.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53117,
+      "objectPath": "Ironhorn",
+      "type": "RR.Game.Character.RhinoDashAbility",
+      "position": [
+        0.0,
+        0.0,
+        -7.320000171661377
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dodge",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Utility",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 50648
+        },
+        "TalentKnockback": {
+          "Name": {
+            "key": "ironhorn-dash-knockback-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "ironhorn-dash-knockback-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 300.0,
+            "rangeMax": 600.0
+          },
+          "param2": {
+            "rangeMin": 0.0,
+            "rangeMax": 0.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 49083
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 49083
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 7334
+              }
+            ]
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 7334
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "pathId": 53204,
+      "objectPath": "Bash",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        5.0,
+        1.9073486328125e-06,
+        4.76837158203125e-07
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 7.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53248,
+      "objectPath": "Ironhorn",
+      "type": "RR.Game.Character.NetworkChampionRhino",
+      "position": [
+        0.0,
+        0.0,
+        -7.320000171661377
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "_Hide": {
+          "_value": 0
+        },
+        "CharacterName": "Creature Doe",
+        "CharacterNameKey": "",
+        "_impactVFXTransform": {
+          "m_FileID": 0,
+          "m_PathID": 24079
+        },
+        "_CharacterColliderEnabled": 1,
+        "CanBeHooked": 1,
+        "CanBePushedAway": 1,
+        "TraverseGapsCollisionLayers": {
+          "m_Bits": 0
+        },
+        "_IsFlyingOverGaps": 0,
+        "_TraverseOverGaps": 0,
+        "_debugTargetMarker": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_EffectEventsMaskNetworked": 0,
+        "EffectEventsMaskClient": 0,
+        "FootstepWetFadeDuration": 5.0,
+        "SkinnedMeshRendererObj": {
+          "m_FileID": 0,
+          "m_PathID": 6361
+        },
+        "AnimationEventActionController": {
+          "AnimationEventActions": []
+        },
+        "VFXCharacterScale": 2.700000047683716,
+        "HipBoneName": "DEF-HIPS",
+        "CharacterType": 2,
+        "SoulThief_Prefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "IndicatorPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 4293
+        },
+        "DeathCutscenePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 11814
+        },
+        "Attack": {
+          "m_FileID": 0,
+          "m_PathID": 50982
+        },
+        "Dash": {
+          "m_FileID": 0,
+          "m_PathID": 53117
+        },
+        "Power": {
+          "m_FileID": 0,
+          "m_PathID": 51043
+        },
+        "Defensive": {
+          "m_FileID": 0,
+          "m_PathID": 53118
+        },
+        "Special": {
+          "m_FileID": 0,
+          "m_PathID": 50052
+        },
+        "Ultimate": {
+          "m_FileID": 0,
+          "m_PathID": 51282
+        },
+        "Trait": {
+          "m_FileID": 0,
+          "m_PathID": 54038
+        },
+        "AbilityGracePeriod": 3.0,
+        "VFX_Container": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "targetIndicatorVFX": {
+          "m_FileID": 0,
+          "m_PathID": 48218
+        },
+        "_IsNewTalentAvailable": {
+          "_value": 0
+        },
+        "MovementAnimDampTime": 0.05000000074505806,
+        "DeathShaderDuration": 5.0
+      }
+    },
+    {
+      "pathId": 53365,
+      "objectPath": "Angelle",
+      "type": "RR.Game.Character.NetworkChampionAngelle",
+      "position": [
+        -21.549999237060547,
+        0.0,
+        -4.070000171661377
+      ],
+      "rotation": [
+        0.0,
+        -0.7071068286895752,
+        0.0,
+        0.7071068286895752
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "_Hide": {
+          "_value": 0
+        },
+        "CharacterName": "Angelle",
+        "CharacterNameKey": "",
+        "_impactVFXTransform": {
+          "m_FileID": 0,
+          "m_PathID": 29366
+        },
+        "_CharacterColliderEnabled": 1,
+        "CanBeHooked": 1,
+        "CanBePushedAway": 1,
+        "TraverseGapsCollisionLayers": {
+          "m_Bits": 0
+        },
+        "_IsFlyingOverGaps": 0,
+        "_TraverseOverGaps": 0,
+        "_debugTargetMarker": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_EffectEventsMaskNetworked": 0,
+        "EffectEventsMaskClient": 0,
+        "FootstepWetFadeDuration": 5.0,
+        "SkinnedMeshRendererObj": {
+          "m_FileID": 0,
+          "m_PathID": 11150
+        },
+        "AnimationEventActionController": {
+          "AnimationEventActions": [
+            {
+              "AnimationEvent": "Angelle_Ultimate_ConstraintOn",
+              "Action": 3,
+              "TargetObject": {
+                "m_FileID": 0,
+                "m_PathID": 10348
+              }
+            },
+            {
+              "AnimationEvent": "Angelle_Ultimate_ConstraintOff",
+              "Action": 4,
+              "TargetObject": {
+                "m_FileID": 0,
+                "m_PathID": 10348
+              }
+            },
+            {
+              "AnimationEvent": "Angelle_Dead_ConstraintOff",
+              "Action": 3,
+              "TargetObject": {
+                "m_FileID": 0,
+                "m_PathID": 10348
+              }
+            },
+            {
+              "AnimationEvent": "Angelle_Dead_ConstraintOn",
+              "Action": 4,
+              "TargetObject": {
+                "m_FileID": 0,
+                "m_PathID": 10348
+              }
+            }
+          ]
+        },
+        "VFXCharacterScale": 1.75,
+        "HipBoneName": "DEF-HIPS",
+        "CharacterType": 2,
+        "SoulThief_Prefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "IndicatorPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 16622
+        },
+        "DeathCutscenePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 17010
+        },
+        "Attack": {
+          "m_FileID": 0,
+          "m_PathID": 50687
+        },
+        "Dash": {
+          "m_FileID": 0,
+          "m_PathID": 50666
+        },
+        "Power": {
+          "m_FileID": 0,
+          "m_PathID": 51783
+        },
+        "Defensive": {
+          "m_FileID": 0,
+          "m_PathID": 50800
+        },
+        "Special": {
+          "m_FileID": 0,
+          "m_PathID": 53960
+        },
+        "Ultimate": {
+          "m_FileID": 0,
+          "m_PathID": 50913
+        },
+        "Trait": {
+          "m_FileID": 0,
+          "m_PathID": 51860
+        },
+        "AbilityGracePeriod": 3.0,
+        "VFX_Container": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "targetIndicatorVFX": {
+          "m_FileID": 0,
+          "m_PathID": 48194
+        },
+        "_IsNewTalentAvailable": {
+          "_value": 0
+        },
+        "MovementAnimDampTime": 0.05000000074505806,
+        "DeathShaderDuration": 5.0
+      }
+    },
+    {
+      "pathId": 53408,
+      "objectPath": "Spirit Stone",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        -22.759624481201172,
+        8.767816543579102,
+        -7.956382751464844
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 0.0,
+        "BaseTurnSpeed": 0.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53409,
+      "objectPath": "FallenAngel_new",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 1.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53410,
+      "objectPath": "ChampionMinionTreant",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 11.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53479,
+      "objectPath": "EnemyMinion",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 5.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53513,
+      "objectPath": "GargoyleLords",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 0.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53597,
+      "objectPath": "Slash",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        2.0,
+        0.0,
+        4.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 7.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53680,
+      "objectPath": "ChampionMinionTreantVariantFrozen",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 11.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53793,
+      "objectPath": "Albert",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        -1.9600000381469727,
+        0.0,
+        4.179999828338623
+      ],
+      "rotation": [
+        -0.0,
+        -0.9238787293434143,
+        -0.0,
+        0.38268548250198364
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 10.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 53848,
+      "objectPath": "Shameleon",
+      "type": "RR.Game.Character.ShameleonDashAbility",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dodge",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Utility",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 52615
+        },
+        "TalenOffenseBoost": {
+          "Name": {
+            "key": "shameleon-dash-offense_boost-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "shameleon-dash-offense_boost-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 50.0,
+            "rangeMax": 150.0
+          },
+          "param2": {
+            "rangeMin": 2.0,
+            "rangeMax": 2.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 49103
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 49103
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          }
+        },
+        "TalentDashStealth": {
+          "Name": {
+            "key": "shameleon-dash-stealth_dash-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "shameleon-dash-stealth_dash-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 1.5,
+            "rangeMax": 4.0
+          },
+          "param2": {
+            "rangeMin": 0.0,
+            "rangeMax": 0.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 53853,
+      "objectPath": "ChampionMinionMelee",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 20.0,
+        "BaseTurnSpeed": 900.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54012,
+      "objectPath": "EnemyCaptain",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 5.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54066,
+      "objectPath": "EnemyBossQuincy",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.7071068286895752,
+        -0.0,
+        -0.7071068286895752
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 0.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54085,
+      "objectPath": "Blaze",
+      "type": "RR.Game.Character.NetworkChampionBlaze",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "_Hide": {
+          "_value": 0
+        },
+        "CharacterName": "Creature Doe",
+        "CharacterNameKey": "",
+        "_impactVFXTransform": {
+          "m_FileID": 0,
+          "m_PathID": 29572
+        },
+        "_CharacterColliderEnabled": 1,
+        "CanBeHooked": 1,
+        "CanBePushedAway": 1,
+        "TraverseGapsCollisionLayers": {
+          "m_Bits": 0
+        },
+        "_IsFlyingOverGaps": 0,
+        "_TraverseOverGaps": 0,
+        "_debugTargetMarker": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "_EffectEventsMaskNetworked": 0,
+        "EffectEventsMaskClient": 0,
+        "FootstepWetFadeDuration": 5.0,
+        "SkinnedMeshRendererObj": {
+          "m_FileID": 0,
+          "m_PathID": 14252
+        },
+        "AnimationEventActionController": {
+          "AnimationEventActions": []
+        },
+        "VFXCharacterScale": 2.0,
+        "HipBoneName": "DEF-HIPS",
+        "CharacterType": 1,
+        "SoulThief_Prefab": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "IndicatorPrefab": {
+          "m_FileID": 0,
+          "m_PathID": 15514
+        },
+        "DeathCutscenePrefab": {
+          "m_FileID": 0,
+          "m_PathID": 17214
+        },
+        "Attack": {
+          "m_FileID": 0,
+          "m_PathID": 52389
+        },
+        "Dash": {
+          "m_FileID": 0,
+          "m_PathID": 54349
+        },
+        "Power": {
+          "m_FileID": 0,
+          "m_PathID": 53883
+        },
+        "Defensive": {
+          "m_FileID": 0,
+          "m_PathID": 50069
+        },
+        "Special": {
+          "m_FileID": 0,
+          "m_PathID": 54094
+        },
+        "Ultimate": {
+          "m_FileID": 0,
+          "m_PathID": 50001
+        },
+        "Trait": {
+          "m_FileID": 0,
+          "m_PathID": 54485
+        },
+        "AbilityGracePeriod": 3.0,
+        "VFX_Container": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "targetIndicatorVFX": {
+          "m_FileID": 0,
+          "m_PathID": 48189
+        },
+        "_IsNewTalentAvailable": {
+          "_value": 0
+        },
+        "MovementAnimDampTime": 0.05000000074505806,
+        "DeathShaderDuration": 5.0
+      }
+    },
+    {
+      "pathId": 54214,
+      "objectPath": "EnemyLieutenant",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 5.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54229,
+      "objectPath": "EnemyDummyTarget",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 0.0,
+        "BaseTurnSpeed": 0.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54349,
+      "objectPath": "Blaze",
+      "type": "RR.Game.Character.BlazeDashAbility",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dodge",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Utility",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 52614
+        },
+        "TalentCinders": {
+          "Name": {
+            "key": "blaze-dash-cinders-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "blaze-dash-cinders-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 2.0,
+            "rangeMax": 4.0
+          },
+          "param2": {
+            "rangeMin": 0.0,
+            "rangeMax": 0.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "_projectileCaster": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "FirePos": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "LaunchAngle": 75.0,
+          "MinVariableRadius": 2.0,
+          "MaxVariableRadius": 6.0,
+          "spawnObject": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "spawnPos": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_spawnedCinders": 0
+        }
+      }
+    },
+    {
+      "pathId": 54353,
+      "objectPath": "Angelle_VFX_TEST Variant",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        -17.06999969482422,
+        0.0,
+        -1.0800000429153442
+      ],
+      "rotation": [
+        -0.0,
+        -0.7071057558059692,
+        -0.0,
+        0.7071079015731812
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 9.0,
+        "BaseTurnSpeed": 2000.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54371,
+      "objectPath": "Beatrice",
+      "type": "RR.Game.Character.BeatriceDashAbility",
+      "position": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dash",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Dash",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 53943
+        },
+        "TalentSeeds": {
+          "Name": {
+            "key": "beatrice-dash-seeds-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "beatrice-dash-seeds-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 2.0,
+            "rangeMax": 4.0
+          },
+          "param2": {
+            "rangeMin": 0.0,
+            "rangeMax": 0.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 54388,
+      "objectPath": "Blaze",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 9.0,
+        "BaseTurnSpeed": 2000.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54389,
+      "objectPath": "Shameleon",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 10.0,
+        "BaseTurnSpeed": 2000.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54395,
+      "objectPath": "Foxley",
+      "type": "RR.Game.Character.FoxleyDashAbility",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dash",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Dash",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 53919
+        },
+        "TalentNimble": {
+          "Name": {
+            "key": "foxley-dash-nimble-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "foxley-dash-nimble-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 1.5,
+            "rangeMax": 3.0
+          },
+          "param2": {
+            "rangeMin": 0.0,
+            "rangeMax": 0.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 54396,
+      "objectPath": "ChampionBase",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 7.0,
+        "BaseTurnSpeed": 2500.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54444,
+      "objectPath": "Angelle",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        -21.549999237060547,
+        0.0,
+        -4.070000171661377
+      ],
+      "rotation": [
+        0.0,
+        -0.7071068286895752,
+        0.0,
+        0.7071068286895752
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 9.0,
+        "BaseTurnSpeed": 2000.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 1,
+        "GrabEnabled": 1,
+        "RootEnabled": 1,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54467,
+      "objectPath": "Foxley_VFX_Testy Variant",
+      "type": "RR.Game.Character.FoxleyDashAbility",
+      "position": [
+        -21.639999389648438,
+        0.0,
+        0.05000000074505806
+      ],
+      "rotation": [
+        -0.0,
+        -0.7071061730384827,
+        -0.0,
+        0.7071074843406677
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Name": "Dash",
+        "HUDIconDefault": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "HUDIconDisabled": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "Upgrades": [],
+        "_windupImmuneFrames": 10,
+        "_followThroughImmuneFrames": 0,
+        "_StateTimerMultiplier": 1.0,
+        "_ActualXPLevel": 0,
+        "Cooldown": 4.0,
+        "_ChargeCount": 2,
+        "_Charge_Actual": 0,
+        "MoveSpeed": 30.0,
+        "MoveDirectionLocked": 0,
+        "_windUpFrames": 0.0,
+        "_attackFrames": 10.0,
+        "_followThroughFrames": 10.0,
+        "_cancelFrames": 10.0,
+        "AnimTriggerName": "Dash",
+        "DustCloud": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "DashFeedback": {
+          "m_FileID": 0,
+          "m_PathID": 54010
+        },
+        "TalentNimble": {
+          "Name": {
+            "key": "foxley-dash-nimble-name",
+            "locTable": "ChampionTalent"
+          },
+          "Description": {
+            "key": "foxley-dash-nimble-details",
+            "locTable": "ChampionTalent"
+          },
+          "param1": {
+            "rangeMin": 1.5,
+            "rangeMax": 3.0
+          },
+          "param2": {
+            "rangeMin": 0.0,
+            "rangeMax": 0.0
+          },
+          "ParamDamage": {
+            "baseDamage": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "AD": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "ParamHealing": {
+            "baseHealing": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            },
+            "HP": {
+              "rangeMin": 0.0,
+              "rangeMax": 0.0
+            }
+          },
+          "NormalPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "MasterPerk": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "StatusEffectFlags": 0,
+          "NormalVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          },
+          "MasterVFXChanges": {
+            "DisableThese": [],
+            "EnableThese": []
+          }
+        }
+      }
+    },
+    {
+      "pathId": 54536,
+      "objectPath": "Houndmaster",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        4.050000190734863,
+        0.0,
+        3.2200000286102295
+      ],
+      "rotation": [
+        0.0,
+        -0.7071068286895752,
+        0.0,
+        0.7071068286895752
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 8.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 0,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    },
+    {
+      "pathId": 54668,
+      "objectPath": "Blaze_FieryClone",
+      "type": "RR.Game.Stats.Movement",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "values": {
+        "m_Enabled": 1,
+        "m_Name": "",
+        "Speed": 0.0,
+        "BaseTurnSpeed": 720.0,
+        "EnterAbilityTurnSpeed": 3000.0,
+        "StunEnabled": 0,
+        "GrabEnabled": 1,
+        "RootEnabled": 0,
+        "StunVFXFade": 0.6000000238418579
+      }
+    }
+  ],
+  "networkConfig": {
+    "pathId": 48312,
+    "type": "Fusion.NetworkProjectConfigAsset",
+    "method": "Explicit Config prefix only; subsequent managed prefab registry not decoded",
+    "decodedByteRange": [
+      0,
+      448
+    ],
+    "totalBytes": 50892,
+    "values": {
+      "Version": 1,
+      "TypeId": "NetworkProjectConfig",
+      "PeerMode": 0,
+      "LagCompensation": {
+        "Enabled": 0,
+        "HitboxBufferLengthInMs": 200,
+        "HitboxDefaultCapacity": 512,
+        "CachedStaticCollidersSize": 64
+      },
+      "EnqueueIncompleteSynchronousSpawns": 0,
+      "InvokeRenderInBatchMode": 1,
+      "NetworkIdIsObjectName": 0,
+      "HideNetworkObjectInactivityGuard": 0,
+      "AllowClientServerModesInWebGL": 0,
+      "ClientsRecordFrameAndPacketTimingTraces": 0,
+      "Simulation": {
+        "InputDataWordCount": 0,
+        "ReplicationFeatures": 1,
+        "InputTransferMode": 0,
+        "SimulationUpdateTimeMode": 0,
+        "PlayerCount": 10,
+        "TickRateSelection": {
+          "Client": 64,
+          "ServerIndex": 0,
+          "ClientSendIndex": 1,
+          "ServerSendIndex": 1
+        },
+        "MaxObjectDestroysSentPerPacket": 32,
+        "EnableExperimentalPacketLossRecovery": 0,
+        "EnableAdaptivePacketFragmentation": 0
+      },
+      "Network": {
+        "ConnectionTimeout": 10.0,
+        "ConnectionShutdownTime": 1.0,
+        "ReliableDataTransferModes": 3
+      },
+      "HostMigration": {
+        "EnableAutoUpdate": 0,
+        "UpdateDelay": 10
+      },
+      "EncryptionConfig": {
+        "EnableEncryption": 0
+      },
+      "NetworkConditions": {
+        "Enabled": 0,
+        "DelayShape": 0,
+        "DelayMin": 0.15,
+        "DelayMax": 0.15,
+        "DelayPeriod": 0.0,
+        "DelayThreshold": 0.0,
+        "AdditionalJitter": 0.05,
+        "LossChanceShape": 0,
+        "LossChanceMin": 0.05,
+        "LossChanceMax": 0.05,
+        "LossChanceThreshold": 0.0,
+        "LossChancePeriod": 0.0,
+        "AdditionalLoss": 0.0
+      },
+      "Heap": {
+        "PageShift": 16,
+        "PageCount": 2560,
+        "GlobalsSize": 0
+      },
+      "AssembliesToWeave": [
+        "Fusion.Unity",
+        "Assembly-CSharp",
+        "Assembly-CSharp-firstpass",
+        "Fusion.Addons.Physics",
+        "Fusion.Addons.FSM"
+      ],
+      "UseSerializableDictionary": 1,
+      "NullChecksForNetworkedProperties": 1,
+      "CheckRpcAttributeUsage": 0,
+      "CheckNetworkedPropertiesBeingEmpty": 0
+    }
+  },
+  "errors": []
+}

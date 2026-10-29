@@ -1,0 +1,2235 @@
+{
+  "source_units": "centimetres",
+  "margin_m": 25.0,
+  "terrain_tiles": 36,
+  "input_instances": 145588,
+  "kept_instances": 145061,
+  "groups": [
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Big_A.usda",
+      "offset": 0,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_1",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Small_A.usda",
+      "offset": 4,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_2",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_02.usda",
+      "offset": 10,
+      "count": 5,
+      "source_count": 5
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_3",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_04.usda",
+      "offset": 15,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_4",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_07.usda",
+      "offset": 22,
+      "count": 3,
+      "source_count": 3
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_5",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_01.usda",
+      "offset": 25,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_6",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_03.usda",
+      "offset": 29,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_7",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_05.usda",
+      "offset": 33,
+      "count": 5,
+      "source_count": 5
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_8",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Big_01.usda",
+      "offset": 38,
+      "count": 9,
+      "source_count": 9
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_9",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Medium_02.usda",
+      "offset": 47,
+      "count": 16,
+      "source_count": 16
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_10",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Medium_01.usda",
+      "offset": 63,
+      "count": 15,
+      "source_count": 15
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_11",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_04_C_Broken.usda",
+      "offset": 78,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_12",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Medium_A.usda",
+      "offset": 79,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_13",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Medium_B.usda",
+      "offset": 83,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_14",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryWildGrass_Medium_B.usda",
+      "offset": 89,
+      "count": 8,
+      "source_count": 8
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_15",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryWildGrass_Small_A.usda",
+      "offset": 97,
+      "count": 11,
+      "source_count": 11
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_16",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryWildGrass_Small_B.usda",
+      "offset": 108,
+      "count": 12,
+      "source_count": 12
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_17",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Medium_A.usda",
+      "offset": 120,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_18",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Small_A.usda",
+      "offset": 126,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_19",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Big_A.usda",
+      "offset": 130,
+      "count": 5,
+      "source_count": 5
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_20",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryWildGrass_Medium_A.usda",
+      "offset": 135,
+      "count": 8,
+      "source_count": 8
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_21",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Small_B.usda",
+      "offset": 143,
+      "count": 5,
+      "source_count": 5
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_22",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Medium_01.usda",
+      "offset": 148,
+      "count": 52,
+      "source_count": 52
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_23",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Medium_02.usda",
+      "offset": 200,
+      "count": 42,
+      "source_count": 42
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_24",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Big_03.usda",
+      "offset": 242,
+      "count": 79,
+      "source_count": 79
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_25",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Grass_Medium_01.usda",
+      "offset": 321,
+      "count": 1324,
+      "source_count": 1324
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_26",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Grass_Medium_02.usda",
+      "offset": 1645,
+      "count": 808,
+      "source_count": 808
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_27",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Grass_Medium_03.usda",
+      "offset": 2453,
+      "count": 677,
+      "source_count": 677
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_28",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Big_04.usda",
+      "offset": 3130,
+      "count": 67,
+      "source_count": 67
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_29",
+      "prototype": "Atlas/Content/Environment/Cmn/Rocks/Rock_Set_B/Cmn_Rock_Set_B_011.usda",
+      "offset": 3197,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_30",
+      "prototype": "Atlas/Content/Environment/Cmn/Rocks/Rock_Set_B/Cmn_Rock_Set_B_08.usda",
+      "offset": 3203,
+      "count": 5,
+      "source_count": 5
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_31",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_02.usda",
+      "offset": 3208,
+      "count": 32,
+      "source_count": 32
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_32",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_04.usda",
+      "offset": 3240,
+      "count": 31,
+      "source_count": 31
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_33",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_01.usda",
+      "offset": 3271,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_34",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_03.usda",
+      "offset": 3277,
+      "count": 34,
+      "source_count": 34
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_35",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_01_Cave.usda",
+      "offset": 3311,
+      "count": 34,
+      "source_count": 34
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_36",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_02_Cave.usda",
+      "offset": 3345,
+      "count": 33,
+      "source_count": 33
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_37",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_04_Cave.usda",
+      "offset": 3378,
+      "count": 35,
+      "source_count": 35
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_38",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Grass_Small_02.usda",
+      "offset": 3413,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_39",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Grass_Small_02.usda",
+      "offset": 3415,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_40",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Grass_Small_03.usda",
+      "offset": 3417,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_41",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Grass_Small_01.usda",
+      "offset": 3418,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_42",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_01.usda",
+      "offset": 3420,
+      "count": 8,
+      "source_count": 8
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_43",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Big_02.usda",
+      "offset": 3428,
+      "count": 5,
+      "source_count": 5
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_44",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_02.usda",
+      "offset": 3433,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_45",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_03.usda",
+      "offset": 3440,
+      "count": 8,
+      "source_count": 8
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_46",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Big_01.usda",
+      "offset": 3448,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_47",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_BeechTree_Bush_01.usda",
+      "offset": 3454,
+      "count": 10,
+      "source_count": 10
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_48",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_BeechTree_Bush_02.usda",
+      "offset": 3464,
+      "count": 12,
+      "source_count": 12
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_49",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_BeechTree_Bush_03.usda",
+      "offset": 3476,
+      "count": 9,
+      "source_count": 9
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_50",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_04_A.usda",
+      "offset": 3485,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_51",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_04_B.usda",
+      "offset": 3486,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_52",
+      "prototype": "Atlas/Content/Environment/Cmn/Ruins/Ruin_ArchiKit_PH/BR_Ruins_Debris_D.usda",
+      "offset": 3488,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_53",
+      "prototype": "Atlas/Content/Environment/Cmn/Ruins/Ruin_ArchiKit_PH/BR_Ruins_Debris_C.usda",
+      "offset": 3489,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_54",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Medium_01.usda",
+      "offset": 3493,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_55",
+      "prototype": "Atlas/Content/Environment/RW/Foliage/RW_Shrub_02.usda",
+      "offset": 3495,
+      "count": 3,
+      "source_count": 3
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_56",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_TatchingGrass_Medium_C.usda",
+      "offset": 3498,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_57",
+      "prototype": "Atlas/Content/Environment/Temp/AssetPacks/Forest_Pack_01/Forest_Pack/Meshes/Bushes/SM_Plant_Bush_01.usda",
+      "offset": 3499,
+      "count": 29,
+      "source_count": 29
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_58",
+      "prototype": "Atlas/Content/Environment/Temp/AssetPacks/Forest_Pack_01/Forest_Pack/Meshes/Bushes/SM_Plant_Bush_02.usda",
+      "offset": 3528,
+      "count": 27,
+      "source_count": 27
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_59",
+      "prototype": "Atlas/Content/Environment/Temp/AssetPacks/Forest_Pack_01/Forest_Pack/Meshes/Bushes/SM_Plant_Bush_03.usda",
+      "offset": 3555,
+      "count": 28,
+      "source_count": 28
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_60",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/BirchTrees/Cmn_Birch_01.usda",
+      "offset": 3583,
+      "count": 18,
+      "source_count": 18
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_61",
+      "prototype": "Atlas/Content/Environment/Temp/AssetPacks/Forest_Pack_01/Forest_Pack/Meshes/Trees/SM_Plant_Tree_Birch_04.usda",
+      "offset": 3601,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_62",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/BirchTrees/Cmn_Birch_01.usda",
+      "offset": 3605,
+      "count": 17,
+      "source_count": 17
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_63",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Medium_02.usda",
+      "offset": 3622,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_64",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Big_01.usda",
+      "offset": 3623,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_65",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_TatchingGrass_Medium_A.usda",
+      "offset": 3624,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_66",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_TatchingGrass_Medium_B.usda",
+      "offset": 3626,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_67",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Fern_Medium_02.usda",
+      "offset": 3628,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_68",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Fern_Medium_03.usda",
+      "offset": 3629,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_69",
+      "prototype": "Atlas/Content/Environment/RW/Foliage/RW_Shrub_01.usda",
+      "offset": 3630,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_70",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/SM_GroundPlant_01.usda",
+      "offset": 3632,
+      "count": 12,
+      "source_count": 12
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_71",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_MossPatch_Medium_02.usda",
+      "offset": 3644,
+      "count": 143,
+      "source_count": 143
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_72",
+      "prototype": "Atlas/Content/Environment/Cmn/Water/Clams/Cmn_Clams_01.usda",
+      "offset": 3787,
+      "count": 41,
+      "source_count": 41
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_73",
+      "prototype": "Atlas/Content/Environment/Cmn/Water/Clams/Cmn_Clams_02.usda",
+      "offset": 3828,
+      "count": 144,
+      "source_count": 144
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Landscape_01.usda",
+      "instancer": "Instances_74",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_MossPatch_Big_01.usda",
+      "offset": 3972,
+      "count": 61,
+      "source_count": 61
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_C.usda",
+      "offset": 4033,
+      "count": 429,
+      "source_count": 429
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_1",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_A.usda",
+      "offset": 4462,
+      "count": 419,
+      "source_count": 419
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_2",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_B.usda",
+      "offset": 4881,
+      "count": 340,
+      "source_count": 340
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_3",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Medium_01.usda",
+      "offset": 5221,
+      "count": 348,
+      "source_count": 357
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_4",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Medium_02.usda",
+      "offset": 5569,
+      "count": 591,
+      "source_count": 591
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_5",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_02.usda",
+      "offset": 6160,
+      "count": 8632,
+      "source_count": 8632
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_6",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_03.usda",
+      "offset": 14792,
+      "count": 4718,
+      "source_count": 4718
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_7",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_04.usda",
+      "offset": 19510,
+      "count": 4844,
+      "source_count": 4844
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_8",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_DeadBush_Medium_01.usda",
+      "offset": 24354,
+      "count": 274,
+      "source_count": 274
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_9",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_DeadBush_Small_01.usda",
+      "offset": 24628,
+      "count": 237,
+      "source_count": 237
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_10",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Medium_A.usda",
+      "offset": 24865,
+      "count": 147,
+      "source_count": 147
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_11",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Small_A.usda",
+      "offset": 25012,
+      "count": 167,
+      "source_count": 167
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_12",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Big_A.usda",
+      "offset": 25179,
+      "count": 99,
+      "source_count": 99
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_13",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTreeLog_Small_01.usda",
+      "offset": 25278,
+      "count": 20,
+      "source_count": 20
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_14",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Mushrooms/Cmn_Mushroom_Common_Group_02.usda",
+      "offset": 25298,
+      "count": 158,
+      "source_count": 158
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_15",
+      "prototype": "Atlas/Content/Environment/Temp/AssetPacks/Forest_Pack_01/Forest_Pack/Meshes/Trees/SM_Plant_Tree_Birch_04.usda",
+      "offset": 25456,
+      "count": 120,
+      "source_count": 120
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_16",
+      "prototype": "Atlas/Content/Environment/Temp/AssetPacks/Forest_Pack_01/Forest_Pack/Meshes/Bushes/SM_Plant_Bush_01.usda",
+      "offset": 25576,
+      "count": 233,
+      "source_count": 233
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_17",
+      "prototype": "Atlas/Content/Environment/Temp/AssetPacks/Forest_Pack_01/Forest_Pack/Meshes/Bushes/SM_Plant_Bush_02.usda",
+      "offset": 25809,
+      "count": 243,
+      "source_count": 243
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_18",
+      "prototype": "Atlas/Content/Environment/Temp/AssetPacks/Forest_Pack_01/Forest_Pack/Meshes/Bushes/SM_Plant_Bush_03.usda",
+      "offset": 26052,
+      "count": 237,
+      "source_count": 237
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_19",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Big_02.usda",
+      "offset": 26289,
+      "count": 17,
+      "source_count": 17
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_20",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_01_Dead.usda",
+      "offset": 26306,
+      "count": 29,
+      "source_count": 29
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_21",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Big_01.usda",
+      "offset": 26335,
+      "count": 22,
+      "source_count": 22
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_22",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_02_Dead.usda",
+      "offset": 26357,
+      "count": 27,
+      "source_count": 27
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_23",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_03.usda",
+      "offset": 26384,
+      "count": 36,
+      "source_count": 36
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_24",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_03_Dead.usda",
+      "offset": 26420,
+      "count": 22,
+      "source_count": 22
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_25",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/SM_beech_tree_01.usda",
+      "offset": 26442,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_26",
+      "prototype": "Atlas/Content/Environment/RW/Foliage/RW_Shrub_01.usda",
+      "offset": 26449,
+      "count": 498,
+      "source_count": 498
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_27",
+      "prototype": "Atlas/Content/Environment/RW/Foliage/RW_Shrub_02.usda",
+      "offset": 26947,
+      "count": 539,
+      "source_count": 539
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_28",
+      "prototype": "Atlas/Content/Environment/Cmn/Rocks/Rock_Set_B/Cmn_Rock_Set_B_08.usda",
+      "offset": 27486,
+      "count": 9698,
+      "source_count": 9698
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_29",
+      "prototype": "Atlas/Content/Environment/Cmn/Rocks/Rock_Set_B/Cmn_Rock_Set_B_011.usda",
+      "offset": 37184,
+      "count": 2558,
+      "source_count": 2558
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_30",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_01.usda",
+      "offset": 39742,
+      "count": 3863,
+      "source_count": 3863
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_31",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Big_03.usda",
+      "offset": 43605,
+      "count": 190,
+      "source_count": 190
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_32",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Small_01.usda",
+      "offset": 43795,
+      "count": 1444,
+      "source_count": 1444
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_33",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_TatchingGrass_Small_B.usda",
+      "offset": 45239,
+      "count": 2394,
+      "source_count": 2394
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_34",
+      "prototype": "Atlas/Content/Forest_Environment_Set/Environment/Roots_Slopes_Trunks/Meshes/SM_branch_01_5.usda",
+      "offset": 47633,
+      "count": 215,
+      "source_count": 215
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_35",
+      "prototype": "Atlas/Content/Forest_Environment_Set/Environment/Roots_Slopes_Trunks/Meshes/SM_branch_01_1.usda",
+      "offset": 47848,
+      "count": 189,
+      "source_count": 189
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_36",
+      "prototype": "Atlas/Content/Forest_Environment_Set/Environment/Roots_Slopes_Trunks/Meshes/SM_branch_01_2.usda",
+      "offset": 48037,
+      "count": 192,
+      "source_count": 192
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_37",
+      "prototype": "Atlas/Content/Forest_Environment_Set/Environment/Roots_Slopes_Trunks/Meshes/SM_branch_01_3.usda",
+      "offset": 48229,
+      "count": 202,
+      "source_count": 202
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_38",
+      "prototype": "Atlas/Content/Forest_Environment_Set/Environment/Roots_Slopes_Trunks/Meshes/SM_branch_01_4.usda",
+      "offset": 48431,
+      "count": 192,
+      "source_count": 192
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_39",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBroom_Big_A.usda",
+      "offset": 48623,
+      "count": 3888,
+      "source_count": 3888
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_40",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBroom_Medium_A.usda",
+      "offset": 52511,
+      "count": 4016,
+      "source_count": 4016
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_41",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBroom_Small_A.usda",
+      "offset": 56527,
+      "count": 3983,
+      "source_count": 3983
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_42",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBroom_Small_B.usda",
+      "offset": 60510,
+      "count": 3879,
+      "source_count": 3879
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_43",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBroom_Small_C.usda",
+      "offset": 64389,
+      "count": 3299,
+      "source_count": 3299
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_44",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBrush_Medium_A.usda",
+      "offset": 67688,
+      "count": 1040,
+      "source_count": 1040
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_45",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBrush_Medium_A.usda",
+      "offset": 68728,
+      "count": 342,
+      "source_count": 342
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_46",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBrush_Medium_B.usda",
+      "offset": 69070,
+      "count": 1066,
+      "source_count": 1066
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_47",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBrush_Medium_B.usda",
+      "offset": 70136,
+      "count": 340,
+      "source_count": 340
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_48",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBrush_Medium_C.usda",
+      "offset": 70476,
+      "count": 1084,
+      "source_count": 1084
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_49",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBrush_Medium_C.usda",
+      "offset": 71560,
+      "count": 316,
+      "source_count": 316
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_50",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBrush_Small_A.usda",
+      "offset": 71876,
+      "count": 1054,
+      "source_count": 1054
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_51",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DeadBrush_Small_A.usda",
+      "offset": 72930,
+      "count": 161,
+      "source_count": 161
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_52",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Big_A.usda",
+      "offset": 73091,
+      "count": 2275,
+      "source_count": 2275
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_53",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Medium_A.usda",
+      "offset": 75366,
+      "count": 2206,
+      "source_count": 2206
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_54",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Medium_B.usda",
+      "offset": 77572,
+      "count": 2273,
+      "source_count": 2273
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_55",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Small_A.usda",
+      "offset": 79845,
+      "count": 2025,
+      "source_count": 2025
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_56",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_DryPlants_Small_B.usda",
+      "offset": 81870,
+      "count": 2026,
+      "source_count": 2026
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_57",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_RedWeeds_Medium_A.usda",
+      "offset": 83896,
+      "count": 712,
+      "source_count": 712
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_58",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_RedWeeds_Medium_B.usda",
+      "offset": 84608,
+      "count": 737,
+      "source_count": 737
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_59",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_RedWeeds_Small_A.usda",
+      "offset": 85345,
+      "count": 2435,
+      "source_count": 2435
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_60",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_TatchingGrass_Medium_A.usda",
+      "offset": 87780,
+      "count": 2668,
+      "source_count": 2668
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_61",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_TatchingGrass_Medium_B.usda",
+      "offset": 90448,
+      "count": 2694,
+      "source_count": 2694
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_62",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_TatchingGrass_Medium_C.usda",
+      "offset": 93142,
+      "count": 2375,
+      "source_count": 2375
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_63",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Dead/DeadBroomBush/Cmn_TatchingGrass_Small_A.usda",
+      "offset": 95517,
+      "count": 2383,
+      "source_count": 2383
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_64",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Bilberry_Big_01.usda",
+      "offset": 97900,
+      "count": 1535,
+      "source_count": 1535
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_65",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Bilberry_Medium_01.usda",
+      "offset": 99435,
+      "count": 1485,
+      "source_count": 1485
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_66",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_Bilberry_Medium_02.usda",
+      "offset": 100920,
+      "count": 1501,
+      "source_count": 1501
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_67",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Mushrooms/Cmn_Mushroom_Common_Group_03.usda",
+      "offset": 102421,
+      "count": 252,
+      "source_count": 252
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_68",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Mushrooms/Cmn_Mushroom_Common_Group_01.usda",
+      "offset": 102673,
+      "count": 221,
+      "source_count": 221
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_69",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Mushrooms/Cmn_Mushroom_Common_Group_03.usda",
+      "offset": 102894,
+      "count": 127,
+      "source_count": 127
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_70",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Mushrooms/Cmn_Mushroom_Bell_Group_02.usda",
+      "offset": 103021,
+      "count": 297,
+      "source_count": 297
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_71",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Mushrooms/Cmn_Mushroom_Bell_Group_03.usda",
+      "offset": 103318,
+      "count": 140,
+      "source_count": 140
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_72",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_A.usda",
+      "offset": 103458,
+      "count": 32,
+      "source_count": 32
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_73",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_B.usda",
+      "offset": 103490,
+      "count": 47,
+      "source_count": 47
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_74",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_C.usda",
+      "offset": 103537,
+      "count": 42,
+      "source_count": 42
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_75",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Medium_02.usda",
+      "offset": 103579,
+      "count": 652,
+      "source_count": 652
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_76",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Big_01.usda",
+      "offset": 104231,
+      "count": 762,
+      "source_count": 762
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_77",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ground/Cmn_GreenBush_Medium_01.usda",
+      "offset": 104993,
+      "count": 636,
+      "source_count": 636
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_78",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/BirchTrees/Cmn_Birch_01.usda",
+      "offset": 105629,
+      "count": 185,
+      "source_count": 185
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_79",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_02.usda",
+      "offset": 105814,
+      "count": 40,
+      "source_count": 40
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_80",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Small_01_Dead.usda",
+      "offset": 105854,
+      "count": 81,
+      "source_count": 81
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_81",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Small_02_Dead.usda",
+      "offset": 105935,
+      "count": 83,
+      "source_count": 83
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_82",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Small_03.usda",
+      "offset": 106018,
+      "count": 85,
+      "source_count": 85
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_83",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedBranch_00.usda",
+      "offset": 106103,
+      "count": 3,
+      "source_count": 3
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_84",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedBranch_01.usda",
+      "offset": 106106,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_85",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedBranch_02.usda",
+      "offset": 106113,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_86",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedBranch_03.usda",
+      "offset": 106119,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_87",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedBranch_04.usda",
+      "offset": 106126,
+      "count": 10,
+      "source_count": 10
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_88",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedBranch_05.usda",
+      "offset": 106136,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_89",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Firewood_A_01.usda",
+      "offset": 106143,
+      "count": 63,
+      "source_count": 63
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_90",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Firewood_A_02.usda",
+      "offset": 106206,
+      "count": 62,
+      "source_count": 62
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_91",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Firewood_A_03.usda",
+      "offset": 106268,
+      "count": 66,
+      "source_count": 66
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_92",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Firewood_A_04.usda",
+      "offset": 106334,
+      "count": 69,
+      "source_count": 69
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_93",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Firewood_A_05.usda",
+      "offset": 106403,
+      "count": 64,
+      "source_count": 64
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_94",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Firewood_A_06.usda",
+      "offset": 106467,
+      "count": 63,
+      "source_count": 63
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_95",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Firewood_A_07.usda",
+      "offset": 106530,
+      "count": 62,
+      "source_count": 62
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_96",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Firewood_A_08.usda",
+      "offset": 106592,
+      "count": 128,
+      "source_count": 128
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_97",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_BeechTree_Bush_03.usda",
+      "offset": 106720,
+      "count": 227,
+      "source_count": 227
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_98",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedPine_03.usda",
+      "offset": 106947,
+      "count": 3,
+      "source_count": 3
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_99",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedPine_02.usda",
+      "offset": 106950,
+      "count": 14,
+      "source_count": 14
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_100",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedPine_01.usda",
+      "offset": 106964,
+      "count": 12,
+      "source_count": 12
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_101",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedPine_Stump_01.usda",
+      "offset": 106976,
+      "count": 1,
+      "source_count": 1
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_102",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_BurnedPine_Stump_02.usda",
+      "offset": 106977,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_103",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Coal_A_02.usda",
+      "offset": 106981,
+      "count": 169,
+      "source_count": 169
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_104",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Coal_A_03.usda",
+      "offset": 107150,
+      "count": 199,
+      "source_count": 199
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_105",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Coal_A_04.usda",
+      "offset": 107349,
+      "count": 165,
+      "source_count": 165
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_106",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Coal_A_07.usda",
+      "offset": 107514,
+      "count": 168,
+      "source_count": 168
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_107",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Coal_A_08.usda",
+      "offset": 107682,
+      "count": 260,
+      "source_count": 260
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_108",
+      "prototype": "Atlas/Content/Environment/Cmn/Fire/Cmn_Coal_A_09.usda",
+      "offset": 107942,
+      "count": 300,
+      "source_count": 300
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_109",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Mushrooms/Cmn_Mushroom_Spore_Small_04.usda",
+      "offset": 108242,
+      "count": 7291,
+      "source_count": 7291
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_110",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Bushes/Oak/Cmn_OakBush_Big_01.usda",
+      "offset": 115533,
+      "count": 144,
+      "source_count": 144
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_111",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Bushes/Oak/Cmn_OakBush_Big_02.usda",
+      "offset": 115677,
+      "count": 59,
+      "source_count": 59
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_112",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Bushes/Oak/Cmn_OakBush_Big_03.usda",
+      "offset": 115736,
+      "count": 63,
+      "source_count": 63
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_113",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Bushes/Oak/Cmn_OakBush_Medium_01.usda",
+      "offset": 115799,
+      "count": 51,
+      "source_count": 51
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_114",
+      "prototype": "Atlas/Content/Environment/Temp/FoliageandTerrains/Snow/SnowClumps/Cmn_Snow_Clump_2.usda",
+      "offset": 115850,
+      "count": 441,
+      "source_count": 441
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_115",
+      "prototype": "Atlas/Content/Environment/Temp/FoliageandTerrains/Snow/SnowClumps/Cmn_Snow_Clump_3.usda",
+      "offset": 116291,
+      "count": 433,
+      "source_count": 433
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_116",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/SM_Environment_Foliage_Flower_E.usda",
+      "offset": 116724,
+      "count": 9356,
+      "source_count": 9356
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_117",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_BeechTree_Bush_01.usda",
+      "offset": 126080,
+      "count": 229,
+      "source_count": 229
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_118",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Small_01.usda",
+      "offset": 126309,
+      "count": 220,
+      "source_count": 220
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_119",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Small_02.usda",
+      "offset": 126529,
+      "count": 219,
+      "source_count": 219
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_120",
+      "prototype": "Atlas/Content/Environment/Temp/FoliageandTerrains/Snow/SnowClumps/Cmn_Snow_Clump_4.usda",
+      "offset": 126748,
+      "count": 425,
+      "source_count": 425
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_121",
+      "prototype": "Atlas/Content/Environment/Temp/FoliageandTerrains/Snow/SnowClumps/Cmn_Snow_Clump_1.usda",
+      "offset": 127173,
+      "count": 438,
+      "source_count": 438
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_122",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Fantasy/Cmn_Plant_Poison_A_Lg.usda",
+      "offset": 127611,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_123",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Fantasy/Cmn_Plant_Poison_A_Med.usda",
+      "offset": 127615,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_124",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Fantasy/Cmn_Plant_Poison_A_Small_A.usda",
+      "offset": 127622,
+      "count": 25,
+      "source_count": 25
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_125",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Fantasy/Cmn_Plant_Poison_A_Small_B.usda",
+      "offset": 127647,
+      "count": 122,
+      "source_count": 122
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_126",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Cmn_Plant_Water_A_Lg.usda",
+      "offset": 127769,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_127",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Cmn_Plant_Water_A_Med.usda",
+      "offset": 127775,
+      "count": 3,
+      "source_count": 3
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_128",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Weeping_01.usda",
+      "offset": 127778,
+      "count": 321,
+      "source_count": 321
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_129",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Weeping_02.usda",
+      "offset": 128099,
+      "count": 289,
+      "source_count": 289
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_130",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Weeping_03.usda",
+      "offset": 128388,
+      "count": 313,
+      "source_count": 313
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_131",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Weeping_Short_01.usda",
+      "offset": 128701,
+      "count": 387,
+      "source_count": 387
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_132",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Weeping_Short_02.usda",
+      "offset": 129088,
+      "count": 394,
+      "source_count": 394
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_133",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Weeping_Short_03.usda",
+      "offset": 129482,
+      "count": 400,
+      "source_count": 400
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_134",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_BeechTree_Bush_02.usda",
+      "offset": 129882,
+      "count": 230,
+      "source_count": 230
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_135",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_A.usda",
+      "offset": 130112,
+      "count": 393,
+      "source_count": 393
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_136",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_B.usda",
+      "offset": 130505,
+      "count": 424,
+      "source_count": 424
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_137",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Hanging_C.usda",
+      "offset": 130929,
+      "count": 313,
+      "source_count": 313
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_138",
+      "prototype": "Atlas/Content/Environment/Cmn/Vistas/Cmn_Vista_Pines_01.usda",
+      "offset": 131242,
+      "count": 3514,
+      "source_count": 3689
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_139",
+      "prototype": "Atlas/Content/Environment/Cmn/Vistas/Cmn_Vista_Pines_02.usda",
+      "offset": 134756,
+      "count": 3499,
+      "source_count": 3674
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_140",
+      "prototype": "Atlas/Content/Environment/Cmn/Vistas/Cmn_Vista_Pines_03.usda",
+      "offset": 138255,
+      "count": 3547,
+      "source_count": 3715
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_141",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/BirchTrees/Cmn_Birch_01.usda",
+      "offset": 141802,
+      "count": 66,
+      "source_count": 66
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_142",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Fantasy/Cmn_IsaSpikes_A.usda",
+      "offset": 141868,
+      "count": 28,
+      "source_count": 28
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_143",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Fantasy/Cmn_IsaSpikes_B.usda",
+      "offset": 141896,
+      "count": 21,
+      "source_count": 21
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_144",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Fantasy/Cmn_IsaSpikes_C.usda",
+      "offset": 141917,
+      "count": 25,
+      "source_count": 25
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_145",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Stump_02.usda",
+      "offset": 141942,
+      "count": 30,
+      "source_count": 30
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_146",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_Small_03.usda",
+      "offset": 141972,
+      "count": 29,
+      "source_count": 29
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_147",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Brick_C.usda",
+      "offset": 142001,
+      "count": 120,
+      "source_count": 120
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_148",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Cans_C.usda",
+      "offset": 142121,
+      "count": 68,
+      "source_count": 68
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_149",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Cans_A.usda",
+      "offset": 142189,
+      "count": 27,
+      "source_count": 27
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_150",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Cogs_A.usda",
+      "offset": 142216,
+      "count": 36,
+      "source_count": 36
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_151",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Cogs_D.usda",
+      "offset": 142252,
+      "count": 34,
+      "source_count": 34
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_152",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Bottles_B.usda",
+      "offset": 142286,
+      "count": 27,
+      "source_count": 27
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_153",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Bottles_C.usda",
+      "offset": 142313,
+      "count": 135,
+      "source_count": 135
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_154",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Apple_C.usda",
+      "offset": 142448,
+      "count": 52,
+      "source_count": 52
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_155",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Brick_B.usda",
+      "offset": 142500,
+      "count": 148,
+      "source_count": 148
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_156",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Brick_C.usda",
+      "offset": 142648,
+      "count": 64,
+      "source_count": 64
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_157",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Brick_D.usda",
+      "offset": 142712,
+      "count": 61,
+      "source_count": 61
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_158",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Rope_B.usda",
+      "offset": 142773,
+      "count": 17,
+      "source_count": 17
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_159",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Cloth_B.usda",
+      "offset": 142790,
+      "count": 64,
+      "source_count": 64
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_160",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Cable_A.usda",
+      "offset": 142854,
+      "count": 30,
+      "source_count": 30
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_161",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Cloth_A.usda",
+      "offset": 142884,
+      "count": 18,
+      "source_count": 18
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_162",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Junk_C.usda",
+      "offset": 142902,
+      "count": 33,
+      "source_count": 33
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_163",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Junk_D.usda",
+      "offset": 142935,
+      "count": 49,
+      "source_count": 49
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_164",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Paper_D.usda",
+      "offset": 142984,
+      "count": 43,
+      "source_count": 43
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_165",
+      "prototype": "Atlas/Content/Environment/RW/Props/RW_Bone_Pile_02.usda",
+      "offset": 143027,
+      "count": 101,
+      "source_count": 101
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_166",
+      "prototype": "Atlas/Content/Environment/Cmn/Props/Cmn_Bones_Demon_A_BoneClutter_01.usda",
+      "offset": 143128,
+      "count": 180,
+      "source_count": 180
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_167",
+      "prototype": "Atlas/Content/Environment/RW/Props/RW_Bone_Pile_01.usda",
+      "offset": 143308,
+      "count": 97,
+      "source_count": 97
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_168",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_04_Cave.usda",
+      "offset": 143405,
+      "count": 60,
+      "source_count": 60
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_169",
+      "prototype": "Atlas/Content/Lordenfel/Environment/Rocks/SM_Rock_Small_01_Cave.usda",
+      "offset": 143465,
+      "count": 27,
+      "source_count": 27
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_170",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Mines/Props/BC_Mines_MetalBeam_3M_04.usda",
+      "offset": 143492,
+      "count": 189,
+      "source_count": 189
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_171",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Brick_A.usda",
+      "offset": 143681,
+      "count": 123,
+      "source_count": 123
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_172",
+      "prototype": "Atlas/Content/Environment/Cmn/Structures/Towns/Models/Debris/Cmn_Town_Debris_Pile_Brick_C.usda",
+      "offset": 143804,
+      "count": 241,
+      "source_count": 241
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_173",
+      "prototype": "Engine/Content/BasicShapes/Plane.usda",
+      "offset": 144045,
+      "count": 95,
+      "source_count": 95
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_174",
+      "prototype": "Engine/Content/BasicShapes/Plane.usda",
+      "offset": 144140,
+      "count": 80,
+      "source_count": 80
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_175",
+      "prototype": "Engine/Content/BasicShapes/Plane.usda",
+      "offset": 144220,
+      "count": 77,
+      "source_count": 77
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_176",
+      "prototype": "Engine/Content/BasicShapes/Plane.usda",
+      "offset": 144297,
+      "count": 361,
+      "source_count": 361
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_177",
+      "prototype": "Engine/Content/BasicShapes/Plane.usda",
+      "offset": 144658,
+      "count": 116,
+      "source_count": 116
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_178",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Wall_Bottom_B.usda",
+      "offset": 144774,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_179",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Wall_Bottom_A.usda",
+      "offset": 144781,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_180",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Wall_Bottom_C.usda",
+      "offset": 144785,
+      "count": 6,
+      "source_count": 6
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_181",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Wall_Bottom_D.usda",
+      "offset": 144791,
+      "count": 12,
+      "source_count": 12
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_182",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Wall_Corner_A.usda",
+      "offset": 144803,
+      "count": 3,
+      "source_count": 3
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_183",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Wall_Bottom_E.usda",
+      "offset": 144806,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_184",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Ivy/Cmn_Ivy_Wall_Filler_C.usda",
+      "offset": 144813,
+      "count": 3,
+      "source_count": 3
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_185",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_04_A.usda",
+      "offset": 144816,
+      "count": 7,
+      "source_count": 7
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_186",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_04_B.usda",
+      "offset": 144823,
+      "count": 9,
+      "source_count": 9
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_187",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_04_C.usda",
+      "offset": 144832,
+      "count": 9,
+      "source_count": 9
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_188",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_04_C_Broken.usda",
+      "offset": 144841,
+      "count": 4,
+      "source_count": 4
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_189",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_01.usda",
+      "offset": 144845,
+      "count": 19,
+      "source_count": 19
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_190",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_02.usda",
+      "offset": 144864,
+      "count": 16,
+      "source_count": 16
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_191",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_03.usda",
+      "offset": 144880,
+      "count": 13,
+      "source_count": 13
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_192",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_04.usda",
+      "offset": 144893,
+      "count": 18,
+      "source_count": 18
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_193",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_05.usda",
+      "offset": 144911,
+      "count": 17,
+      "source_count": 17
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_194",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/AncientTrees/Cmn_AncientTree_Bush_07.usda",
+      "offset": 144928,
+      "count": 10,
+      "source_count": 10
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_195",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTreeStump_Small_02.usda",
+      "offset": 144938,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_196",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTreeStump_Small_01.usda",
+      "offset": 144940,
+      "count": 2,
+      "source_count": 2
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_197",
+      "prototype": "Atlas/Content/Environment/Cmn/Ruins/Ruin_ArchiKit_PH/BR_Ruins_Debris_D.usda",
+      "offset": 144942,
+      "count": 11,
+      "source_count": 11
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_198",
+      "prototype": "Atlas/Content/Environment/Cmn/Ruins/Ruin_ArchiKit_PH/BR_Ruins_Debris_C.usda",
+      "offset": 144953,
+      "count": 10,
+      "source_count": 10
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_199",
+      "prototype": "Atlas/Content/Environment/Cmn/Ruins/Ruin_ArchiKit_PH/BR_Ruins_Debris_B.usda",
+      "offset": 144963,
+      "count": 16,
+      "source_count": 16
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_200",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/PineTrees/Cmn_PineTree_Big_04.usda",
+      "offset": 144979,
+      "count": 56,
+      "source_count": 56
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_201",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_03.usda",
+      "offset": 145035,
+      "count": 24,
+      "source_count": 24
+    },
+    {
+      "source": "Atlas/Content/Maps/World/Highlands/Overland/Highlands_Foliage.usda",
+      "instancer": "Instances_202",
+      "prototype": "Atlas/Content/Environment/Cmn/Foliage/Tree/Beech/Cmn_Beech_02.usda",
+      "offset": 145059,
+      "count": 2,
+      "source_count": 2
+    }
+  ],
+  "binary": "highlands_ol01_foliage.bytes",
+  "prototypes": 199
+}

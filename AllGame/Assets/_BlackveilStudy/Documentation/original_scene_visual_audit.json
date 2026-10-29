@@ -1,0 +1,1756 @@
+{
+    "scenes": [
+        {
+            "index": 0,
+            "scene": "MainScene",
+            "lightmaps": 0,
+            "lightmapBindings": 0,
+            "renderers": 0,
+            "playerSpawnFound": false,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -27.0,
+                "y": 50.709999084472659,
+                "z": -27.0
+            },
+            "meanBrightness": 0.0891105905175209,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 1,
+            "scene": "MF_BiomeBoss_Sow",
+            "lightmaps": 0,
+            "lightmapBindings": 0,
+            "renderers": 265,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -67.0,
+                "y": 50.709999084472659,
+                "z": -117.5
+            },
+            "meanBrightness": 0.10257326066493988,
+            "darkPixelFraction": 0.24783951044082642,
+            "error": ""
+        },
+        {
+            "index": 2,
+            "scene": "MF_ShopScene",
+            "lightmaps": 4,
+            "lightmapBindings": 111,
+            "renderers": 160,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -13.0,
+                "y": 50.709999084472659,
+                "z": -62.0
+            },
+            "meanBrightness": 0.19217491149902345,
+            "darkPixelFraction": 0.0676543191075325,
+            "error": ""
+        },
+        {
+            "index": 3,
+            "scene": "MF_HealingRoom",
+            "lightmaps": 3,
+            "lightmapBindings": 542,
+            "renderers": 665,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -75.41999816894531,
+                "y": 50.709999084472659,
+                "z": -39.16999816894531
+            },
+            "meanBrightness": 0.22415217757225038,
+            "darkPixelFraction": 0.09685185551643372,
+            "error": ""
+        },
+        {
+            "index": 4,
+            "scene": "MF_BloodBaron",
+            "lightmaps": 1,
+            "lightmapBindings": 580,
+            "renderers": 621,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -33.0,
+                "y": 50.709999084472659,
+                "z": -20.5
+            },
+            "meanBrightness": 0.09952712059020996,
+            "darkPixelFraction": 0.3901234567165375,
+            "error": ""
+        },
+        {
+            "index": 5,
+            "scene": "MF_Factory_05",
+            "lightmaps": 2,
+            "lightmapBindings": 925,
+            "renderers": 1123,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -45.5,
+                "y": 50.709999084472659,
+                "z": -41.5
+            },
+            "meanBrightness": 0.35994234681129458,
+            "darkPixelFraction": 0.00006172839493956417,
+            "error": ""
+        },
+        {
+            "index": 6,
+            "scene": "MF_FactorySmall_01",
+            "lightmaps": 2,
+            "lightmapBindings": 300,
+            "renderers": 344,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -56.5,
+                "y": 50.709999084472659,
+                "z": -28.0
+            },
+            "meanBrightness": 0.21267592906951905,
+            "darkPixelFraction": 0.008148147724568844,
+            "error": ""
+        },
+        {
+            "index": 7,
+            "scene": "MF_Factory_03",
+            "lightmaps": 1,
+            "lightmapBindings": 421,
+            "renderers": 594,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -59.5,
+                "y": 50.709999084472659,
+                "z": -20.0
+            },
+            "meanBrightness": 0.1992580145597458,
+            "darkPixelFraction": 0.13376542925834657,
+            "error": ""
+        },
+        {
+            "index": 8,
+            "scene": "MF_Factory_02",
+            "lightmaps": 2,
+            "lightmapBindings": 250,
+            "renderers": 372,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -34.0,
+                "y": 50.709999084472659,
+                "z": -26.5
+            },
+            "meanBrightness": 0.17976686358451844,
+            "darkPixelFraction": 0.03679012507200241,
+            "error": ""
+        },
+        {
+            "index": 9,
+            "scene": "HO_BiomeBoss_Quincy",
+            "lightmaps": 1,
+            "lightmapBindings": 8,
+            "renderers": 5502,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -145.260009765625,
+                "y": 50.709999084472659,
+                "z": -27.5
+            },
+            "meanBrightness": 0.1450957953929901,
+            "darkPixelFraction": 0.0015432098880410195,
+            "error": ""
+        },
+        {
+            "index": 10,
+            "scene": "GB_LobbyAirship",
+            "lightmaps": 5,
+            "lightmapBindings": 122,
+            "renderers": 284,
+            "playerSpawnFound": true,
+            "cameraFov": 28.0,
+            "cameraNearClip": 20.0,
+            "cameraFarClip": 2300.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -54.5,
+                "y": 50.709999084472659,
+                "z": -19.5
+            },
+            "meanBrightness": 0.14351467788219453,
+            "darkPixelFraction": 0.04694444313645363,
+            "error": ""
+        },
+        {
+            "index": 11,
+            "scene": "MF_Mystery_CasinoRoom",
+            "lightmaps": 3,
+            "lightmapBindings": 657,
+            "renderers": 723,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -42.0,
+                "y": 50.709999084472659,
+                "z": -45.0
+            },
+            "meanBrightness": 0.2366744428873062,
+            "darkPixelFraction": 0.1144753098487854,
+            "error": ""
+        },
+        {
+            "index": 12,
+            "scene": "MF_Boss_Candle",
+            "lightmaps": 3,
+            "lightmapBindings": 770,
+            "renderers": 840,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -48.5,
+                "y": 50.709999084472659,
+                "z": -24.0
+            },
+            "meanBrightness": 0.2487063854932785,
+            "darkPixelFraction": 0.003703703638166189,
+            "error": ""
+        },
+        {
+            "index": 13,
+            "scene": "MF_Boss_SlashBash",
+            "lightmaps": 5,
+            "lightmapBindings": 1930,
+            "renderers": 2204,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -40.0,
+                "y": 50.709999084472659,
+                "z": -27.0
+            },
+            "meanBrightness": 0.2808059751987457,
+            "darkPixelFraction": 0.0034259259700775148,
+            "error": ""
+        },
+        {
+            "index": 14,
+            "scene": "MF_FactorySmall_02",
+            "lightmaps": 1,
+            "lightmapBindings": 440,
+            "renderers": 529,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -44.5,
+                "y": 50.709999084472659,
+                "z": -27.0
+            },
+            "meanBrightness": 0.249874085187912,
+            "darkPixelFraction": 0.05546296387910843,
+            "error": ""
+        },
+        {
+            "index": 15,
+            "scene": "MF_Factory_01",
+            "lightmaps": 2,
+            "lightmapBindings": 789,
+            "renderers": 907,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -38.0,
+                "y": 50.709999084472659,
+                "z": -36.0
+            },
+            "meanBrightness": 0.30041787028312685,
+            "darkPixelFraction": 0.013611110858619213,
+            "error": ""
+        },
+        {
+            "index": 16,
+            "scene": "MF_FactorySmall_03",
+            "lightmaps": 2,
+            "lightmapBindings": 428,
+            "renderers": 543,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -46.5,
+                "y": 50.709999084472659,
+                "z": -49.5
+            },
+            "meanBrightness": 0.22312049567699433,
+            "darkPixelFraction": 0.06040123477578163,
+            "error": ""
+        },
+        {
+            "index": 17,
+            "scene": "MF_Factory_07",
+            "lightmaps": 3,
+            "lightmapBindings": 552,
+            "renderers": 632,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -38.0,
+                "y": 50.709999084472659,
+                "z": -45.5
+            },
+            "meanBrightness": 0.2760491967201233,
+            "darkPixelFraction": 0.004444444552063942,
+            "error": ""
+        },
+        {
+            "index": 18,
+            "scene": "MF_Factory_08",
+            "lightmaps": 3,
+            "lightmapBindings": 859,
+            "renderers": 942,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -57.0,
+                "y": 50.709999084472659,
+                "z": -30.5
+            },
+            "meanBrightness": 0.2185373157262802,
+            "darkPixelFraction": 0.0036419753450900318,
+            "error": ""
+        },
+        {
+            "index": 19,
+            "scene": "MF_Factory_09",
+            "lightmaps": 2,
+            "lightmapBindings": 590,
+            "renderers": 681,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -46.0,
+                "y": 50.709999084472659,
+                "z": -46.5
+            },
+            "meanBrightness": 0.33584076166152956,
+            "darkPixelFraction": 0.0009876543190330268,
+            "error": ""
+        },
+        {
+            "index": 20,
+            "scene": "MF_Smuggler",
+            "lightmaps": 4,
+            "lightmapBindings": 658,
+            "renderers": 684,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -42.0,
+                "y": 50.709999084472659,
+                "z": -45.0
+            },
+            "meanBrightness": 0.24217882752418519,
+            "darkPixelFraction": 0.11395061761140824,
+            "error": ""
+        },
+        {
+            "index": 21,
+            "scene": "MF_Mystery_Chest",
+            "lightmaps": 3,
+            "lightmapBindings": 657,
+            "renderers": 732,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -42.0,
+                "y": 50.709999084472659,
+                "z": -45.0
+            },
+            "meanBrightness": 0.2381991744041443,
+            "darkPixelFraction": 0.1144753098487854,
+            "error": ""
+        },
+        {
+            "index": 22,
+            "scene": "GB_Tutorial_new",
+            "lightmaps": 30,
+            "lightmapBindings": 2064,
+            "renderers": 3292,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -31.0,
+                "y": 50.709999084472659,
+                "z": -29.5
+            },
+            "meanBrightness": 0.16218788921833039,
+            "darkPixelFraction": 0.3173148036003113,
+            "error": ""
+        },
+        {
+            "index": 24,
+            "scene": "HO_Small01",
+            "lightmaps": 2,
+            "lightmapBindings": 149,
+            "renderers": 310,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -19.079999923706056,
+                "y": 50.709999084472659,
+                "z": -5.520000457763672
+            },
+            "meanBrightness": 0.20869749784469605,
+            "darkPixelFraction": 0.013518518768250943,
+            "error": ""
+        },
+        {
+            "index": 25,
+            "scene": "HO_Small02",
+            "lightmaps": 2,
+            "lightmapBindings": 180,
+            "renderers": 341,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -20.139999389648439,
+                "y": 50.709999084472659,
+                "z": -3.0
+            },
+            "meanBrightness": 0.2888454794883728,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 26,
+            "scene": "HO_Small03",
+            "lightmaps": 2,
+            "lightmapBindings": 212,
+            "renderers": 401,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -25.809999465942384,
+                "y": 50.709999084472659,
+                "z": 13.689998626708985
+            },
+            "meanBrightness": 0.24042709171772004,
+            "darkPixelFraction": 0.032592590898275378,
+            "error": ""
+        },
+        {
+            "index": 27,
+            "scene": "HO_Normal02",
+            "lightmaps": 2,
+            "lightmapBindings": 163,
+            "renderers": 372,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -17.380001068115236,
+                "y": 50.709999084472659,
+                "z": -29.229999542236329
+            },
+            "meanBrightness": 0.3034381568431854,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 28,
+            "scene": "HO_Normal03",
+            "lightmaps": 2,
+            "lightmapBindings": 174,
+            "renderers": 440,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -33.15999984741211,
+                "y": 50.709999084472659,
+                "z": -28.549999237060548
+            },
+            "meanBrightness": 0.29725560545921328,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 29,
+            "scene": "HO_Normal04",
+            "lightmaps": 2,
+            "lightmapBindings": 218,
+            "renderers": 563,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -17.700000762939454,
+                "y": 50.709999084472659,
+                "z": -13.479999542236329
+            },
+            "meanBrightness": 0.3178325593471527,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 30,
+            "scene": "HO_Normal05",
+            "lightmaps": 2,
+            "lightmapBindings": 218,
+            "renderers": 589,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -34.77000045776367,
+                "y": 50.709999084472659,
+                "z": -11.800000190734864
+            },
+            "meanBrightness": 0.2781578302383423,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 31,
+            "scene": "HO_Normal06",
+            "lightmaps": 3,
+            "lightmapBindings": 224,
+            "renderers": 589,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -13.680000305175782,
+                "y": 50.709999084472659,
+                "z": -27.709999084472658
+            },
+            "meanBrightness": 0.32250356674194338,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 32,
+            "scene": "HO_Normal07",
+            "lightmaps": 3,
+            "lightmapBindings": 251,
+            "renderers": 615,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -3.799999237060547,
+                "y": 50.709999084472659,
+                "z": -23.079999923706056
+            },
+            "meanBrightness": 0.2873966097831726,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 33,
+            "scene": "HO_Normal08",
+            "lightmaps": 4,
+            "lightmapBindings": 264,
+            "renderers": 591,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -34.220001220703128,
+                "y": 50.709999084472659,
+                "z": -8.549999237060547
+            },
+            "meanBrightness": 0.3006665110588074,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 34,
+            "scene": "HO_Small04",
+            "lightmaps": 3,
+            "lightmapBindings": 227,
+            "renderers": 474,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -13.0,
+                "y": 50.709999084472659,
+                "z": -24.0
+            },
+            "meanBrightness": 0.2720215618610382,
+            "darkPixelFraction": 0.0,
+            "error": ""
+        },
+        {
+            "index": 35,
+            "scene": "HO_Normal01",
+            "lightmaps": 2,
+            "lightmapBindings": 228,
+            "renderers": 476,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -21.020000457763673,
+                "y": 50.709999084472659,
+                "z": -22.639999389648439
+            },
+            "meanBrightness": 0.2654263973236084,
+            "darkPixelFraction": 0.00015432099462486804,
+            "error": ""
+        },
+        {
+            "index": 36,
+            "scene": "HO_ShopScene",
+            "lightmaps": 3,
+            "lightmapBindings": 154,
+            "renderers": 415,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -70.8499984741211,
+                "y": 50.709999084472659,
+                "z": -40.810001373291019
+            },
+            "meanBrightness": 0.34378311038017275,
+            "darkPixelFraction": 0.0001851851848186925,
+            "error": ""
+        },
+        {
+            "index": 37,
+            "scene": "HO_HealingRoom",
+            "lightmaps": 2,
+            "lightmapBindings": 157,
+            "renderers": 415,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.05999755859375,
+                "y": 50.709999084472659,
+                "z": -41.189998626708987
+            },
+            "meanBrightness": 0.2729673385620117,
+            "darkPixelFraction": 0.0016049382975324989,
+            "error": ""
+        },
+        {
+            "index": 38,
+            "scene": "HO_Mystery_CasinoRoom",
+            "lightmaps": 2,
+            "lightmapBindings": 129,
+            "renderers": 366,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.27999877929688,
+                "y": 50.709999084472659,
+                "z": -41.650001525878909
+            },
+            "meanBrightness": 0.27911290526390078,
+            "darkPixelFraction": 0.02064814791083336,
+            "error": ""
+        },
+        {
+            "index": 39,
+            "scene": "HO_Mystery_Chest",
+            "lightmaps": 2,
+            "lightmapBindings": 122,
+            "renderers": 397,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.93000030517578,
+                "y": 50.709999084472659,
+                "z": -41.34000015258789
+            },
+            "meanBrightness": 0.277525395154953,
+            "darkPixelFraction": 0.020154321566224099,
+            "error": ""
+        },
+        {
+            "index": 40,
+            "scene": "HO_Smuggler",
+            "lightmaps": 2,
+            "lightmapBindings": 112,
+            "renderers": 918,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -70.94999694824219,
+                "y": 50.709999084472659,
+                "z": -40.97999954223633
+            },
+            "meanBrightness": 0.23345261812210084,
+            "darkPixelFraction": 0.06509259343147278,
+            "error": ""
+        },
+        {
+            "index": 41,
+            "scene": "HO_ApexSapling",
+            "lightmaps": 2,
+            "lightmapBindings": 213,
+            "renderers": 386,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -56.150001525878909,
+                "y": 50.709999084472659,
+                "z": -51.91999816894531
+            },
+            "meanBrightness": 0.24273939430713654,
+            "darkPixelFraction": 0.017500000074505807,
+            "error": ""
+        },
+        {
+            "index": 42,
+            "scene": "MF_Mystery_Perk",
+            "lightmaps": 3,
+            "lightmapBindings": 657,
+            "renderers": 732,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -42.0,
+                "y": 50.709999084472659,
+                "z": -45.0
+            },
+            "meanBrightness": 0.2388138473033905,
+            "darkPixelFraction": 0.1144753098487854,
+            "error": ""
+        },
+        {
+            "index": 43,
+            "scene": "MF_Mystery_CandleAmbush",
+            "lightmaps": 3,
+            "lightmapBindings": 657,
+            "renderers": 782,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -42.0,
+                "y": 50.709999084472659,
+                "z": -45.0
+            },
+            "meanBrightness": 0.23964256048202516,
+            "darkPixelFraction": 0.11450617015361786,
+            "error": ""
+        },
+        {
+            "index": 44,
+            "scene": "HO_Mystery_Perk",
+            "lightmaps": 2,
+            "lightmapBindings": 117,
+            "renderers": 342,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.93000030517578,
+                "y": 50.709999084472659,
+                "z": -41.34000015258789
+            },
+            "meanBrightness": 0.2780795097351074,
+            "darkPixelFraction": 0.020308641716837884,
+            "error": ""
+        },
+        {
+            "index": 45,
+            "scene": "HO_Mystery_Combat",
+            "lightmaps": 2,
+            "lightmapBindings": 117,
+            "renderers": 348,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.93000030517578,
+                "y": 50.709999084472659,
+                "z": -41.34000015258789
+            },
+            "meanBrightness": 0.2762429416179657,
+            "darkPixelFraction": 0.020154321566224099,
+            "error": ""
+        },
+        {
+            "index": 46,
+            "scene": "GL_Small01",
+            "lightmaps": 2,
+            "lightmapBindings": 86,
+            "renderers": 624,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -3.0,
+                "y": 50.709999084472659,
+                "z": -3.0
+            },
+            "meanBrightness": 0.09615465253591538,
+            "darkPixelFraction": 0.2409876585006714,
+            "error": ""
+        },
+        {
+            "index": 47,
+            "scene": "GL_Normal01",
+            "lightmaps": 3,
+            "lightmapBindings": 264,
+            "renderers": 1548,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -3.0,
+                "y": 50.709999084472659,
+                "z": -12.0
+            },
+            "meanBrightness": 0.08617190271615982,
+            "darkPixelFraction": 0.2976851761341095,
+            "error": ""
+        },
+        {
+            "index": 48,
+            "scene": "GL_Normal02",
+            "lightmaps": 1,
+            "lightmapBindings": 247,
+            "renderers": 1295,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -5.979999542236328,
+                "y": 50.709999084472659,
+                "z": 43.599998474121097
+            },
+            "meanBrightness": 0.1043170616030693,
+            "darkPixelFraction": 0.28459876775741579,
+            "error": ""
+        },
+        {
+            "index": 49,
+            "scene": "GL_Houndmaster",
+            "lightmaps": 1,
+            "lightmapBindings": 245,
+            "renderers": 1421,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -48.47999954223633,
+                "y": 50.709999084472659,
+                "z": -37.90999984741211
+            },
+            "meanBrightness": 0.10583441704511643,
+            "darkPixelFraction": 0.3142283856868744,
+            "error": ""
+        },
+        {
+            "index": 50,
+            "scene": "GL_Small02",
+            "lightmaps": 2,
+            "lightmapBindings": 91,
+            "renderers": 713,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -10.079999923706055,
+                "y": 50.709999084472659,
+                "z": 9.75
+            },
+            "meanBrightness": 0.1011432483792305,
+            "darkPixelFraction": 0.318148136138916,
+            "error": ""
+        },
+        {
+            "index": 51,
+            "scene": "GL_Small03",
+            "lightmaps": 2,
+            "lightmapBindings": 110,
+            "renderers": 602,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -13.109999656677246,
+                "y": 50.709999084472659,
+                "z": 24.0
+            },
+            "meanBrightness": 0.11928164213895798,
+            "darkPixelFraction": 0.19311729073524476,
+            "error": ""
+        },
+        {
+            "index": 52,
+            "scene": "GL_Small04",
+            "lightmaps": 1,
+            "lightmapBindings": 68,
+            "renderers": 479,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -11.300000190734864,
+                "y": 50.709999084472659,
+                "z": 9.779998779296875
+            },
+            "meanBrightness": 0.11218403279781342,
+            "darkPixelFraction": 0.28870370984077456,
+            "error": ""
+        },
+        {
+            "index": 53,
+            "scene": "GL_Small00",
+            "lightmaps": 2,
+            "lightmapBindings": 151,
+            "renderers": 874,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -22.75,
+                "y": 50.709999084472659,
+                "z": 11.0
+            },
+            "meanBrightness": 0.15060755610466004,
+            "darkPixelFraction": 0.03669752925634384,
+            "error": ""
+        },
+        {
+            "index": 54,
+            "scene": "GL_HealingRoom",
+            "lightmaps": 2,
+            "lightmapBindings": 111,
+            "renderers": 607,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -70.68000030517578,
+                "y": 50.709999084472659,
+                "z": -62.869998931884769
+            },
+            "meanBrightness": 0.10237079113721848,
+            "darkPixelFraction": 0.06580246984958649,
+            "error": ""
+        },
+        {
+            "index": 55,
+            "scene": "GL_Mystery_CasinoRoom",
+            "lightmaps": 4,
+            "lightmapBindings": 92,
+            "renderers": 480,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.55000305175781,
+                "y": 50.709999084472659,
+                "z": -63.13999938964844
+            },
+            "meanBrightness": 0.10008808970451355,
+            "darkPixelFraction": 0.09354938566684723,
+            "error": ""
+        },
+        {
+            "index": 56,
+            "scene": "GL_ShopScene",
+            "lightmaps": 2,
+            "lightmapBindings": 96,
+            "renderers": 532,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -70.00999450683594,
+                "y": 50.709999084472659,
+                "z": -61.689998626708987
+            },
+            "meanBrightness": 0.08911075443029404,
+            "darkPixelFraction": 0.3328395187854767,
+            "error": ""
+        },
+        {
+            "index": 57,
+            "scene": "GL_Smuggler",
+            "lightmaps": 2,
+            "lightmapBindings": 93,
+            "renderers": 467,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -70.66999816894531,
+                "y": 50.709999084472659,
+                "z": -62.220001220703128
+            },
+            "meanBrightness": 0.08633104711771012,
+            "darkPixelFraction": 0.38083332777023318,
+            "error": ""
+        },
+        {
+            "index": 58,
+            "scene": "GL_Warden",
+            "lightmaps": 3,
+            "lightmapBindings": 491,
+            "renderers": 2167,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -103.0,
+                "y": 50.709999084472659,
+                "z": -70.0
+            },
+            "meanBrightness": 0.08641815185546875,
+            "darkPixelFraction": 0.37447530031204226,
+            "error": ""
+        },
+        {
+            "index": 59,
+            "scene": "GL_Normal03",
+            "lightmaps": 4,
+            "lightmapBindings": 319,
+            "renderers": 1631,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": 5.0,
+                "y": 50.709999084472659,
+                "z": -20.0
+            },
+            "meanBrightness": 0.08368317782878876,
+            "darkPixelFraction": 0.40805554389953616,
+            "error": ""
+        },
+        {
+            "index": 60,
+            "scene": "GL_Normal04",
+            "lightmaps": 3,
+            "lightmapBindings": 196,
+            "renderers": 1133,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": 26.169998168945314,
+                "y": 50.709999084472659,
+                "z": -16.619998931884767
+            },
+            "meanBrightness": 0.13174308836460114,
+            "darkPixelFraction": 0.08092592656612396,
+            "error": ""
+        },
+        {
+            "index": 61,
+            "scene": "GL_Normal05",
+            "lightmaps": 1,
+            "lightmapBindings": 109,
+            "renderers": 947,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": 14.799999237060547,
+                "y": 50.709999084472659,
+                "z": -15.699999809265137
+            },
+            "meanBrightness": 0.15218962728977204,
+            "darkPixelFraction": 0.06009259074926376,
+            "error": ""
+        },
+        {
+            "index": 62,
+            "scene": "GL_Normal06",
+            "lightmaps": 3,
+            "lightmapBindings": 165,
+            "renderers": 1095,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": 23.0,
+                "y": 50.709999084472659,
+                "z": -11.0
+            },
+            "meanBrightness": 0.11967752873897553,
+            "darkPixelFraction": 0.08907407522201538,
+            "error": ""
+        },
+        {
+            "index": 63,
+            "scene": "GL_Normal07",
+            "lightmaps": 3,
+            "lightmapBindings": 230,
+            "renderers": 1564,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": 16.0,
+                "y": 50.709999084472659,
+                "z": -30.360000610351564
+            },
+            "meanBrightness": 0.13287100195884705,
+            "darkPixelFraction": 0.058580245822668079,
+            "error": ""
+        },
+        {
+            "index": 64,
+            "scene": "GL_Normal08",
+            "lightmaps": 2,
+            "lightmapBindings": 105,
+            "renderers": 690,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": 35.02000045776367,
+                "y": 50.709999084472659,
+                "z": 5.659999847412109
+            },
+            "meanBrightness": 0.08591901510953903,
+            "darkPixelFraction": 0.1653086394071579,
+            "error": ""
+        },
+        {
+            "index": 65,
+            "scene": "MF_Mystery_PerkPlus",
+            "lightmaps": 3,
+            "lightmapBindings": 657,
+            "renderers": 732,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -42.0,
+                "y": 50.709999084472659,
+                "z": -45.0
+            },
+            "meanBrightness": 0.2388138473033905,
+            "darkPixelFraction": 0.1144753098487854,
+            "error": ""
+        },
+        {
+            "index": 66,
+            "scene": "GL_Mystery_Combat",
+            "lightmaps": 4,
+            "lightmapBindings": 92,
+            "renderers": 469,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.55000305175781,
+                "y": 50.709999084472659,
+                "z": -63.13999938964844
+            },
+            "meanBrightness": 0.10008914768695831,
+            "darkPixelFraction": 0.09376543015241623,
+            "error": ""
+        },
+        {
+            "index": 67,
+            "scene": "GL_Mystery_Perk",
+            "lightmaps": 4,
+            "lightmapBindings": 92,
+            "renderers": 460,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.55000305175781,
+                "y": 50.709999084472659,
+                "z": -63.13999938964844
+            },
+            "meanBrightness": 0.10008224099874497,
+            "darkPixelFraction": 0.09327160567045212,
+            "error": ""
+        },
+        {
+            "index": 68,
+            "scene": "GL_Mystery_Chest",
+            "lightmaps": 4,
+            "lightmapBindings": 92,
+            "renderers": 510,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.55000305175781,
+                "y": 50.709999084472659,
+                "z": -63.13999938964844
+            },
+            "meanBrightness": 0.10008865594863892,
+            "darkPixelFraction": 0.09327160567045212,
+            "error": ""
+        },
+        {
+            "index": 69,
+            "scene": "GL_Mystery_PerkPlus",
+            "lightmaps": 4,
+            "lightmapBindings": 92,
+            "renderers": 460,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.55000305175781,
+                "y": 50.709999084472659,
+                "z": -63.13999938964844
+            },
+            "meanBrightness": 0.10010377317667008,
+            "darkPixelFraction": 0.09330246597528458,
+            "error": ""
+        },
+        {
+            "index": 70,
+            "scene": "HO_Mystery_PerkPlus",
+            "lightmaps": 2,
+            "lightmapBindings": 117,
+            "renderers": 342,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.93000030517578,
+                "y": 50.709999084472659,
+                "z": -41.34000015258789
+            },
+            "meanBrightness": 0.2780824303627014,
+            "darkPixelFraction": 0.020061727613210679,
+            "error": ""
+        },
+        {
+            "index": 71,
+            "scene": "MF_Mystery_Empty",
+            "lightmaps": 3,
+            "lightmapBindings": 657,
+            "renderers": 732,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -42.0,
+                "y": 50.709999084472659,
+                "z": -45.0
+            },
+            "meanBrightness": 0.23881372809410096,
+            "darkPixelFraction": 0.1144753098487854,
+            "error": ""
+        },
+        {
+            "index": 72,
+            "scene": "HO_Mystery_Empty",
+            "lightmaps": 3,
+            "lightmapBindings": 112,
+            "renderers": 342,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.93000030517578,
+                "y": 50.709999084472659,
+                "z": -41.34000015258789
+            },
+            "meanBrightness": 0.27808746695518496,
+            "darkPixelFraction": 0.020185185596346856,
+            "error": ""
+        },
+        {
+            "index": 73,
+            "scene": "GL_Mystery_Empty",
+            "lightmaps": 4,
+            "lightmapBindings": 92,
+            "renderers": 460,
+            "playerSpawnFound": true,
+            "cameraFov": 30.0,
+            "cameraNearClip": 0.30000001192092898,
+            "cameraFarClip": 600.0,
+            "cameraEulerAngles": {
+                "x": 52.58212661743164,
+                "y": 45.0,
+                "z": 0.0
+            },
+            "cameraPosition": {
+                "x": -71.55000305175781,
+                "y": 50.709999084472659,
+                "z": -63.13999938964844
+            },
+            "meanBrightness": 0.10008224099874497,
+            "darkPixelFraction": 0.09327160567045212,
+            "error": ""
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+*.bytes filter=lfs diff=lfs merge=lfs -text
+*.meshbin filter=lfs diff=lfs merge=lfs -text
+*.bundle filter=lfs diff=lfs merge=lfs -text
+AllGame/Assets/_BlackveilStudy/OriginalScenes/BakedMeshes/level58.asset filter=lfs diff=lfs merge=lfs -text
+AllGame/Assets/_BlackveilStudy/OriginalScenes/BakedMeshes/level22.asset filter=lfs diff=lfs merge=lfs -text

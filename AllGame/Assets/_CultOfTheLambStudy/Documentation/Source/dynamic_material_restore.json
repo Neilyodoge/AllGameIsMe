@@ -1,0 +1,1052 @@
+[
+  {
+    "hierarchy": "黑暗森林首领房_hierarchy.json",
+    "node": "-604832231651501571",
+    "component": "-8218068629068411821",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3100722000150615160
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -6397325214969629197
+      },
+      "m_Name": "",
+      "shaderFamily": "DecalSpriteLighting",
+      "blendMode": 10,
+      "renderMode": 0,
+      "maskMode": 0,
+      "maskBehaviour": 0,
+      "overlayColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "overlayTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "overlayTextureOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "overlayTextureScale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "framebufferEnabled": 0,
+      "unifiedGrabEnabled": 0,
+      "shareMaterial": 0,
+      "blendMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "componentExtensionState": {
+        "extendedComponent": {
+          "m_FileID": 0,
+          "m_PathID": -9024560742097940665
+        },
+        "shaderProperties": [
+          {
+            "name": "_MainTex",
+            "type": 3,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 3,
+              "m_PathID": -2189909299317943955
+            }
+          },
+          {
+            "name": "_MainTex_ST",
+            "type": 1,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_Color",
+            "type": 0,
+            "colorValue": {
+              "r": 1.0,
+              "g": 0.45098039507865906,
+              "b": 0.3921568691730499,
+              "a": 0.501960813999176
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_TexA",
+            "type": 3,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_InvertOn",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_ShadowColor",
+            "type": 0,
+            "colorValue": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.699999988079071,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_LightThreshold",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_LightClamp",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_BloomAmnt",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_DistortAmnt",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.5,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_WaveSpeed",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_WaveScale",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_SrcBlend",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_DstBlend",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      },
+      "stencilId": 1
+    }
+  },
+  {
+    "hierarchy": "黑暗森林首领房_hierarchy.json",
+    "node": "9109926201031988217",
+    "component": "-4911975986220810028",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -5472725889373143126
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -6397325214969629197
+      },
+      "m_Name": "",
+      "shaderFamily": "DecalSpriteLighting",
+      "blendMode": 10,
+      "renderMode": 0,
+      "maskMode": 0,
+      "maskBehaviour": 0,
+      "overlayColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "overlayTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "overlayTextureOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "overlayTextureScale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "framebufferEnabled": 0,
+      "unifiedGrabEnabled": 0,
+      "shareMaterial": 0,
+      "blendMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "componentExtensionState": {
+        "extendedComponent": {
+          "m_FileID": 0,
+          "m_PathID": 7157701161455702623
+        },
+        "shaderProperties": [
+          {
+            "name": "_MainTex",
+            "type": 3,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 3,
+              "m_PathID": -2189909299317943955
+            }
+          },
+          {
+            "name": "_MainTex_ST",
+            "type": 1,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_Color",
+            "type": 0,
+            "colorValue": {
+              "r": 1.0,
+              "g": 0.45098039507865906,
+              "b": 0.3921568691730499,
+              "a": 0.501960813999176
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_TexA",
+            "type": 3,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_InvertOn",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_ShadowColor",
+            "type": 0,
+            "colorValue": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.699999988079071,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_LightThreshold",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_LightClamp",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_BloomAmnt",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_DistortAmnt",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.5,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_WaveSpeed",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_WaveScale",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_SrcBlend",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_DstBlend",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      },
+      "stencilId": 1
+    }
+  },
+  {
+    "hierarchy": "黑暗森林首领房资源_hierarchy.json",
+    "node": "-1100598503816750872",
+    "component": "2077194963172585903",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 2823947346211532842
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": -6397325214969629197
+      },
+      "m_Name": "",
+      "shaderFamily": "DecalSpriteLighting",
+      "blendMode": 23,
+      "renderMode": 0,
+      "maskMode": 0,
+      "maskBehaviour": 0,
+      "overlayColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "overlayTexture": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "overlayTextureOffset": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "overlayTextureScale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "framebufferEnabled": 0,
+      "unifiedGrabEnabled": 0,
+      "shareMaterial": 0,
+      "blendMaterial": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "componentExtensionState": {
+        "extendedComponent": {
+          "m_FileID": 0,
+          "m_PathID": 3073624549719331488
+        },
+        "shaderProperties": [
+          {
+            "name": "_MainTex",
+            "type": 3,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 6,
+              "m_PathID": -4492858769948732864
+            }
+          },
+          {
+            "name": "_MainTex_ST",
+            "type": 1,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_Color",
+            "type": 0,
+            "colorValue": {
+              "r": 1.0,
+              "g": 0.27450981736183167,
+              "b": 0.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_TexA",
+            "type": 3,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_InvertOn",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_ShadowColor",
+            "type": 0,
+            "colorValue": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.699999988079071,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_LightThreshold",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_LightClamp",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_BloomAmnt",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_DistortAmnt",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.5,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_WaveSpeed",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_WaveScale",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_SrcBlend",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          },
+          {
+            "name": "_DstBlend",
+            "type": 2,
+            "colorValue": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0
+            },
+            "vectorValue": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "floatValue": 0.0,
+            "textureValue": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        ]
+      },
+      "stencilId": 1
+    }
+  }
+]

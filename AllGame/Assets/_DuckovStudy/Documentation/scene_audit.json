@@ -1,0 +1,34 @@
+{
+    "scene": "Assets/_DuckovStudy/Scenes/逃离鸭科夫·教学关卡.unity",
+    "graphicsDevice": "Direct3D11",
+    "renderPipeline": "Duckov-URP",
+    "gameObjects": 3849,
+    "meshRenderers": 1948,
+    "visibleMeshRenderers": 1356,
+    "lights": 27,
+    "colliders": 2320,
+    "terrains": 1,
+    "terrainLayers": 3,
+    "missingMeshes": 0,
+    "missingMaterials": 2,
+    "screenshot": "Logs/DuckovBuild/逃离鸭科夫教学关卡.png",
+    "screenshotError": "",
+    "cameraVisibleSamples": [
+        "SodaPointLight_3 | (483.60, 3.31, 98.03) | 7",
+        "Wall3X3_Thick_Prototype_139 | (487.50, 1.50, 94.00) | 487",
+        "Wall3X3_Thick_Prototype_50 | (490.50, 1.50, 94.00) | 487",
+        "Wall3X3_Thick_Prototype_4 | (484.50, 1.50, 94.00) | 487",
+        "Wall3X3_Prototype_5 | (487.84, 1.50, 95.50) | 487",
+        "Pfb_Speaker_2 | (488.15, 2.54, 100.96) | 11",
+        "SodaPointLight_5 | (497.85, 3.47, 100.90) | 7",
+        "Wall3X3_Thick_Prototype_7 | (493.50, 1.50, 94.00) | 487",
+        "Wall3X3_Thick_Prototype_137 | (481.50, 1.50, 94.00) | 487",
+        "Wall02x04_Prototype_11 | (488.14, 1.50, 97.10) | 487",
+        "Wall02x04_Prototype_20 | (487.54, 1.50, 97.10) | 487",
+        "SM_PaperBox_01_16 | (481.63, 1.53, 95.07) | 109"
+    ],
+    "centerHit": "GroundFace | (483.31, 0.00, 96.69)",
+    "issues": [
+        "原版 CloudShadow 的运行时材质尚未复原"
+    ]
+}

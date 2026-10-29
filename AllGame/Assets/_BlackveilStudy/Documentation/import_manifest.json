@@ -1,0 +1,407 @@
+{
+  "source": "D:\\BaiduNetdiskDownload\\Raiders.of.Blackveil.Build.24202833\\Raiders.of.Blackveil.Build.24202833\\RoB_Data\\resources.assets",
+  "unityVersion": "2022.3.62f3",
+  "prefabs": [
+    {
+      "name": "BarrelDestructable",
+      "category": "Destructibles",
+      "sourcePathId": "13552",
+      "meshPath": "Assets/_BlackveilStudy/Art/Meshes/resources.assets__BarrelDestructable__1929.obj",
+      "materials": [
+        {
+          "name": "WoodPlanks_Outline",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__WoodPlanks_Outline__307.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/sharedassets0.assets__WoodPlanks_B__877.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/sharedassets0.assets__WoodPlanks_N__902.png",
+          "color": [
+            0.6039215922355652,
+            0.5011802911758423,
+            0.3810745179653168,
+            1.0
+          ]
+        },
+        {
+          "name": "IronPlatingAlt_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__IronPlatingAlt_Interactable__280.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__MetalPlating_N__990.png",
+          "color": [
+            0.30104130506515503,
+            0.3534736931324005,
+            0.38679248094558716,
+            1.0
+          ]
+        }
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "BarrelExplosive",
+      "category": "Traps",
+      "sourcePathId": "9944",
+      "meshPath": "Assets/_BlackveilStudy/Art/Meshes/resources.assets__BarrelExplosive__2123.obj",
+      "materials": [
+        {
+          "name": "WoodPlanks_Explosive",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__WoodPlanks_Explosive__305.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/sharedassets0.assets__WoodPlanks_B__877.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/sharedassets0.assets__WoodPlanks_N__902.png",
+          "color": [
+            0.8509804010391235,
+            0.5079745054244995,
+            0.49527060985565186,
+            1.0
+          ]
+        },
+        {
+          "name": "IronPlatingAlt_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__IronPlatingAlt_Interactable__280.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__MetalPlating_N__990.png",
+          "color": [
+            0.30104130506515503,
+            0.3534736931324005,
+            0.38679248094558716,
+            1.0
+          ]
+        }
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        -3.774895063202166e-08,
+        0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "PipeBarrier",
+      "category": "Environment",
+      "sourcePathId": "7957",
+      "meshPath": "Assets/_BlackveilStudy/Art/Meshes/resources.assets__PipeBarrier__1994.obj",
+      "materials": [
+        {
+          "name": "Brass_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Brass_Interactable__273.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "",
+          "color": [
+            0.4540000259876251,
+            0.36771947145462036,
+            0.2896561324596405,
+            1.0
+          ]
+        }
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        -0.7071068286895752,
+        0.0,
+        -0.0,
+        0.7071067094802856
+      ]
+    },
+    {
+      "name": "PressurePlate",
+      "category": "Traps",
+      "sourcePathId": "8300",
+      "meshPath": "Assets/_BlackveilStudy/Art/Meshes/resources.assets__PressurePlate__2071.obj",
+      "materials": [
+        {
+          "name": "MetalPlating_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__MetalPlating_Interactable__283.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__MF_Metal_Brass_B__1016.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__MetalPlating_N__990.png",
+          "color": [
+            0.698113203048706,
+            0.6776394248008728,
+            0.6553043723106384,
+            1.0
+          ]
+        }
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        -3.774895063202166e-08,
+        0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "FirepitCauldron",
+      "category": "Environment",
+      "sourcePathId": "5996",
+      "meshPath": "Assets/_BlackveilStudy/Art/Meshes/resources.assets__FirepitCauldron__1964.obj",
+      "materials": [
+        {
+          "name": "StoneBricks_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__StoneBricks_Interactable__296.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__StoneBricks_B__602.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__StoneBricks_N__415.png",
+          "color": [
+            0.5041829943656921,
+            0.4968405067920685,
+            0.5188679099082947,
+            1.0
+          ]
+        },
+        {
+          "name": "MetalPlating_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__MetalPlating_Interactable__283.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__MF_Metal_Brass_B__1016.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__MetalPlating_N__990.png",
+          "color": [
+            0.698113203048706,
+            0.6776394248008728,
+            0.6553043723106384,
+            1.0
+          ]
+        },
+        {
+          "name": "MetalPlating_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__MetalPlating_Interactable__283.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__MF_Metal_Brass_B__1016.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__MetalPlating_N__990.png",
+          "color": [
+            0.698113203048706,
+            0.6776394248008728,
+            0.6553043723106384,
+            1.0
+          ]
+        },
+        {
+          "name": "StoneBricksDark_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__StoneBricksDark_Interactable__295.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__StoneBricks_B__602.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__StoneBricks_N__415.png",
+          "color": [
+            0.5382698774337769,
+            0.5685943961143494,
+            0.6037735939025879,
+            1.0
+          ]
+        }
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Cannon_A",
+      "category": "Props",
+      "sourcePathId": "10217",
+      "meshPath": "Assets/_BlackveilStudy/Art/Meshes/resources.assets__Cannon_A__1965.obj",
+      "materials": [
+        {
+          "name": "Wood_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Wood_Interactable__308.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/sharedassets0.assets__Wood_B__844.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__Wood_N__951.png",
+          "color": [
+            0.6029999852180481,
+            0.5250820517539978,
+            0.4750047028064728,
+            1.0
+          ]
+        },
+        {
+          "name": "Rope_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Rope_Interactable__288.mat",
+          "baseTexturePath": "Assets/_BlackveilStudy/Art/Textures/resources.assets__Cloth_B__1874.png",
+          "normalTexturePath": "Assets/_BlackveilStudy/Art/Textures/sharedassets0.assets__Cloth_N__882.png",
+          "color": [
+            0.38999998569488525,
+            0.3625352084636688,
+            0.29936617612838745,
+            1.0
+          ]
+        },
+        {
+          "name": "Steel_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Steel_Interactable__294.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "",
+          "color": [
+            0.349056601524353,
+            0.349056601524353,
+            0.349056601524353,
+            1.0
+          ]
+        },
+        {
+          "name": "Iron_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Iron_Interactable__282.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "",
+          "color": [
+            0.20985954999923706,
+            0.22746068239212036,
+            0.2409999966621399,
+            1.0
+          ]
+        },
+        {
+          "name": "Brass_Interactable",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Brass_Interactable__273.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "",
+          "color": [
+            0.4540000259876251,
+            0.36771947145462036,
+            0.2896561324596405,
+            1.0
+          ]
+        }
+      ],
+      "scale": [
+        0.009999999776482582,
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.0,
+        0.7071067094802856
+      ]
+    },
+    {
+      "name": "Vase1",
+      "category": "Props",
+      "sourcePathId": "5012",
+      "meshPath": "Assets/_BlackveilStudy/Art/Meshes/resources.assets__Vase1__2121.obj",
+      "materials": [
+        {
+          "name": "Material.001",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Material.001__336.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "",
+          "color": [
+            0.43701601028442383,
+            0.25839558243751526,
+            0.6132075786590576,
+            1.0
+          ]
+        },
+        {
+          "name": "Material.002",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Material.002__337.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "",
+          "color": [
+            0.735286295413971,
+            0.5880188941955566,
+            0.43073102831840515,
+            1.0
+          ]
+        }
+      ],
+      "scale": [
+        0.5553992986679077,
+        0.5553992986679077,
+        0.5553992986679077
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Vase2",
+      "category": "Props",
+      "sourcePathId": "5013",
+      "meshPath": "Assets/_BlackveilStudy/Art/Meshes/resources.assets__Vase2__2007.obj",
+      "materials": [
+        {
+          "name": "Material.002",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Material.002__337.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "",
+          "color": [
+            0.735286295413971,
+            0.5880188941955566,
+            0.43073102831840515,
+            1.0
+          ]
+        },
+        {
+          "name": "Material.001",
+          "assetPath": "Assets/_BlackveilStudy/Art/Materials/resources.assets__Material.001__336.mat",
+          "baseTexturePath": "",
+          "normalTexturePath": "",
+          "color": [
+            0.43701601028442383,
+            0.25839558243751526,
+            0.6132075786590576,
+            1.0
+          ]
+        }
+      ],
+      "scale": [
+        0.3600643575191498,
+        0.3600643575191498,
+        0.3600643575191498
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ]
+    }
+  ],
+  "uiTextures": [
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__EndScreen_VeryLarge_Plate_BG_Defeated__406.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Dialogue_Character_Belmont__420.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Class_Fluid_SingleItem_Mage__423.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Dialogue_Character_Muriel__441.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Dialogue_Character_LesCargo__613.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__EndScreen_Skull_Icon__656.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Dialogue_Character_Atlas__783.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Class_Fluid_SingleItem_Assassin__976.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__RaidMap_Biome2_Highlight__1012.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__EndScreen_SkullOnly_Icon__1019.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__RaidMap_Biome3_Highlight__1094.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Class_Fluid_SingleItem_Monk__1458.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Class_Fluid_SingleItem_Priest__1560.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Class_Fluid_SingleItem_Warlock__1767.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__EndScreen_VeryLarge_Plate_BG_KnockedOut__1807.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Class_Fluid_SingleItem_Druid__1816.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__RaidMap_Biome1_Highlight__1830.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Class_Fluid_SingleItem_Guardian__1840.png",
+    "Assets/_BlackveilStudy/Art/UI/resources.assets__Class_Fluid_SingleItem_Warrior__1919.png"
+  ]
+}

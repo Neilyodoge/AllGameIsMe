@@ -1,0 +1,210 @@
+{
+  "settings": [
+    {
+      "kind": "home",
+      "sourceKey": "cab-70987922256d1a1f73521b843388acd0_8641891483880301593",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 956768034989617035
+        },
+        "m_Name": "BiomeLightingSettings_Simple_Day",
+        "m_unscaledTime": 0,
+        "m_ambientColour": {
+          "r": 0.3490196168422699,
+          "g": 0.26274511218070984,
+          "b": 0.2636125683784485,
+          "a": 1.0
+        },
+        "m_directionalLightColor": {
+          "r": 1.0,
+          "g": 0.8051470518112183,
+          "b": 0.5,
+          "a": 1.0
+        },
+        "m_directionalLightIntensity": 1.0,
+        "m_ShadowStrength": 0.699999988079071,
+        "m_lightRotation": {
+          "x": -20.0,
+          "y": 30.0,
+          "z": 0.0
+        },
+        "m_globalHighlightColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "m_globalShadowColor": {
+          "r": 0.0,
+          "g": 0.20361995697021484,
+          "b": 1.0,
+          "a": 0.7686274647712708
+        },
+        "m_LutTexture_Shadow": {
+          "m_FileID": 0,
+          "m_PathID": 3382348947066789953
+        },
+        "m_LutTexture_Lit": {
+          "m_FileID": 0,
+          "m_PathID": -341853384614294567
+        },
+        "m_StencilInfluence": 0.8999999761581421,
+        "m_exposure": 1.149999976158142,
+        "m_fogColor": {
+          "r": 0.07410000264644623,
+          "g": 0.0,
+          "b": 0.1289999932050705,
+          "a": 1.0
+        },
+        "m_fogDist": {
+          "x": 10.0,
+          "y": 15.0
+        },
+        "m_fogHeight": 0.10000000149011612,
+        "m_fogSpread": 1.0,
+        "m_godRayColor": {
+          "r": 0.35849058628082275,
+          "g": 0.30353179574012756,
+          "b": 0.1860092580318451,
+          "a": 1.0
+        },
+        "m_ScreenSpaceOverlayMat": {
+          "m_FileID": 19,
+          "m_PathID": -9094536548194831152
+        },
+        "overrideLightingProperties": {
+          "UnscaledTime": 0,
+          "Enabled": 0,
+          "AmbientColor": 0,
+          "DirectionalLightColor": 0,
+          "DirectionalLightIntensity": 0,
+          "ShadowStrength": 0,
+          "LightRotation": 0,
+          "GlobalHighlightColor": 0,
+          "GlobalShadowColor": 0,
+          "LUTTextureShadow": 0,
+          "LUTTextureLit": 0,
+          "StencilInfluence": 0,
+          "Exposure": 0,
+          "FogColor": 0,
+          "FogDist": 0,
+          "FogHeight": 0,
+          "FogSpread": 0,
+          "GodRayColor": 0,
+          "ScreenSpaceOverlayMat": 0
+        }
+      },
+      "m_LutTexture_Shadow": "CultLightingTextures/cab-70987922256d1a1f73521b843388acd0_3382348947066789953",
+      "m_LutTexture_Lit": "CultLightingTextures/cab-70987922256d1a1f73521b843388acd0_-341853384614294567"
+    },
+    {
+      "kind": "battle",
+      "sourceKey": "cab-70987922256d1a1f73521b843388acd0_-3475088188903838776",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 956768034989617035
+        },
+        "m_Name": "BiomeLightingSettings_Boss_1",
+        "m_unscaledTime": 0,
+        "m_ambientColour": {
+          "r": 0.007653987966477871,
+          "g": 0.1463257074356079,
+          "b": 0.8113207817077637,
+          "a": 1.0
+        },
+        "m_directionalLightColor": {
+          "r": 0.7012078762054443,
+          "g": 0.7474510073661804,
+          "b": 0.8509804010391235,
+          "a": 1.0
+        },
+        "m_directionalLightIntensity": 0.75,
+        "m_ShadowStrength": 0.5849999785423279,
+        "m_lightRotation": {
+          "x": -20.0,
+          "y": -60.0,
+          "z": 0.0
+        },
+        "m_globalHighlightColor": {
+          "r": 1.0,
+          "g": 0.6442570686340332,
+          "b": 0.3537735939025879,
+          "a": 1.0
+        },
+        "m_globalShadowColor": {
+          "r": 0.045664362609386444,
+          "g": 0.0,
+          "b": 0.12264150381088257,
+          "a": 1.0
+        },
+        "m_LutTexture_Shadow": {
+          "m_FileID": 0,
+          "m_PathID": 3334394142699190445
+        },
+        "m_LutTexture_Lit": {
+          "m_FileID": 0,
+          "m_PathID": -341853384614294567
+        },
+        "m_StencilInfluence": 0.9150000214576721,
+        "m_exposure": 1.149999976158142,
+        "m_fogColor": {
+          "r": 0.08687194436788559,
+          "g": 0.06821822375059128,
+          "b": 0.19811320304870605,
+          "a": 1.0
+        },
+        "m_fogDist": {
+          "x": 10.0,
+          "y": 30.0
+        },
+        "m_fogHeight": 0.5,
+        "m_fogSpread": 1.0,
+        "m_godRayColor": {
+          "r": 1.0,
+          "g": 0.19178086519241333,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "m_ScreenSpaceOverlayMat": {
+          "m_FileID": 0,
+          "m_PathID": -4109160672542553359
+        },
+        "overrideLightingProperties": {
+          "UnscaledTime": 0,
+          "Enabled": 1,
+          "AmbientColor": 1,
+          "DirectionalLightColor": 1,
+          "DirectionalLightIntensity": 1,
+          "ShadowStrength": 1,
+          "LightRotation": 1,
+          "GlobalHighlightColor": 1,
+          "GlobalShadowColor": 1,
+          "LUTTextureShadow": 1,
+          "LUTTextureLit": 1,
+          "StencilInfluence": 1,
+          "Exposure": 0,
+          "FogColor": 1,
+          "FogDist": 1,
+          "FogHeight": 0,
+          "FogSpread": 0,
+          "GodRayColor": 1,
+          "ScreenSpaceOverlayMat": 1
+        }
+      },
+      "m_LutTexture_Shadow": "CultLightingTextures/cab-70987922256d1a1f73521b843388acd0_3334394142699190445",
+      "m_LutTexture_Lit": "CultLightingTextures/cab-70987922256d1a1f73521b843388acd0_-341853384614294567"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 958d7a5245e6b7341a0d022018cbdb86, type: 3}
+  m_Name: RaidVisualCatalog
+  m_EditorClassIdentifier: 
+  championMeshes:
+  - {fileID: 8811125786181928084, guid: 861c7d0e374f3084ca06567d92335e33, type: 3}
+  - {fileID: 9056736640213507442, guid: ee793174e44133048a82082d13e066a8, type: 3}
+  - {fileID: 3251002101996322217, guid: 3d3a89c043a9c5d47bb058f0c94eabdf, type: 3}
+  - {fileID: 6753114992521306076, guid: f22d7a436b4193c44a6eb48789a69cac, type: 3}
+  - {fileID: 8905516305050932579, guid: 85f07d123759484428b8e71017ea0dcf, type: 3}
+  - {fileID: -9085610367202058008, guid: 32adb8d8057fa3947adc83ca62721572, type: 3}
+  championTextures:
+  - {fileID: 2800000, guid: ac8f904e592b91d4398eda0262412bae, type: 3}
+  - {fileID: 2800000, guid: 759fe305d98ea874cb439c0fc2b0f58f, type: 3}
+  - {fileID: 2800000, guid: 9c9b36050f950974a808bf09c556dab6, type: 3}
+  - {fileID: 2800000, guid: 5f731878296feb348a86bb9085199c0c, type: 3}
+  - {fileID: 2800000, guid: d7680e41b3e0d39439f87ea5494d7bf1, type: 3}
+  - {fileID: 2800000, guid: bf21bb9bf6a4708448d5092733bb50ea, type: 3}
+  enemyMeshes:
+  - {fileID: -816759676997927274, guid: 42b67b1c7063b2245a3055ea8791c777, type: 3}
+  - {fileID: -491246719798151043, guid: 945ca0a42ecf9ed4aaaf70cc7b061e73, type: 3}
+  - {fileID: 171287065321099711, guid: 2805227824f51f643972ce4d2a5e2eed, type: 3}
+  - {fileID: 937798613894911078, guid: 57a527e1bf64cbf43bf612a1f0868a2c, type: 3}
+  - {fileID: 8936415574632704963, guid: fbc9bceca1ce4cc4a8ec6196d3b12bae, type: 3}
+  - {fileID: 8719087250786080788, guid: ad7e217c557380747948fb9f093b1a66, type: 3}
+  - {fileID: 2527725130636179304, guid: f17286a709cdf92468bfef36a1765dd7, type: 3}
+  - {fileID: -3136629731629039603, guid: ef2d06e8c3181f54590a0b0146c9f3cb, type: 3}
+  - {fileID: 5983338237899615440, guid: 71ebb90bf95e89e4a94d132550b2581a, type: 3}
+  - {fileID: 2130571957694966797, guid: 026d2b8c1f1281447aba414956594852, type: 3}
+  - {fileID: -1936864036118529996, guid: caf0c5501e3bad742a9f22490eb28a84, type: 3}
+  - {fileID: 492486154790993175, guid: dddb6f6afe7a1f84fa74e8e098bf645f, type: 3}
+  - {fileID: 5565414527133756712, guid: 91c9f021045ff8944ac439b6560e0421, type: 3}
+  enemyTextures:
+  - {fileID: 2800000, guid: df45ec524113d24488cf88b9715145e9, type: 3}
+  - {fileID: 2800000, guid: c98aafcbdbaf9de428a35c5fb8f59fca, type: 3}
+  - {fileID: 2800000, guid: 90890f4362f065d46b3993c8894e7412, type: 3}
+  - {fileID: 2800000, guid: 57398337ad871594c91bc2f42e7cf50e, type: 3}
+  - {fileID: 2800000, guid: 6f96ec7bc1dee674585347d61093bf19, type: 3}
+  - {fileID: 2800000, guid: 8e0d43d0c435eaf4f92d7f30914de537, type: 3}
+  - {fileID: 2800000, guid: ecbb781f0c4c39a4e9e3ad0e233f7836, type: 3}
+  - {fileID: 2800000, guid: a863eb0179b57b94b9fd3e5047c451f8, type: 3}
+  - {fileID: 2800000, guid: 4ca447bc900d6ed4f820e87dbff84ab0, type: 3}
+  - {fileID: 2800000, guid: 286c8adb33db0e049b7e863396eecf27, type: 3}
+  - {fileID: 2800000, guid: ade5a17953c3ca04ba4f2f818976ed3a, type: 3}
+  - {fileID: 2800000, guid: b6df53908acd17e46b04678f1ccff614, type: 3}
+  - {fileID: 0}
+  enemyZUp: 01010001010101000001010001
+  beatriceManeaterMesh: {fileID: -8873406704415365532, guid: 75bd2868f121b374ab36510ce77e7e17,
+    type: 3}
+  beatriceManeaterTexture: {fileID: 2800000, guid: 116e9b2fffdd4b5458f3cfd2d6addfbe,
+    type: 3}
+  beatriceLotusMesh: {fileID: -2268093539215955415, guid: 25411a654a102b94f89e6c8038d813ca,
+    type: 3}
+  beatriceLotusTexture: {fileID: 2800000, guid: 69a92430fb6e67c43872ec2126674dca,
+    type: 3}
+  arrowMesh: {fileID: 2240427424276787936, guid: 88194775513256d448e30af0b330995a,
+    type: 3}
+  circleMesh: {fileID: 5619433150986157362, guid: c98099746d6b7e34c89a2394f61d2394,
+    type: 3}
+  arrowTexture: {fileID: 2800000, guid: e768d875b041a6c4a81cc541b4241383, type: 3}
+  fireballTexture: {fileID: 2800000, guid: 54cee6a69c41fcf42afa39ee28811e00, type: 3}
+  telegraphTexture: {fileID: 2800000, guid: 2dfd98f09fe24b14dbfcb603eda7a3a6, type: 3}
+  portalTexture: {fileID: 2800000, guid: 31d1bab7df4164443a8730d9f45e12a0, type: 3}
+  uiPanelTexture: {fileID: 2800000, guid: 1c56369b219057d40a980046ed4fb5c9, type: 3}
+  uiButtonTexture: {fileID: 2800000, guid: 2c94b8b21f0671d48b3ccd4eb8aa6ffd, type: 3}
+  uiButtonHoverTexture: {fileID: 2800000, guid: 3216694367ccc9246b8ef0eb279e7f3e,
+    type: 3}
+  uiButtonDisabledTexture: {fileID: 2800000, guid: f04623330a923be49b7ecd5e1b41ead6,
+    type: 3}
+  enemyHealthFrameTexture: {fileID: 2800000, guid: 6eec3087b7b6d0e458d3e9c6af6d650f,
+    type: 3}
+  enemyHealthFillTexture: {fileID: 2800000, guid: dc2912a0f1256604b81d79ec23945165,
+    type: 3}

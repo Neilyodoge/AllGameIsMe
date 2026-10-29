@@ -1,0 +1,3966 @@
+[
+  {
+    "name": "Grass spriteshape (1)",
+    "node": "9076754170713075275",
+    "component": "-7059263840980881205",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -8210822538569675850
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": 1.944267749786377,
+          "y": -0.25629615783691406,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 0.9225181937217712,
+          "y": 2.4093713760375977,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (2)",
+    "node": "4187973569056510952",
+    "component": "-6087340910603035851",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 846561389677117650
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 0.5415178537368774,
+              "y": 1.927785873413086,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.1945712566375732,
+              "y": 1.0638904571533203,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.2926557064056396,
+              "y": -0.8396854400634766,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.6672132611274719,
+              "y": -1.1994285583496094,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.1549372673034668,
+              "y": -1.2183265686035156,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.10969352722167969,
+              "y": 1.7441291809082031,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape (5)",
+    "node": "1353010707688700375",
+    "component": "-4776598019890634228",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6064388719862161040
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": 1.5484989881515503,
+          "y": 3.275420904159546,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 3.335580825805664,
+          "y": 2.7527225017547607,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Ground Texture",
+    "node": "-5820764186746777985",
+    "component": "-4002968242457911203",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6729952858332487823
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": -10.573099136352539,
+              "y": -11.279428482055664,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -10.551948547363281,
+              "y": -43.31024169921875,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -12.748656272888184,
+              "y": -43.32856750488281,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -12.798136711120605,
+              "y": -36.578025817871094,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -12.947430610656738,
+              "y": -11.309821128845215,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -22.040382385253906,
+              "y": -9.828441619873047,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -23.545806884765625,
+              "y": -8.525854110717773,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -23.328033447265625,
+              "y": 2.477491617202759,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -21.458003997802734,
+              "y": 4.231610298156738,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.501108169555664,
+              "y": 4.268928527832031,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.2742900848388672,
+              "y": 2.4906861782073975,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.2742900848388672,
+              "y": -8.50931167602539,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -0.5295333862304688,
+              "y": -9.793133735656738,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 3793778662996968778
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape (1)",
+    "node": "9076754170713075275",
+    "component": "-2345891706664214132",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -8210822538569675850
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 1.9011731147766113,
+              "y": 1.943075180053711,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.656794548034668,
+              "y": 1.9426403045654297,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.6168737411499023,
+              "y": -2.474925994873047,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.0445752143859863,
+              "y": -2.2113399505615234,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.820540428161621,
+              "y": -1.2590980529785156,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.2613768577575684,
+              "y": -0.33637428283691406,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.2316970825195312,
+              "y": 0.9899101257324219,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape (7)",
+    "node": "1134558780117048881",
+    "component": "-2183294571159593578",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8222402060096308377
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": -0.6824439764022827,
+          "y": 4.007996082305908,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 1.572457194328308,
+          "y": 1.8678487539291382,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (2)",
+    "node": "4187973569056510952",
+    "component": "-139064560340674285",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 846561389677117650
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": 0.7010477781295776,
+          "y": 0.3464251756668091,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 0.8013297319412231,
+          "y": 1.7746089696884155,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (5)",
+    "node": "1353010707688700375",
+    "component": "176647021997836694",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6064388719862161040
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 4.719356060028076,
+              "y": 5.809699058532715,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 4.137795925140381,
+              "y": 5.074237823486328,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.111344337463379,
+              "y": 4.207646369934082,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.8067455291748047,
+              "y": 2.057929754257202,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.36588573455810547,
+              "y": 1.0282442569732666,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -0.5962152481079102,
+              "y": 0.7228569984436035,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.5774211883544922,
+              "y": 1.4703559875488281,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.4426555633544922,
+              "y": 3.838111162185669,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.5467653274536133,
+              "y": 5.818143844604492,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape (3)",
+    "node": "-2615939633047594986",
+    "component": "2680958665561771902",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 260881597682794649
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 1.6149853467941284,
+              "y": 2.398571014404297,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.748140335083008,
+              "y": 2.610210418701172,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.6919069290161133,
+              "y": -5.101184844970703,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.25513923168182373,
+              "y": -5.061389923095703,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.14951717853546143,
+              "y": 0.40352821350097656,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.9628437161445618,
+              "y": 0.9267501831054688,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape",
+    "node": "2597912398929560512",
+    "component": "2934224400913797463",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -9197430370542085986
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": 3.28672456741333,
+          "y": 1.8157895803451538,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 1.6828265190124512,
+          "y": 3.7912368774414062,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (7)",
+    "node": "1134558780117048881",
+    "component": "3052569145912485550",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 8222402060096308377
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 0.23677873611450195,
+              "y": 4.379354953765869,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.7170758247375488,
+              "y": 4.551651954650879,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -0.25554490089416504,
+              "y": 3.1397640705108643,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.348043441772461,
+              "y": 2.342435836791992,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.8410440683364868,
+              "y": 2.479856491088867,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.3714637756347656,
+              "y": 2.94880747795105,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.4279446601867676,
+              "y": 3.781785249710083,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -2.0846238136291504,
+              "y": 4.6915740966796875,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.2311432361602783,
+              "y": 5.720826148986816,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape (10)",
+    "node": "6421563652392363964",
+    "component": "3059596441349048992",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6722843173975349317
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": 3.542539119720459,
+          "y": 0.7878283262252808,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 2.746307849884033,
+          "y": 1.0701944828033447,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (9)",
+    "node": "3093567100488346990",
+    "component": "3389497837459291434",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1843472705932039983
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 0.07466602325439453,
+              "y": 4.8100996017456055,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -0.5007445812225342,
+              "y": 3.536820888519287,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.52415132522583,
+              "y": 3.792952537536621,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.9065542221069336,
+              "y": 3.1233208179473877,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -2.1834020614624023,
+              "y": 3.729856491088867,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.6421213150024414,
+              "y": 4.974861145019531,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -0.6065235137939453,
+              "y": 5.564056396484375,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Ground Texture",
+    "node": "-5820764186746777985",
+    "component": "3605614947390748686",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 6729952858332487823
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -7264068550703389801
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -7264068550703389801
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 1,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4245369042453130028
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -1496915128250080011
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -1496915128250080011
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -1496915128250080011
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -1496915128250080011
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -6590492949517183663
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -6590492949517183663
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -6590492949517183663
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -6590492949517183663
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": -11.635724067687988,
+          "y": -19.549760818481445,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 12.260014533996582,
+          "y": 24.16868782043457,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (9)",
+    "node": "3093567100488346990",
+    "component": "4713558232867238796",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 1843472705932039983
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": -1.0549778938293457,
+          "y": 4.382882118225098,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 1.3210103511810303,
+          "y": 1.36370050907135,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (4)",
+    "node": "8204369611038438241",
+    "component": "5708599317412805095",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 9131599212549397923
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 2.040398359298706,
+              "y": 3.40216064453125,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.6882786750793457,
+              "y": 3.6481361389160156,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.737006664276123,
+              "y": 1.4199275970458984,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.031951427459717,
+              "y": 1.4688720703125,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.577843427658081,
+              "y": 2.621593475341797,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape (6)",
+    "node": "6516566225417553092",
+    "component": "6022663719045608851",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3455590869719337676
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": -1.5752661228179932,
+          "y": 2.3119101524353027,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 2.9044535160064697,
+          "y": 4.0225043296813965,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (3)",
+    "node": "-2615939633047594986",
+    "component": "6201642647945973617",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 260881597682794649
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": 1.4488455057144165,
+          "y": -1.2472577095031738,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 1.5092891454696655,
+          "y": 4.063899040222168,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (8)",
+    "node": "-7371072953883913833",
+    "component": "6256066897449970237",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4894092020343537519
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 0.3440408706665039,
+              "y": 3.753657341003418,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.0340800285339355,
+              "y": 3.294768810272217,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.0135483741760254,
+              "y": 2.6763863563537598,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.2331984043121338,
+              "y": 2.3183393478393555,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -1.343674659729004,
+              "y": 2.8138346672058105,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -0.5567131042480469,
+              "y": 3.798768997192383,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape",
+    "node": "2597912398929560512",
+    "component": "6345265355314372063",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -9197430370542085986
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 3.5514044761657715,
+              "y": 5.397708892822266,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 4.678956508636475,
+              "y": 5.3065924644470215,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 4.751993656158447,
+              "y": -0.23038434982299805,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 4.7595534324646,
+              "y": -1.7691683769226074,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.6798806190490723,
+              "y": -1.3723766803741455,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.9029316902160645,
+              "y": -0.7628138065338135,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.8135876655578613,
+              "y": 0.8785958290100098,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.510336399078369,
+              "y": 1.7284560203552246,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.745108127593994,
+              "y": 2.374519109725952,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 2.2769522666931152,
+              "y": 4.3513617515563965,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape (4)",
+    "node": "8204369611038438241",
+    "component": "6720211077146894158",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 9131599212549397923
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": 2.1647071838378906,
+          "y": 2.52744722366333,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 0.7822492122650146,
+          "y": 1.3170154094696045,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (6)",
+    "node": "6516566225417553092",
+    "component": "7760108903320707476",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 3455590869719337676
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": -0.30852413177490234,
+              "y": 4.611759185791016,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.6008973121643066,
+              "y": 2.845674991607666,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.4512157440185547,
+              "y": 0.9953670501708984,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.1320624351501465,
+              "y": -0.8583855628967285,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.7394585609436035,
+              "y": -1.50282621383667,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -2.4629650115966797,
+              "y": -1.0321674346923828,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -4.0881547927856445,
+              "y": 0.26713991165161133,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -4.269723892211914,
+              "y": 0.8370637893676758,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -4.236818313598633,
+              "y": 5.979922771453857,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -3.3904848098754883,
+              "y": 6.127537727355957,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": -2.5735130310058594,
+              "y": 4.728010654449463,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  },
+  {
+    "name": "Grass spriteshape (8)",
+    "node": "-7371072953883913833",
+    "component": "7995895875235832224",
+    "type": "SpriteShapeRenderer",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -4894092020343537519
+      },
+      "m_Enabled": true,
+      "m_CastShadows": 1,
+      "m_ReceiveShadows": 1,
+      "m_DynamicOccludee": 0,
+      "m_StaticShadowCaster": 0,
+      "m_MotionVectors": 1,
+      "m_LightProbeUsage": 1,
+      "m_ReflectionProbeUsage": 1,
+      "m_RayTracingMode": 0,
+      "m_RayTraceProcedural": 0,
+      "m_RenderingLayerMask": 1,
+      "m_RendererPriority": 0,
+      "m_LightmapIndex": 65535,
+      "m_LightmapIndexDynamic": 65535,
+      "m_LightmapTilingOffset": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_LightmapTilingOffsetDynamic": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "m_Materials": [
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        },
+        {
+          "m_FileID": 8,
+          "m_PathID": -8411124813211167520
+        }
+      ],
+      "m_StaticBatchInfo": {
+        "firstSubMesh": 0,
+        "subMeshCount": 0
+      },
+      "m_StaticBatchRoot": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_ProbeAnchor": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_LightProbeVolumeOverride": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_SortingLayerID": 1618015073,
+      "m_SortingLayer": -8,
+      "m_SortingOrder": 5,
+      "m_Color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "m_MaskInteraction": 0,
+      "m_ShapeTexture": {
+        "m_FileID": 2,
+        "m_PathID": 4125848540550584940
+      },
+      "m_Sprites": [
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        },
+        {
+          "m_FileID": 2,
+          "m_PathID": -7648715807807731742
+        }
+      ],
+      "m_LocalAABB": {
+        "m_Center": {
+          "x": -0.15233874320983887,
+          "y": 3.0597312450408936,
+          "z": 0.0
+        },
+        "m_Extent": {
+          "x": 1.3963030576705933,
+          "y": 0.948775053024292,
+          "z": 0.0
+        }
+      },
+      "m_SpriteSortPoint": 0
+    }
+  },
+  {
+    "name": "Grass spriteshape (10)",
+    "node": "6421563652392363964",
+    "component": "8254482329577393631",
+    "type": "MonoBehaviour",
+    "source": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": -6722843173975349317
+      },
+      "m_Enabled": 1,
+      "m_Script": {
+        "m_FileID": 1,
+        "m_PathID": 4371888175950164417
+      },
+      "m_Name": "",
+      "m_Spline": {
+        "m_IsOpenEnded": 0,
+        "m_ControlPoints": [
+          {
+            "position": {
+              "x": 6.13466739654541,
+              "y": 1.639467716217041,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 4.6871795654296875,
+              "y": 0.07420539855957031,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 3.419405937194824,
+              "y": -0.07378244400024414,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 1.3684577941894531,
+              "y": 0.6478605270385742,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          },
+          {
+            "position": {
+              "x": 0.9928231239318848,
+              "y": 1.6480231285095215,
+              "z": 0.0
+            },
+            "leftTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "rightTangent": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "mode": 0,
+            "height": 1.0,
+            "spriteIndex": 0,
+            "corner": 1,
+            "m_CornerMode": 1
+          }
+        ]
+      },
+      "m_SpriteShape": {
+        "m_FileID": 2,
+        "m_PathID": 4060684201355325430
+      },
+      "m_FillPixelPerUnit": 200.0,
+      "m_StretchTiling": 1.0,
+      "m_SplineDetail": 4,
+      "m_AdaptiveUV": 1,
+      "m_StretchUV": 0,
+      "m_WorldSpaceUV": 0,
+      "m_CornerAngleThreshold": 30.0,
+      "m_ColliderDetail": 16,
+      "m_ColliderOffset": 0.0,
+      "m_UpdateCollider": 1,
+      "m_EnableTangents": 0,
+      "m_GeometryCached": 0,
+      "m_UTess2D": 0,
+      "m_Creator": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "m_Modifiers": [],
+      "m_ColliderSegment": []
+    }
+  }
+]

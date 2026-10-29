@@ -1,0 +1,113 @@
+{
+  "Player": {
+    "scale": 0.004999999888241291,
+    "animationMixes": 553,
+    "skeletonVersionHint": "3.8.99",
+    "assets": [
+      {
+        "source": "Assets/Art/Spine/Player/Player.asset",
+        "bundle": "a9e07b84f7d55a364241b49945d225f3.bundle",
+        "pathId": "-8805562915397113059",
+        "type": "SkeletonDataAsset"
+      },
+      {
+        "source": "Assets/Art/Spine/Player/player-main_Atlas.asset",
+        "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+        "pathId": "8686575256079754773",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/Player/player-main_Atlas.atlas.txt",
+        "bytes": 109455,
+        "sha256": "1d45ed40a883ebb3a48cdc72e7e135491cc899a5b25337305d796302c834c676"
+      },
+      {
+        "source": "Assets/Art/Spine/Player/player-main.skel.bytes",
+        "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+        "pathId": "-550348768090936159",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/Player/player-main.skel.bytes",
+        "bytes": 8538247,
+        "sha256": "3c91c5b6cda3f28926e25d694da4d5696707b107072c7654696722994e0f9b0f"
+      },
+      {
+        "source": "Assets/Art/Spine/Player/player-main.png",
+        "bundle": "4d08a3f34d27f30eb0729ccbdf42757e.bundle",
+        "pathId": "-5992710043199643857",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/Player/player-main.png",
+        "bytes": 5795263,
+        "sha256": "a113546618d83990faa314a2a86ab5262bfa718c95c6a3fa4c1a43332fd235c9"
+      }
+    ]
+  },
+  "HumanEnemy": {
+    "scale": 0.004999999888241291,
+    "animationMixes": 35,
+    "skeletonVersionHint": "3.8.99",
+    "assets": [
+      {
+        "source": "Assets/Art/Spine/Enemies/Human Enemies/Human Enemy.asset",
+        "bundle": "c6b33e91dc362ec85a9d8300e715a0f6.bundle",
+        "pathId": "6824681618225816714",
+        "type": "SkeletonDataAsset"
+      },
+      {
+        "source": "Assets/Art/Spine/Enemies/Human Enemies/Human_Atlas.asset",
+        "bundle": "c6b33e91dc362ec85a9d8300e715a0f6.bundle",
+        "pathId": "9013613101403450859",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/HumanEnemy/Human_Atlas.atlas.txt",
+        "bytes": 36718,
+        "sha256": "6b98ea95b7edd629f12d5793a123c11d734b0443e1d3709168da5dda6e67c9bc"
+      },
+      {
+        "source": "Assets/Art/Spine/Enemies/Human Enemies/Human.skel.bytes",
+        "bundle": "c6b33e91dc362ec85a9d8300e715a0f6.bundle",
+        "pathId": "-8110581160395306064",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/HumanEnemy/Human.skel.bytes",
+        "bytes": 858063,
+        "sha256": "cbf8857acf0f2a039e7eb8eda8e3328a61c2aeac8dacb4f311ad3b284b4cdfd5"
+      },
+      {
+        "source": "Assets/Art/Spine/Enemies/Human Enemies/Human.png",
+        "bundle": "c6b33e91dc362ec85a9d8300e715a0f6.bundle",
+        "pathId": "-6125724270733119241",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/HumanEnemy/Human.png",
+        "bytes": 2568588,
+        "sha256": "f50edcb0818f5d171d9e63e05fc2687e0308a760f0e27a7e5b8e472d7b74ef10"
+      }
+    ]
+  },
+  "ForestWormBoss": {
+    "scale": 0.004999999888241291,
+    "animationMixes": 2,
+    "skeletonVersionHint": "3.8.99",
+    "assets": [
+      {
+        "source": "Assets/Art/Spine/Enemies/ForestWormBoss/ForestWormBoss.asset",
+        "bundle": "c6b33e91dc362ec85a9d8300e715a0f6.bundle",
+        "pathId": "3415951642499451683",
+        "type": "SkeletonDataAsset"
+      },
+      {
+        "source": "Assets/Art/Spine/Enemies/ForestWormBoss/ForestWormBoss_Atlas.asset",
+        "bundle": "c6b33e91dc362ec85a9d8300e715a0f6.bundle",
+        "pathId": "-7809287843307754365",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/ForestWormBoss/ForestWormBoss_Atlas.atlas.txt",
+        "bytes": 6186,
+        "sha256": "fa368a2c28901f7495a84dc1061bb0a9cfc5c609717adae8816e04a8d88b77cc"
+      },
+      {
+        "source": "Assets/Art/Spine/Enemies/ForestWormBoss/ForestWormBoss.skel.bytes",
+        "bundle": "c6b33e91dc362ec85a9d8300e715a0f6.bundle",
+        "pathId": "4953453935780076665",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/ForestWormBoss/ForestWormBoss.skel.bytes",
+        "bytes": 113630,
+        "sha256": "5687723b12ba18e26d157a282a2932d9eba12e3be52d7caf723d4b883575846a"
+      },
+      {
+        "source": "Assets/Art/Spine/Enemies/ForestWormBoss/ForestWormBoss.png",
+        "bundle": "c6b33e91dc362ec85a9d8300e715a0f6.bundle",
+        "pathId": "-3463190977942921267",
+        "output": "Assets/_CultOfTheLambStudy/Art/Spine/ForestWormBoss/ForestWormBoss.png",
+        "bytes": 3648089,
+        "sha256": "769805d28b321aee53098162a894f75fbade1f6e432c9758da02791deb723a5d"
+      }
+    ]
+  }
+}

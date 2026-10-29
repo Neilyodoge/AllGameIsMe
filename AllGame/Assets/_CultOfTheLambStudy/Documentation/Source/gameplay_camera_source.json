@@ -1,0 +1,1703 @@
+{
+  "objects": [
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "-9126861625998031514",
+      "name": "CameraManager",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4359854310599711276
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 2486089441273119913
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 6625200152857703491
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": -1204529305756276239
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Camera",
+      "pathID": "-7145743041172896698",
+      "name": "CameraTrackedFloorRT_Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -3544611773640953369
+        },
+        "m_Enabled": 1,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": -15.0,
+        "far clip plane": 15.0,
+        "field of view": 60.0,
+        "orthographic": true,
+        "orthographic size": 15.0,
+        "m_Depth": 0.0,
+        "m_CullingMask": {
+          "m_Bits": 128
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 3,
+          "m_PathID": -4671852581641720933
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": true,
+        "m_AllowMSAA": true,
+        "m_AllowDynamicResolution": false,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": false,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "-6221325568268668875",
+      "name": "Camera_StencilLighting",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -6776590106828668167
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 2486089441273119913
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "-4046085234808786105",
+      "name": "Main Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -927352014528767986
+        },
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.2800000011920929,
+          "y": -21.100000381469727,
+          "z": -10.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 6100793503542577041
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "-2045847150873584835",
+      "name": "CameraTrackedFloorRT_Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -3544611773640953369
+        },
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": -1204529305756276239
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "-1204529305756276239",
+      "name": "Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -5044658757757918141
+        },
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -9126861625998031514
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -2045847150873584835
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": -1555239179785893816
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "MonoBehaviour",
+      "pathID": "-426299495891231134",
+      "name": "Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 6056133270953317645
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 2868856394271383456
+        },
+        "m_Name": "",
+        "LookDistance": 0.5,
+        "CamWobbleSettings": 1.0,
+        "target": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "targets": [
+          {
+            "gameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "Weight": 0.0
+          },
+          {
+            "gameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "Weight": 0.0
+          }
+        ],
+        "ContainsMainPlayer": 0,
+        "targetPosition": {
+          "x": 16.44463348388672,
+          "y": 7.9784345626831055,
+          "z": 0.0
+        },
+        "targetDistance": 12.0,
+        "distance": 6.0,
+        "MaxZoom": 13.0,
+        "MinZoom": 11.0,
+        "ZoomLimiter": 5.0,
+        "ZoomSpeed": 2.0,
+        "ZoomSpeedConversation": 5.0,
+        "MoveSpeed": 5.0,
+        "angle": -45.0,
+        "TargetOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CurrentOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "SnappyMovement": 0,
+        "IN_CONVERSATION": 1,
+        "Look": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "DisablePlayerLook": 0,
+        "MaxZoomInConversation": 4.0,
+        "bounds": {
+          "m_Center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_Extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        "UseCameraLimit": 0,
+        "CameraLimitBounds": {
+          "m_Center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_Extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        "TargetCamera": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "3118004694680051329",
+      "name": "CameraWeatherVFX",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -2393163835932435216
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": -1566974181367193093
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 2547272032744329552
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1386429821623480439
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": -1695773695410321437
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 8075437399713211379
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 7876961740896066667
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Camera",
+      "pathID": "3707109560286841093",
+      "name": "ImpactFrameBlack",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -4126800427893955812
+        },
+        "m_Enabled": 1,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.009999999776482582,
+        "far clip plane": 98.25,
+        "field of view": 60.0,
+        "orthographic": false,
+        "orthographic size": 5.0,
+        "m_Depth": -1.0,
+        "m_CullingMask": {
+          "m_Bits": 16777216
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 12,
+          "m_PathID": -498041004594143886
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": true,
+        "m_AllowMSAA": true,
+        "m_AllowDynamicResolution": false,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": true,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Camera",
+      "pathID": "3999428780945653754",
+      "name": "Camera_StencilLighting",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -6776590106828668167
+        },
+        "m_Enabled": 0,
+        "m_ClearFlags": 4,
+        "m_BackGroundColor": {
+          "r": 0.22641509771347046,
+          "g": 0.22641509771347046,
+          "b": 0.22641509771347046,
+          "a": 1.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.009999999776482582,
+        "far clip plane": 100.0,
+        "field of view": 60.0,
+        "orthographic": false,
+        "orthographic size": 5.0,
+        "m_Depth": 0.0,
+        "m_CullingMask": {
+          "m_Bits": 1048576
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": false,
+        "m_AllowMSAA": false,
+        "m_AllowDynamicResolution": true,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": true,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Camera",
+      "pathID": "5363990192273015881",
+      "name": "ReflectionCamera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -350791319472581829
+        },
+        "m_Enabled": 0,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.009999999776482582,
+        "far clip plane": 100.0,
+        "field of view": 60.0,
+        "orthographic": false,
+        "orthographic size": 5.0,
+        "m_Depth": -1.0,
+        "m_CullingMask": {
+          "m_Bits": 16384
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 14,
+          "m_PathID": -1055940506883968460
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": false,
+        "m_AllowMSAA": false,
+        "m_AllowDynamicResolution": true,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": false,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "6625200152857703491",
+      "name": "ReflectionCamera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -350791319472581829
+        },
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": -9126861625998031514
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "7642869712182280152",
+      "name": "Player Camera Bone",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 6695426370880657041
+        },
+        "m_LocalRotation": {
+          "x": 5.960464477539063e-08,
+          "y": -0.0,
+          "z": -0.0,
+          "w": -1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.005751609802246094,
+          "y": 0.1549973487854004,
+          "z": 1.4901161193847656e-08
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 8201429070616812631
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Transform",
+      "pathID": "7699391160257814929",
+      "name": "Player Camera Bone",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 7500654438942970336
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.005751654971390963,
+          "y": 0.15499736368656158,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 4276827343173490448
+        }
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Camera",
+      "pathID": "8098430446587013842",
+      "name": "Main Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -927352014528767986
+        },
+        "m_Enabled": 1,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.30000001192092896,
+        "far clip plane": 1000.0,
+        "field of view": 60.0,
+        "orthographic": true,
+        "orthographic size": 5.0,
+        "m_Depth": -1.0,
+        "m_CullingMask": {
+          "m_Bits": 4294967295
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 12,
+          "m_PathID": -3741450095117162883
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": true,
+        "m_AllowMSAA": true,
+        "m_AllowDynamicResolution": false,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": true,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Prefabs/Game Prefab (Non-Dungeon Variant).prefab",
+      "bundle": "feec4c3c4756515edb46c48464103089.bundle",
+      "type": "Camera",
+      "pathID": "8843308922122246700",
+      "name": "Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 6056133270953317645
+        },
+        "m_Enabled": 1,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 0.07450980693101883,
+          "g": 0.0,
+          "b": 0.12941177189350128,
+          "a": 1.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.009999999776482582,
+        "far clip plane": 100.0,
+        "field of view": 60.0,
+        "orthographic": false,
+        "orthographic size": 5.0,
+        "m_Depth": -1.0,
+        "m_CullingMask": {
+          "m_Bits": 564657975
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": false,
+        "m_AllowMSAA": false,
+        "m_AllowDynamicResolution": true,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": false,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Transform",
+      "pathID": "4371",
+      "name": "CameraManager",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1551
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 9236
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 4516
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 4718
+        }
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Transform",
+      "pathID": "4516",
+      "name": "ReflectionCamera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1323
+        },
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 4371
+        }
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Transform",
+      "pathID": "4698",
+      "name": "Main Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3041
+        },
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.2800000011920929,
+          "y": -21.100000381469727,
+          "z": -10.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 3849
+        }
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Transform",
+      "pathID": "4714",
+      "name": "CameraTrackedFloorRT_Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 383
+        },
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 4718
+        }
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Transform",
+      "pathID": "4718",
+      "name": "Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3590
+        },
+        "m_LocalRotation": {
+          "x": -0.0,
+          "y": -0.0,
+          "z": -0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 4371
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 4714
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 4725
+        }
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Transform",
+      "pathID": "4723",
+      "name": "Camera_StencilLighting",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3584
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 7737
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 9236
+        }
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Transform",
+      "pathID": "4737",
+      "name": "CameraWeatherVFX",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1388
+        },
+        "m_LocalRotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        },
+        "m_LocalPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LocalScale": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "m_Children": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 4007
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 3838
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 4359
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 4365
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 4332
+          }
+        ],
+        "m_Father": {
+          "m_FileID": 0,
+          "m_PathID": 4340
+        }
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Camera",
+      "pathID": "4749",
+      "name": "ImpactFrameBlack",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 666
+        },
+        "m_Enabled": 1,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.009999999776482582,
+        "far clip plane": 98.25,
+        "field of view": 60.0,
+        "orthographic": false,
+        "orthographic size": 5.0,
+        "m_Depth": -1.0,
+        "m_CullingMask": {
+          "m_Bits": 16777216
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 4,
+          "m_PathID": -498041004594143886
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": true,
+        "m_AllowMSAA": true,
+        "m_AllowDynamicResolution": false,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": true,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Camera",
+      "pathID": "4750",
+      "name": "Main Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3041
+        },
+        "m_Enabled": 1,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.30000001192092896,
+        "far clip plane": 1000.0,
+        "field of view": 60.0,
+        "orthographic": true,
+        "orthographic size": 5.0,
+        "m_Depth": -1.0,
+        "m_CullingMask": {
+          "m_Bits": 4294967295
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 4,
+          "m_PathID": -3741450095117162883
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": true,
+        "m_AllowMSAA": true,
+        "m_AllowDynamicResolution": false,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": true,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Camera",
+      "pathID": "4751",
+      "name": "ReflectionCamera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1323
+        },
+        "m_Enabled": 0,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.009999999776482582,
+        "far clip plane": 100.0,
+        "field of view": 60.0,
+        "orthographic": false,
+        "orthographic size": 5.0,
+        "m_Depth": -1.0,
+        "m_CullingMask": {
+          "m_Bits": 16384
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 5,
+          "m_PathID": -1055940506883968460
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": false,
+        "m_AllowMSAA": false,
+        "m_AllowDynamicResolution": true,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": false,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Camera",
+      "pathID": "4752",
+      "name": "Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3591
+        },
+        "m_Enabled": 1,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 0.07450980693101883,
+          "g": 0.0,
+          "b": 0.12941177189350128,
+          "a": 1.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.009999999776482582,
+        "far clip plane": 100.0,
+        "field of view": 60.0,
+        "orthographic": false,
+        "orthographic size": 5.0,
+        "m_Depth": 5.0,
+        "m_CullingMask": {
+          "m_Bits": 564657975
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": false,
+        "m_AllowMSAA": false,
+        "m_AllowDynamicResolution": true,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": false,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Camera",
+      "pathID": "4753",
+      "name": "Camera_StencilLighting",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3584
+        },
+        "m_Enabled": 0,
+        "m_ClearFlags": 4,
+        "m_BackGroundColor": {
+          "r": 0.22641509771347046,
+          "g": 0.22641509771347046,
+          "b": 0.22641509771347046,
+          "a": 1.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": 0.009999999776482582,
+        "far clip plane": 100.0,
+        "field of view": 60.0,
+        "orthographic": false,
+        "orthographic size": 5.0,
+        "m_Depth": 0.0,
+        "m_CullingMask": {
+          "m_Bits": 1048576
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": false,
+        "m_AllowMSAA": false,
+        "m_AllowDynamicResolution": true,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": true,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "Camera",
+      "pathID": "4754",
+      "name": "CameraTrackedFloorRT_Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 383
+        },
+        "m_Enabled": 1,
+        "m_ClearFlags": 2,
+        "m_BackGroundColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        },
+        "m_projectionMatrixMode": 1,
+        "m_GateFitMode": 2,
+        "m_Iso": 200,
+        "m_ShutterSpeed": 0.004999999888241291,
+        "m_Aperture": 16.0,
+        "m_FocusDistance": 10.0,
+        "m_FocalLength": 50.0,
+        "m_BladeCount": 5,
+        "m_Curvature": {
+          "x": 2.0,
+          "y": 11.0
+        },
+        "m_BarrelClipping": 0.25,
+        "m_Anamorphism": 0.0,
+        "m_SensorSize": {
+          "x": 36.0,
+          "y": 24.0
+        },
+        "m_LensShift": {
+          "x": 0.0,
+          "y": 0.0
+        },
+        "m_NormalizedViewPortRect": {
+          "x": 0.0,
+          "y": 0.0,
+          "width": 1.0,
+          "height": 1.0
+        },
+        "near clip plane": -15.0,
+        "far clip plane": 15.0,
+        "field of view": 60.0,
+        "orthographic": true,
+        "orthographic size": 15.0,
+        "m_Depth": 0.0,
+        "m_CullingMask": {
+          "m_Bits": 128
+        },
+        "m_RenderingPath": -1,
+        "m_TargetTexture": {
+          "m_FileID": 6,
+          "m_PathID": -4671852581641720933
+        },
+        "m_TargetDisplay": 0,
+        "m_TargetEye": 3,
+        "m_HDR": true,
+        "m_AllowMSAA": true,
+        "m_AllowDynamicResolution": false,
+        "m_ForceIntoRT": false,
+        "m_OcclusionCulling": false,
+        "m_StereoConvergence": 10.0,
+        "m_StereoSeparation": 0.02199999988079071
+      }
+    },
+    {
+      "asset": "Assets/Scenes/Dungeon Boss 1.unity",
+      "bundle": "46ce3dbc29c25f59ee6b18adfc49b195.bundle",
+      "type": "MonoBehaviour",
+      "pathID": "14291",
+      "name": "Camera",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3591
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 2868856394271383456
+        },
+        "m_Name": "",
+        "LookDistance": 0.5,
+        "CamWobbleSettings": 1.0,
+        "target": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "targets": [
+          {
+            "gameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "Weight": 0.0
+          },
+          {
+            "gameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "Weight": 0.0
+          }
+        ],
+        "ContainsMainPlayer": 0,
+        "targetPosition": {
+          "x": 16.44463348388672,
+          "y": 7.9784345626831055,
+          "z": 0.0
+        },
+        "targetDistance": 12.0,
+        "distance": 6.0,
+        "MaxZoom": 13.0,
+        "MinZoom": 11.0,
+        "ZoomLimiter": 5.0,
+        "ZoomSpeed": 2.0,
+        "ZoomSpeedConversation": 5.0,
+        "MoveSpeed": 5.0,
+        "angle": -45.0,
+        "TargetOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "CurrentOffset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "SnappyMovement": 0,
+        "IN_CONVERSATION": 1,
+        "Look": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "DisablePlayerLook": 0,
+        "MaxZoomInConversation": 4.0,
+        "bounds": {
+          "m_Center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_Extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        "UseCameraLimit": 0,
+        "CameraLimitBounds": {
+          "m_Center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_Extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        "TargetCamera": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    }
+  ]
+}
