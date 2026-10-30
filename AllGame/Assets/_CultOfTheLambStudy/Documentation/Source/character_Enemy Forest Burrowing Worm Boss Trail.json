@@ -1,0 +1,3376 @@
+{
+  "asset": "Assets/Prefabs/Enemies/Dungeon 1/Enemy Forest Burrowing Worm Boss Trail.prefab",
+  "bundle": "ddb34a5ee98763f60be3423fbf02527d.bundle",
+  "skeletons": [
+    {
+      "component": "-8887665262702541270",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3676695942056835747
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 2,
+          "m_PathID": -4390858363447047985
+        },
+        "initialSkinName": "SpikeBurrow1",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0005000000237487257,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 0,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 0,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.0,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "tunneling",
+        "loop": 0,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 3676695942056835747
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 2,
+                "m_PathID": -7082815438213513691
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 3676695942056835747
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 3017218219995123703
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -3731567969369967164
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 7481423960480639458
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -6988208208437726148
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -8887665262702541270
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 7831973883720732571
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        }
+      ]
+    },
+    {
+      "component": "-6100382968571023067",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 5073112762751891842
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 4,
+          "m_PathID": 1208384706892027597
+        },
+        "initialSkinName": "TurretSpiker",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.007899999618530273,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "appear",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 5073112762751891842
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 8950079775301875972
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 4193049715595048592
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 2813715220489701417
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 5495909444905037771
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -6100382968571023067
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -3102338198427718204
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "Spine GameObject (TunnelTurret)",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 5073112762751891842
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 4,
+                "m_PathID": 5650204358668461886
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "-4205110099052072137",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 6442970869067018110
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 2,
+          "m_PathID": -4390858363447047985
+        },
+        "initialSkinName": "Burrow1",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0005000000237487257,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "tunneling",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 6442970869067018110
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 1432016454406741111
+            }
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 6442970869067018110
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 2,
+                "m_PathID": -7082815438213513691
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -1846274810784822537
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 515685605678027263
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1558697925677717108
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -4205110099052072137
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1712269620597614429
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        }
+      ]
+    },
+    {
+      "component": "-3461360396744238883",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -3884322623264824665
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 2,
+          "m_PathID": -4390858363447047985
+        },
+        "initialSkinName": "BossSpikeBurrow1",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0005000000237487257,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "tunneling",
+        "loop": 0,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -3884322623264824665
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 0,
+            "m_ReceiveShadows": 0,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 0,
+            "m_ReflectionProbeUsage": 0,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 2,
+                "m_PathID": -7082815438213513691
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -2644490882607582852
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -341595614584688219
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -8084153784801235367
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -3461360396744238883
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 5148215569486900321
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -3884322623264824665
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -374838799322587004
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "-1601798325551012636",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -6444300931398552766
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 4,
+          "m_PathID": 6824681618225816714
+        },
+        "initialSkinName": "Cult_Scamp",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0032999999821186066,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -6444300931398552766
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 0.75,
+              "y": 0.75,
+              "z": 0.75
+            },
+            "m_Children": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 4217471032299914088
+              }
+            ],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -2851122803311175054
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -7186915447775847384
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -3664313047021694697
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 8985920553300000409
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -1601798325551012636
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 757893350572481298
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -2645041057107948125
+                }
+              }
+            ],
+            "m_Layer": 9,
+            "m_Name": "Spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -6444300931398552766
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 4,
+                "m_PathID": -524374075490375434
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "1343210819167335070",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 6105337301997697124
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 2,
+          "m_PathID": -4390858363447047985
+        },
+        "initialSkinName": "SnowBurrow1",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0005000000237487257,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "tunneling",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 6105337301997697124
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 6693240595832263036
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -2251090469467450312
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -8548705228443167518
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 7828601195285215287
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1343210819167335070
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -961371845034054325
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 6105337301997697124
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 2,
+                "m_PathID": -7082815438213513691
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "2502447277589158962",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1118643650291584586
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 2,
+          "m_PathID": -4390858363447047985
+        },
+        "initialSkinName": "SpikeBurrow1_Swamp",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0005000000237487257,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 0,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 0,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.0,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "tunneling",
+        "loop": 0,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 1118643650291584586
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -6018424669388081306
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -6431685640087440552
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1083172808505808017
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1702838988223547525
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 2502447277589158962
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 3727555967087552046
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 1118643650291584586
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 0,
+            "m_ReceiveShadows": 0,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 0,
+            "m_ReflectionProbeUsage": 0,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 2,
+                "m_PathID": -7082815438213513691
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "3140518070178485888",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -8993276871571553020
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 4,
+          "m_PathID": -3876054286182196140
+        },
+        "initialSkinName": "",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.06400000303983688,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 0,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "normal",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 7580171961987622023
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -999933583080096469
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -7773199134733458681
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 3140518070178485888
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "Spine GameObject (Dropper)",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -8993276871571553020
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 4,
+                "m_PathID": -5411754223851999269
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -8993276871571553020
+            },
+            "m_LocalRotation": {
+              "x": -0.0,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 1.0
+            },
+            "m_LocalPosition": {
+              "x": -0.019999999552965164,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 5427523460191942885
+              }
+            ],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 3540426927974235790
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "3768472920129923502",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 8774074896258507194
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 2,
+          "m_PathID": 7523508788386509441
+        },
+        "initialSkinName": "",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": 0.0,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 0,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "off",
+        "loop": 0,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8774074896258507194
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 617868507,
+            "m_SortingLayer": 1,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8774074896258507194
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -3188398815053235373
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 3273686327502390835
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -840743359234792351
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -5767347095956859043
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 3768472920129923502
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 4341693340311164491
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "Warning Icon",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        }
+      ]
+    },
+    {
+      "component": "4800723129915571039",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 8036562038235786758
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 4,
+          "m_PathID": 7440306435996004333
+        },
+        "initialSkinName": "BossSpikeBurrow1",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0005000000237487257,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "tunneling",
+        "loop": 0,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8036562038235786758
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.2329999953508377,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 4533811265080445005
+            }
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8036562038235786758
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 4,
+                "m_PathID": 6022513235195128492
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -873580648896569996
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -2728789292323632541
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 3362230283344003245
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 4800723129915571039
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 620720293170068869
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        }
+      ]
+    },
+    {
+      "component": "5072376347520922018",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -1206098682086814124
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 4,
+          "m_PathID": 6824681618225816714
+        },
+        "initialSkinName": "Cult_Scamp",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0032999999821186066,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -1206098682086814124
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 0.75,
+              "y": 0.75,
+              "z": 0.75
+            },
+            "m_Children": [
+              {
+                "m_FileID": 0,
+                "m_PathID": -3728243285772643492
+              }
+            ],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -2404652830557915370
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -7405574290268721749
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -7779863386970055110
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 5333894193120627537
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 5072376347520922018
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -3203290993103535100
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -3898375361776384471
+                }
+              }
+            ],
+            "m_Layer": 9,
+            "m_Name": "Spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -1206098682086814124
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 4,
+                "m_PathID": -524374075490375434
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "5402340334848453197",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 8061275180998579633
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 9,
+          "m_PathID": 5064804667509976202
+        },
+        "initialSkinName": "Piece_1",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.03460000082850456,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 0,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "animation",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8061275180998579633
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 9,
+                "m_PathID": 1736570713251343802
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 8061275180998579633
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 2.0,
+              "y": 2.0,
+              "z": -2.0
+            },
+            "m_Children": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 6150914113942180321
+              }
+            ],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 2038837312147061439
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 2243213936505668586
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -8513224641460645618
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -4018667473788354098
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 5402340334848453197
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -1966362317196905669
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 7263436497444507629
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "Spine GameObject (WolfBoss_Arm)",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        }
+      ]
+    },
+    {
+      "component": "5793096016950325186",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -9073546852380797122
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 15,
+          "m_PathID": 7027010586442808586
+        },
+        "initialSkinName": "shield",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": 0.0,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "BlockImpact_1",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -3061398862199222612
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1156505407013404075
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1423306050298689408
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 5793096016950325186
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 8151078532757459112
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1634099078129028017
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "ProtectImpactIcon",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -9073546852380797122
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.38999998569488525,
+              "z": -1.7699999809265137
+            },
+            "m_LocalScale": {
+              "x": 0.20000000298023224,
+              "y": 0.20000000298023224,
+              "z": 0.20000000298023224
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -3434969904484889302
+            }
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -9073546852380797122
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 15,
+                "m_PathID": -345114228743661044
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 97190181,
+            "m_SortingLayer": 2,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "5794562247248850028",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 3674022947823401500
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 4,
+          "m_PathID": 6824681618225816714
+        },
+        "initialSkinName": "Cult_Scamp",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0032999999821186066,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 3674022947823401500
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 4,
+                "m_PathID": -524374075490375434
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 7773605033107348551
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 6638300921851780597
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 603006147669284932
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 5794562247248850028
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 3707003588079620168
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -4848386487865589107
+                }
+              }
+            ],
+            "m_Layer": 9,
+            "m_Name": "Spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 3674022947823401500
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 0.75,
+              "y": 0.75,
+              "z": 0.75
+            },
+            "m_Children": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 2743336267558058977
+              }
+            ],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -7284036589538577961
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "7023249935297344101",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 546291464489796455
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 2,
+          "m_PathID": -4390858363447047985
+        },
+        "initialSkinName": "SnowBossSpikeBurrow1",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0005000000237487257,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "tunneling",
+        "loop": 0,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 546291464489796455
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 0,
+            "m_ReceiveShadows": 0,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 0,
+            "m_ReflectionProbeUsage": 0,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 2,
+                "m_PathID": -7082815438213513691
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 546291464489796455
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 2263435220102128701
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -862848877107985598
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -6270110970194219376
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -6669308673689944525
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 7023249935297344101
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 6158372423257894695
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        }
+      ]
+    },
+    {
+      "component": "7459903953554577850",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": 1447986757835062742
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 4,
+          "m_PathID": 7440306435996004333
+        },
+        "initialSkinName": "BossSpikeBurrow1",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0005000000237487257,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "tunneling",
+        "loop": 0,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 1447986757835062742
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.2329999953508377,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -266145186684367524
+            }
+          }
+        },
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -4642226424025090697
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -8614713312399512613
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 4850196286902275422
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 7459903953554577850
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -2516693300959911632
+                }
+              }
+            ],
+            "m_Layer": 0,
+            "m_Name": "spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 1447986757835062742
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 4,
+                "m_PathID": 6022513235195128492
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "component": "8793298945714692530",
+      "source": {
+        "m_GameObject": {
+          "m_FileID": 0,
+          "m_PathID": -7638718302446640223
+        },
+        "m_Enabled": 1,
+        "m_Script": {
+          "m_FileID": 1,
+          "m_PathID": 9202454401006530641
+        },
+        "m_Name": "",
+        "skeletonDataAsset": {
+          "m_FileID": 4,
+          "m_PathID": 6824681618225816714
+        },
+        "initialSkinName": "Cult_Scamp",
+        "initialFlipX": 0,
+        "initialFlipY": 0,
+        "separatorSlotNames": [],
+        "zSpacing": -0.0032999999821186066,
+        "useClipping": 1,
+        "immutableTriangles": 0,
+        "pmaVertexColors": 1,
+        "clearStateOnDisable": 0,
+        "tintBlack": 0,
+        "singleSubmesh": 0,
+        "fixDrawOrder": 0,
+        "addNormals": 0,
+        "calculateTangents": 0,
+        "maskInteraction": 0,
+        "maskMaterials": {
+          "materialsMaskDisabled": [],
+          "materialsInsideMask": [],
+          "materialsOutsideMask": []
+        },
+        "disableRenderingOnOverride": 1,
+        "lodVisible": 1,
+        "ForceVisible": 0,
+        "ShowReflection": 1,
+        "HasReflection": 0,
+        "randomOffset": 0,
+        "offsetAmount": 0.20000000298023224,
+        "ForceNoLimitUpdate": 0,
+        "LowestQuality": 0,
+        "_animationName": "",
+        "loop": 1,
+        "timeScale": 1.0,
+        "UpdateInterval": 2,
+        "thisDeltaTime": 0.0,
+        "UseDeltaTime": 1
+      },
+      "related": [
+        {
+          "type": "GameObject",
+          "source": {
+            "m_Component": [
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 889785936338917880
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 1935982698652939771
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 893221990757231963
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 8793298945714692530
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": 665152444767235028
+                }
+              },
+              {
+                "component": {
+                  "m_FileID": 0,
+                  "m_PathID": -5552384720705955948
+                }
+              }
+            ],
+            "m_Layer": 9,
+            "m_Name": "Spine",
+            "m_Tag": 0,
+            "m_IsActive": true
+          }
+        },
+        {
+          "type": "Transform",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -7638718302446640223
+            },
+            "m_LocalRotation": {
+              "x": -0.5,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 0.8660253882408142
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 0.75,
+              "y": 0.75,
+              "z": 0.75
+            },
+            "m_Children": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 5763854742286298654
+              }
+            ],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 5689332615525269075
+            }
+          }
+        },
+        {
+          "type": "MeshRenderer",
+          "source": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -7638718302446640223
+            },
+            "m_Enabled": true,
+            "m_CastShadows": 1,
+            "m_ReceiveShadows": 1,
+            "m_DynamicOccludee": 1,
+            "m_StaticShadowCaster": 0,
+            "m_MotionVectors": 1,
+            "m_LightProbeUsage": 1,
+            "m_ReflectionProbeUsage": 1,
+            "m_RayTracingMode": 2,
+            "m_RayTraceProcedural": 0,
+            "m_RenderingLayerMask": 1,
+            "m_RendererPriority": 0,
+            "m_LightmapIndex": 65535,
+            "m_LightmapIndexDynamic": 65535,
+            "m_LightmapTilingOffset": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_LightmapTilingOffsetDynamic": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "m_Materials": [
+              {
+                "m_FileID": 4,
+                "m_PathID": -524374075490375434
+              }
+            ],
+            "m_StaticBatchInfo": {
+              "firstSubMesh": 0,
+              "subMeshCount": 0
+            },
+            "m_StaticBatchRoot": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ProbeAnchor": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_LightProbeVolumeOverride": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_SortingLayerID": 0,
+            "m_SortingLayer": 0,
+            "m_SortingOrder": 0,
+            "m_AdditionalVertexStreams": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_EnlightenVertexStream": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

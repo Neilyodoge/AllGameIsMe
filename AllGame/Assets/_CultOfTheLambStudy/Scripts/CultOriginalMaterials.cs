@@ -151,6 +151,10 @@ namespace CultOfTheLambStudy
             Shader.SetGlobalFloat("_CloudDensity", 1);
             Shader.SetGlobalFloat("_CloudAlpha", 0.1f);
             Shader.SetGlobalFloat("_GlobablOcclusionEnabled", 1);
+            Shader.SetGlobalFloat("_GlobalDitherIntensity", 1); // SettingsData.AccessibilitySettings default.
+            float effectTime = Application.isPlaying ? Time.unscaledTime : 2f;
+            Shader.SetGlobalFloat("_GlobalTimeUnscaled", effectTime);
+            Shader.SetGlobalFloat("_GlobalTimeUnscaled1", effectTime);
             Shader.SetGlobalInt("_GlobalResourceHighlight", 1);
         }
     }

@@ -7,6 +7,30 @@ namespace CultOfTheLambStudy
     public sealed class CultMaterialTextureImport : AssetPostprocessor
     {
         private static CultRenderSource source;
+        public static void ConfigureAll()
+        {
+            foreach (string folder in new[] { "CultMaterialTextures", "CultLightingTextures", "CultShapeTextures" })
+            foreach (string path in Directory.GetFiles("Assets/_CultOfTheLambStudy/Resources/" + folder, "*.png"))
+            {
+                var importer = (TextureImporter)AssetImporter.GetAtPath(path);
+                bool lut = folder == "CultLightingTextures";
+                bool matches = !importer.mipmapEnabled && !importer.alphaIsTransparency &&
+                    importer.textureCompression == TextureImporterCompression.Uncompressed;
+                if (lut) matches &= !importer.sRGBTexture && importer.wrapMode == TextureWrapMode.Clamp &&
+                    importer.anisoLevel == 0;
+                if (matches) continue;
+                importer.mipmapEnabled = false;
+                importer.alphaIsTransparency = false;
+                importer.textureCompression = TextureImporterCompression.Uncompressed;
+                if (lut)
+                {
+                    importer.sRGBTexture = false;
+                    importer.wrapMode = TextureWrapMode.Clamp;
+                    importer.anisoLevel = 0;
+                }
+                importer.SaveAndReimport();
+            }
+        }
         private void OnPreprocessTexture()
         {
             if (assetPath.StartsWith("Assets/_CultOfTheLambStudy/Resources/CultLightingTextures/"))

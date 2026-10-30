@@ -18,7 +18,6 @@ namespace CultOfTheLambStudy
 
         public void Apply()
         {
-            CultOriginalMaterials.SetSourceGlobals();
             foreach (var binding in bindings)
             {
                 if (binding.renderer == null) continue;

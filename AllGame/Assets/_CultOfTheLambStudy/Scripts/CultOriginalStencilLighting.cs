@@ -13,6 +13,11 @@ namespace CultOfTheLambStudy
         private Material stencilMaterial;
         private Mesh quad;
         public RenderTexture LightingMask => lightingMask;
+        private void OnEnable()
+        {
+            view = GetComponent<Camera>();
+            view.depthTextureMode |= DepthTextureMode.Depth;
+        }
 
         private void OnPreRender()
         {

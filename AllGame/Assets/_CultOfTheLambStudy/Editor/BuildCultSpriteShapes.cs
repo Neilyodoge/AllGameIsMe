@@ -67,7 +67,7 @@ namespace CultOfTheLambStudy
         }
         public static CultRendererBinding Add(GameObject go, SourceShape shape, SourceMeshRenderer source)
         {
-            if (shape == null || source == null) return null;
+            if (shape == null || string.IsNullOrEmpty(shape.key) || source == null || source.materials == null) return null;
             var controller = go.AddComponent<SpriteShapeController>();
             JsonUtility.FromJsonOverwrite(shape.json, controller);
             controller.spriteShape = Profiles[shape.key];

@@ -21,6 +21,8 @@ namespace CultOfTheLambStudy
             material.SetVector("_StereoScale", new Vector4(1,1,0,0));
             material.SetFloat("_Exposure", entry.source.m_exposure);
             material.SetFloat("_LerpAmount", 0);
+            material.SetTexture("_MainTex", source);
+            material.SetVector("_MainTex_TexelSize", new Vector4(1f/source.width, 1f/source.height, source.width, source.height));
             material.SetTexture("_MaskTex", GetComponent<CultOriginalStencilLighting>().LightingMask);
             material.SetTexture("_RgbTex", Resources.Load<Texture2D>(entry.m_LutTexture_Shadow));
             material.SetTexture("_HighlightTex", Resources.Load<Texture2D>(entry.m_LutTexture_Lit));

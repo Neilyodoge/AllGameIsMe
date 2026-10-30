@@ -114,11 +114,14 @@ namespace CultOfTheLambStudy
                 var visual = new GameObject("原版骨骼显示");
                 visual.transform.SetParent(go.transform, false);
                 visual.transform.localRotation = Quaternion.Euler(-60, 0, 0);
+                visual.layer = entry.folder == "Player" ? 14 : entry.folder == "ForestWormBoss" ? 11 : 9;
                 var animation = visual.AddComponent<SkeletonAnimation>();
                 animation.skeletonDataAsset = skeleton;
                 animation.initialSkinName = entry.folder == "Player" ? "Lamb_0" :
                     entry.folder == "ForestWormBoss" ? "Normal" : "default";
                 animation.loop = true;
+                animation.zSpacing = entry.folder == "Player" ? -0.0005f :
+                    entry.folder == "ForestWormBoss" ? -0.0008f : -0.0033f;
                 animation.Initialize(true);
                 animation.AnimationName = parsed.FindAnimation(entry.animation) != null ?
                     entry.animation : parsed.Animations.Items[0].Name;

@@ -14,6 +14,22 @@ def main():
     source = json.loads(path.read_text(encoding='utf-8'))
     shader_key = next(k for k,v in source['shaders'].items() if v['m_Name'] == 'Hidden/BlendModes/DecalSpriteLighting/Grab')
     evidence = []
+    lighting_managers = []
+    catalog = Catalog()
+    for label, asset_path in [('home','Assets/Scenes/Base Biome 1.unity'),
+                              ('battle','Assets/Scenes/Dungeon Boss 1.unity')]:
+        env,_ = bundle(catalog.resolve(asset_path)['main_bundle'])
+        for reader in env.objects:
+            if reader.type.name != 'MonoBehaviour': continue
+            tree = reader.read_typetree()
+            if 'morningSettings' not in tree: continue
+            settings = {}
+            for name in ['morningSettings','afternoonSettings','nightSettings']:
+                key = ref_key(reader,tree[name])
+                settings[name] = {'key':key,'source':obj(key).read_typetree()}
+            lighting_managers.append({'label':label,'key':reader.assets_file.name.lower()+'_'+str(reader.path_id),
+                'source':tree,'settings':settings})
+    (OUT/'lighting_manager_source.json').write_text(json.dumps(lighting_managers,ensure_ascii=False,indent=2),encoding='utf-8')
     for path_h in OUT.glob('*_hierarchy.json'):
         h = json.loads(path_h.read_text(encoding='utf-8'))
         env,_ = bundle(h['bundle'])
@@ -25,6 +41,9 @@ def main():
             t = reader.read_typetree()
             n = nodes.get(str(t.get('m_GameObject',{}).get('m_PathID')))
             if not n: continue
+            if 'woolhavenDLCName' in t and not t.get('IN_DUNGEON'):
+                n['runtimeStartActive'] = False
+                n['runtimeStateSource'] = 'Interaction_DLCShrine.Start: !RevealedBaseYngyaShrine (new-game preview)'
             if 'constrainChildTransform' in t and 'BlendHeight' in t:
                 decals[n['id']] = t
             if not n.get('normalActive') or not n.get('mesh'): continue
@@ -55,6 +74,15 @@ def main():
             if parent and n.get('meshRenderer'):
                 if parent['constrainChildTransform']: n['worldEuler'] = [-135,0,0]
                 if parent.get('useInfluenceOverride'): n['stencilInfluence'] = parent['overrideInfluence']
+        inherited = {}
+        for n in h['nodes']:
+            enabled = n['selfActive']
+            season = n.get('season')
+            if season:
+                if season['onlyWinterMode']: enabled = False
+                elif not season['useRenderer']: enabled = season['disableOnWinter']
+            n['normalActive'] = enabled and n.get('runtimeStartActive',True) and inherited.get(n['parent'],True)
+            inherited[n['id']] = n['normalActive']
         path_h.write_text(json.dumps(h,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     lighting = []
     for record in json.loads((OUT/'lighting_manager_source.json').read_text(encoding='utf-8')):

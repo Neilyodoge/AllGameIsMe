@@ -45,6 +45,12 @@ namespace CultOfTheLambStudy
         {
             var s = Entry.source;
             CultOriginalMaterials.SetSourceGlobals();
+            var follow = GetComponent<CultStudyCamera>();
+            if (follow != null && follow.target != null)
+            {
+                Shader.SetGlobalVector("_PlayerPosition", follow.target.position);
+                Shader.SetGlobalVector("_GlobalFirstPlayerPos", follow.target.position);
+            }
             RenderSettings.ambientMode = AmbientMode.Flat;
             RenderSettings.ambientLight = s.m_ambientColour;
             Shader.SetGlobalColor("_TimeOfDayColor", s.m_godRayColor);

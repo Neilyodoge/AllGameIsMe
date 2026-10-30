@@ -64,7 +64,7 @@ def main():
                 n['season'] = season
                 if season['onlyWinterMode']: enabled = False
                 elif not season['useRenderer']: enabled = season['disableOnWinter']
-            n['normalActive'] = enabled and normal_active.get(n['parent'], True)
+            n['normalActive'] = enabled and n.get('runtimeStartActive', True) and normal_active.get(n['parent'], True)
             normal_active[n['id']] = n['normalActive']
         path.write_text(json.dumps(hierarchy,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
         for n in hierarchy['nodes']:

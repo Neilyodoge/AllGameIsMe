@@ -101,6 +101,7 @@ namespace CultOfTheLambStudy
             Art.Clear(); Sprites.Clear(); Meshes.Clear(); ValidLayerIds.Clear();
             missingSprites = missingMeshes = spriteRenderers = meshRenderers = colliders = 0;
             GameRenderConfigurationSwitcher.SwitchCult();
+            CultMaterialTextureImport.ConfigureAll();
             CultOriginalMaterials.ValidateAll();
             BuildCultSpinePrefabs.Build();
             var index = Read<SourceArtIndex>(Source + "scene_art_manifest.json");
@@ -366,6 +367,7 @@ namespace CultOfTheLambStudy
             camera.cullingMask = 564657975;
             camera.allowHDR = false;
             camera.allowMSAA = false;
+            camera.depthTextureMode = DepthTextureMode.Depth;
             camera.clearFlags = CameraClearFlags.SolidColor;
             camera.backgroundColor = kind == "家园" ? new Color(0.13f, 0.10f, 0.18f) :
                                      new Color(0.07f, 0.08f, 0.12f);
