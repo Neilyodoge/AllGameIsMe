@@ -1,0 +1,335 @@
+{
+  "category_": "1",
+  "subCategory_": "0",
+  "serialNumber_": "0",
+  "difficultyHash_": "DIFFICULTY_MS_PROLOGUE",
+  "lv_": "1",
+  "time_": "0",
+  "lostTime_": "0",
+  "clearableTimes_": "1",
+  "mobIdHash_": "",
+  "sortNo_": "10",
+  "main_": {
+    "type_": "1",
+    "rcommendedCombatPower_[0]": "200",
+    "rcommendedCombatPower_[1]": "200",
+    "rcommendedCombatPower_[2]": "200",
+    "rcommendedCombatPower_[3]": "8000",
+    "isChapterSelectPartyKeep_": "true",
+    "isSummonProhibited_": "true"
+  },
+  "occurrenceList_": [
+    {
+      "type_": "1",
+      "id_": "1048578",
+      "count_": "0"
+    }
+  ],
+  "failureText_0": "",
+  "failureText_1": "",
+  "reward_": {
+    "first_": "",
+    "every_": "",
+    "rankRewards_[0]": "",
+    "rankRewards_[1]": "",
+    "rankRewards_[2]": "",
+    "rankRewards_[3]": "",
+    "rankRewards_[4]": "",
+    "rankRewards_[5]": ""
+  },
+  "fsmDataList_": [
+    {
+      "name_": "メイン進行",
+      "hash_": "18094900049703026664",
+      "suffix_": "0"
+    },
+    {
+      "name_": "P1_カタリナ＆ルリアウインドウ会話",
+      "hash_": "5093302039336180460",
+      "suffix_": "1"
+    },
+    {
+      "name_": "P1_ロゼッタ＆イオ＆ラカムウインドウ会話",
+      "hash_": "8527577198118767162",
+      "suffix_": "2"
+    },
+    {
+      "name_": "P1_オイゲンウインドウ会話",
+      "hash_": "18061742664453981069",
+      "suffix_": "3"
+    },
+    {
+      "name_": "P3_プロバハ戦",
+      "hash_": "6542855613587245761",
+      "suffix_": "4"
+    },
+    {
+      "name_": "P1_基本操作チュートリアル",
+      "hash_": "681558137033817909",
+      "suffix_": "5"
+    },
+    {
+      "name_": "P1_仲間会話リマインド",
+      "hash_": "11263303905802466689",
+      "suffix_": "6"
+    },
+    {
+      "name_": "P2_甲板戦闘カタリナ",
+      "hash_": "4100090413426115493",
+      "suffix_": "7"
+    },
+    {
+      "name_": "P2_甲板戦闘イオラカムロゼッタ",
+      "hash_": "13815493575983711477",
+      "suffix_": "8"
+    },
+    {
+      "name_": "P2_甲板戦闘オイゲン",
+      "hash_": "8958754291609342005",
+      "suffix_": "9"
+    },
+    {
+      "name_": "P2_戦闘操作チュートリアル",
+      "hash_": "6498024469617060701",
+      "suffix_": "10"
+    },
+    {
+      "name_": "P2_甲板荷物崩れ",
+      "hash_": "16148349654730709685",
+      "suffix_": "11"
+    },
+    {
+      "name_": "P2_ワイバーン戦リマインド",
+      "hash_": "14140136161368949923",
+      "suffix_": "12"
+    },
+    {
+      "name_": "P2_甲板戦闘ラカム",
+      "hash_": "3424092576532966069",
+      "suffix_": "13"
+    },
+    {
+      "name_": "P2_積み荷崩れ挙動管理",
+      "hash_": "5195879640638735983",
+      "suffix_": "14"
+    }
+  ],
+  "targetList_": [
+    {
+      "label_": "TXT_QT_100000_1",
+      "textLabel_": "TXT_QT_100000_1",
+      "type_": "0",
+      "id_": "0",
+      "count_": "0",
+      "canFail_": "false",
+      "isDisplay_": "false",
+      "idIndex_": "0",
+      "udsId_": "16842752",
+      "extraIds_[0]": "0",
+      "extraIds_[1]": "0"
+    },
+    {
+      "label_": "TXT_QT_100000_2",
+      "textLabel_": "TXT_QT_100000_2",
+      "type_": "0",
+      "id_": "0",
+      "count_": "0",
+      "canFail_": "false",
+      "isDisplay_": "false",
+      "idIndex_": "0",
+      "udsId_": "16908288",
+      "extraIds_[0]": "0",
+      "extraIds_[1]": "0"
+    },
+    {
+      "label_": "TXT_QT_100000_3",
+      "textLabel_": "TXT_QT_100000_3",
+      "type_": "0",
+      "id_": "0",
+      "count_": "0",
+      "canFail_": "false",
+      "isDisplay_": "false",
+      "idIndex_": "0",
+      "udsId_": "0",
+      "extraIds_[0]": "0",
+      "extraIds_[1]": "0"
+    },
+    {
+      "label_": "TXT_QT_100000_4",
+      "textLabel_": "TXT_QT_100000_4",
+      "type_": "0",
+      "id_": "0",
+      "count_": "0",
+      "canFail_": "false",
+      "isDisplay_": "false",
+      "idIndex_": "0",
+      "udsId_": "0",
+      "extraIds_[0]": "0",
+      "extraIds_[1]": "0"
+    },
+    {
+      "label_": "TXT_QT_100000_5",
+      "textLabel_": "TXT_QT_100000_5",
+      "type_": "0",
+      "id_": "0",
+      "count_": "0",
+      "canFail_": "false",
+      "isDisplay_": "false",
+      "idIndex_": "0",
+      "udsId_": "0",
+      "extraIds_[0]": "0",
+      "extraIds_[1]": "0"
+    }
+  ],
+  "subMissions_": [
+    {
+      "target_": "TXT_QT_101000_1",
+      "reward_": "",
+      "firstReward_": ""
+    },
+    {
+      "target_": "TXT_QT_101000_1",
+      "reward_": "",
+      "firstReward_": ""
+    },
+    {
+      "target_": "TXT_QT_101000_1",
+      "reward_": "",
+      "firstReward_": ""
+    }
+  ],
+  "sectionSortListGuid_": [
+    {
+      "guid_": "330509523"
+    },
+    {
+      "guid_": "996857564"
+    },
+    {
+      "guid_": "1395476281"
+    },
+    {
+      "guid_": "596340574"
+    },
+    {
+      "guid_": "590077213"
+    },
+    {
+      "guid_": "1726646453"
+    }
+  ],
+  "lotData_": "",
+  "treasureData_": [
+    {
+      "data_": ""
+    },
+    {
+      "data_": ""
+    },
+    {
+      "data_": ""
+    },
+    {
+      "data_": ""
+    },
+    {
+      "data_": ""
+    }
+  ],
+  "rewardRank_": "7",
+  "placementsInfo_": {
+    "treasureMaxCount_": "2",
+    "treasureMinCount_": "0",
+    "pickMaxCount_": "3",
+    "pickMinCount_": "0",
+    "searchItemMaxCount_": "1",
+    "searchItemMinCount_": "0",
+    "archiveMaxCount_": "1",
+    "archiveMinCount_": "0",
+    "multiQuestCoinMaxCount_": "1",
+    "multiQuestCoinMinCount_": "0"
+  },
+  "exPlacementFilesInfo_": {
+    "suffix_": []
+  },
+  "startEventInfo_": {
+    "id_": "0",
+    "type_": "0"
+  },
+  "endEventInfo_": {
+    "id_": "0",
+    "type_": "0"
+  },
+  "isConsumeAppend_": "true",
+  "consumeCounts_": [
+    "-1",
+    "-1",
+    "-1",
+    "-1"
+  ],
+  "resetTownTreasureType_": "0",
+  "specialRegulationInfo_": [],
+  "actionDropRewardList_": [],
+  "preLoadQuestFSMFileInfos_": [
+    {
+      "info_": {
+        "index_": "0",
+        "names_": [
+          "system/FSM/np0100/np0100_pst_talkstart_fsm_ingame.yml"
+        ]
+      }
+    },
+    {
+      "info_": {
+        "index_": "1",
+        "names_": []
+      }
+    },
+    {
+      "info_": {
+        "index_": "3",
+        "names_": []
+      }
+    }
+  ],
+  "preLoadVoiceEventFileInfos_": [
+    {
+      "info_": {
+        "index_": "0",
+        "names_": [
+          "VT_MS01_0228",
+          "VT_MS01_0227",
+          "VT_MS01_0010",
+          "VT_MS01_0190",
+          "VT_MS01_0200",
+          "VT_MS01_0210",
+          "VT_MS01_0211",
+          "VT_MS01_0212",
+          "VT_MS01_0213",
+          "VT_MS01_0226",
+          "VT_MS01_0225",
+          "VT_MS01_0214"
+        ]
+      }
+    },
+    {
+      "info_": {
+        "index_": "1",
+        "names_": [
+          "VT_MS01_0055",
+          "VT_MS01_0060"
+        ]
+      }
+    },
+    {
+      "info_": {
+        "index_": "3",
+        "names_": [
+          "VT_MS01_0160"
+        ]
+      }
+    }
+  ],
+  "overrideAttribute_": "0",
+  "isBroadcastVersion_": "true"
+}

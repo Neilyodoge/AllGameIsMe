@@ -1,0 +1,750 @@
+{
+  "layerNo": 0,
+  "FSMNode": {
+    "__pairs__": [
+      {
+        "guid_": 1516810994,
+        "tailIndexOfChildNodeGuids_": 4,
+        "tailIndexOfComponentGuids_": 0,
+        "childLayerId_": -1,
+        "nameHash_": 4294967295,
+        "isBranch_": false,
+        "fsmName_": "",
+        "fsmFolderName_": ""
+      },
+      {
+        "guid_": 1485775241,
+        "tailIndexOfChildNodeGuids_": 0,
+        "tailIndexOfComponentGuids_": 0,
+        "childLayerId_": -1,
+        "nameHash_": 2112783333,
+        "isBranch_": false,
+        "fsmName_": "",
+        "fsmFolderName_": ""
+      },
+      {
+        "guid_": 271417890,
+        "tailIndexOfChildNodeGuids_": 0,
+        "tailIndexOfComponentGuids_": 0,
+        "childLayerId_": -1,
+        "nameHash_": 85423823,
+        "isBranch_": false,
+        "fsmName_": "",
+        "fsmFolderName_": ""
+      },
+      {
+        "guid_": 1013701637,
+        "tailIndexOfChildNodeGuids_": 0,
+        "tailIndexOfComponentGuids_": 0,
+        "childLayerId_": -1,
+        "nameHash_": 1159746575,
+        "isBranch_": false,
+        "fsmName_": "",
+        "fsmFolderName_": ""
+      },
+      {
+        "guid_": 792466570,
+        "tailIndexOfChildNodeGuids_": 0,
+        "tailIndexOfComponentGuids_": 0,
+        "childLayerId_": -1,
+        "nameHash_": 1025858923,
+        "isBranch_": false,
+        "fsmName_": "",
+        "fsmFolderName_": ""
+      }
+    ]
+  },
+  "Transition": {
+    "__pairs__": [
+      {
+        "conditionGuid_": 0,
+        "conditionGuids_": [],
+        "toNodeGuid_": 1516810994,
+        "fromNodeGuid_": 792466570,
+        "isEndTransition_": false,
+        "isFailedTransition_": false,
+        "params_": []
+      },
+      {
+        "conditionGuid_": 0,
+        "conditionGuids_": [
+          {
+            "Element": 1659398106
+          },
+          {
+            "Element": 303595999
+          },
+          {
+            "Element": 1719847341
+          }
+        ],
+        "toNodeGuid_": 1485775241,
+        "fromNodeGuid_": 1013701637,
+        "isEndTransition_": false,
+        "isFailedTransition_": false,
+        "params_": [
+          {
+            "Element": {
+              "isAndCondition_": false,
+              "priority_": 0
+            }
+          },
+          {
+            "Element": {
+              "isAndCondition_": false,
+              "priority_": 0
+            }
+          }
+        ]
+      },
+      {
+        "conditionGuid_": 0,
+        "conditionGuids_": [
+          {
+            "Element": 59567058
+          }
+        ],
+        "toNodeGuid_": 1485775241,
+        "fromNodeGuid_": 792466570,
+        "isEndTransition_": false,
+        "isFailedTransition_": false,
+        "params_": []
+      },
+      {
+        "conditionGuid_": 0,
+        "conditionGuids_": [
+          {
+            "Element": 786089863
+          },
+          {
+            "Element": 1994356008
+          },
+          {
+            "Element": 92746485
+          }
+        ],
+        "toNodeGuid_": 271417890,
+        "fromNodeGuid_": 1013701637,
+        "isEndTransition_": false,
+        "isFailedTransition_": false,
+        "params_": [
+          {
+            "Element": {
+              "isAndCondition_": false,
+              "priority_": 0
+            }
+          },
+          {
+            "Element": {
+              "isAndCondition_": false,
+              "priority_": 0
+            }
+          }
+        ]
+      },
+      {
+        "conditionGuid_": 0,
+        "conditionGuids_": [
+          {
+            "Element": 1949946684
+          }
+        ],
+        "toNodeGuid_": 271417890,
+        "fromNodeGuid_": 1485775241,
+        "isEndTransition_": false,
+        "isFailedTransition_": false,
+        "params_": []
+      },
+      {
+        "conditionGuid_": 0,
+        "conditionGuids_": [
+          {
+            "Element": 973699919
+          },
+          {
+            "Element": 1588411865
+          },
+          {
+            "Element": 1010392852
+          }
+        ],
+        "toNodeGuid_": 792466570,
+        "fromNodeGuid_": 1013701637,
+        "isEndTransition_": false,
+        "isFailedTransition_": false,
+        "params_": [
+          {
+            "Element": {
+              "isAndCondition_": false,
+              "priority_": 0
+            }
+          },
+          {
+            "Element": {
+              "isAndCondition_": false,
+              "priority_": 0
+            }
+          }
+        ]
+      },
+      {
+        "conditionGuid_": 0,
+        "conditionGuids_": [
+          {
+            "Element": 269437744
+          }
+        ],
+        "toNodeGuid_": 792466570,
+        "fromNodeGuid_": 271417890,
+        "isEndTransition_": false,
+        "isFailedTransition_": false,
+        "params_": []
+      }
+    ]
+  },
+  "addAllTransition": {},
+  "addTransition": {},
+  "EnableBaseTransition": {},
+  "EnableBaseAllTransition": {},
+  "CallTalkEvent": {
+    "guid_": 1855870346,
+    "parentGuid_": 271417890,
+    "category_": 1,
+    "subcategory_": 0,
+    "index_": 0,
+    "progressIndex_": 6,
+    "progressHash_": 11263303905802466689,
+    "groupID_": "VT_MS01_0040",
+    "delay_": 0
+  },
+  "CheckTimer": {
+    "__pairs__": [
+      {
+        "guid_": 1526543033,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "timerId_": 5,
+        "time_": 120
+      },
+      {
+        "guid_": 341569207,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "timerId_": 5,
+        "time_": 180
+      },
+      {
+        "guid_": 59567058,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "timerId_": 5,
+        "time_": 30
+      }
+    ]
+  },
+  "StartTimer": {
+    "guid_": 2090442612,
+    "parentGuid_": 1485775241,
+    "category_": 1,
+    "subcategory_": 0,
+    "index_": 0,
+    "progressIndex_": 6,
+    "progressHash_": 11263303905802466689,
+    "timerId_": 5
+  },
+  "RecvSignal": {
+    "__pairs__": [
+      {
+        "guid_": 1659398106,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13989522959221291125
+          },
+          {
+            "Element": 3022560009202302386
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 303595999,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13329358345202307916
+          },
+          {
+            "Element": 13595794784715644868
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 1719847341,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 15209656810760965364
+          },
+          {
+            "Element": 15801754699111221309
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 786089863,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13989522959221291125
+          },
+          {
+            "Element": 3022560009202302386
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 1994356008,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13329358345202307916
+          },
+          {
+            "Element": 13595794784715644868
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 92746485,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 15209656810760965364
+          },
+          {
+            "Element": 15801754699111221309
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 2022818288,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13989522959221291125
+          },
+          {
+            "Element": 3022560009202302386
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 1662213397,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13329358345202307916
+          },
+          {
+            "Element": 13595794784715644868
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 689073169,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 15209656810760965364
+          },
+          {
+            "Element": 15801754699111221309
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 505190380,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13989522959221291125
+          },
+          {
+            "Element": 3022560009202302386
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 2105443267,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13329358345202307916
+          },
+          {
+            "Element": 13595794784715644868
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 831994943,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 15209656810760965364
+          },
+          {
+            "Element": 15801754699111221309
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 973699919,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13989522959221291125
+          },
+          {
+            "Element": 3022560009202302386
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 1588411865,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 13329358345202307916
+          },
+          {
+            "Element": 13595794784715644868
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 1010392852,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 15209656810760965364
+          },
+          {
+            "Element": 15801754699111221309
+          }
+        ],
+        "resetOnStart_": false
+      },
+      {
+        "guid_": 269437744,
+        "parentGuid_": 4294967295,
+        "isReverseSuccess_": false,
+        "category_": 1,
+        "subcategory_": 0,
+        "index_": 0,
+        "progressIndex_": 6,
+        "progressHash_": 11263303905802466689,
+        "isNoCheckSkip_": false,
+        "signalField_": [
+          {
+            "Element": 1
+          },
+          {
+            "Element": 0
+          },
+          {
+            "Element": 14643851588849874690
+          },
+          {
+            "Element": 16312746329128482208
+          }
+        ],
+        "resetOnStart_": false
+      }
+    ]
+  },
+  "RemindVoice": {
+    "guid_": 1603011545,
+    "parentGuid_": 792466570,
+    "category_": 1,
+    "subcategory_": 0,
+    "index_": 0,
+    "progressIndex_": 6,
+    "progressHash_": 11263303905802466689,
+    "enableAtBattle_": false,
+    "zoneObjectId_": 0,
+    "zoneRootId_": 0,
+    "voiceHashes_": [
+      {
+        "Element": 2343195812
+      },
+      {
+        "Element": 1468689764
+      },
+      {
+        "Element": 2289754288
+      }
+    ],
+    "voiceNames_": [
+      {
+        "Element": "VT_MS01_0020"
+      },
+      {
+        "Element": "VT_MS01_0030"
+      },
+      {
+        "Element": ""
+      }
+    ],
+    "intervals_": [
+      {
+        "Element": 15
+      },
+      {
+        "Element": 30
+      }
+    ]
+  },
+  "EndTalkEvent": {
+    "guid_": 1949946684,
+    "parentGuid_": 4294967295,
+    "isReverseSuccess_": false,
+    "category_": 1,
+    "subcategory_": 0,
+    "index_": 0,
+    "progressIndex_": 6,
+    "progressHash_": 11263303905802466689,
+    "isNoCheckSkip_": false,
+    "groupID_": "VT_MS01_0040",
+    "useQuestParameter_": false,
+    "questParameterName_": "",
+    "questParameterHash_": 0
+  }
+}

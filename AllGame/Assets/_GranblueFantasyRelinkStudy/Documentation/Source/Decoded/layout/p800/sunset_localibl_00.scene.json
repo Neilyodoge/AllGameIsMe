@@ -1,0 +1,2539 @@
+{
+  "SceneHierarchy": {
+    "mEditorOptions": {
+      "IsDropAuto": true,
+      "IsDropForWorld": true,
+      "IsEditForWorld": false,
+      "IsFocusAutoFit": true,
+      "IsHidePrefabSymbol": true,
+      "LeftColumnSize": 460.0672912597656,
+      "ManipulateOperation": "SCALE",
+      "NameDigit": 3,
+      "NameDisplayType": 0,
+      "RotateSnap": 0,
+      "ScaleSnap": 0,
+      "SurfaceHighlightMode": 0,
+      "TranslateSnap": 0,
+      "WindowPos": [
+        3756,
+        124
+      ],
+      "WindowSize": [
+        918,
+        902
+      ]
+    },
+    "mName": [
+      "LocalIBL_Sunset_00",
+      2579625459
+    ],
+    "mRootSceneObject": {
+      "RootSceneObject": {
+        "attachDefaultActive_": true,
+        "curvePlayer_": [
+          10
+        ],
+        "disappearCurve_": {
+          "Params": [
+            0,
+            1
+          ]
+        },
+        "disappearLv_": 0,
+        "disappearTime_": 0,
+        "forPC_": true,
+        "forPS4_": true,
+        "forPS5_": true,
+        "isBrokenCheckBhTrans_": false,
+        "isBrokenCheckHP_": true,
+        "isBrokenDisppear_": false,
+        "isDelayAttach_": false,
+        "isUseModelOpacity_": false,
+        "mActive": true,
+        "mAttachModelJoint": {
+          "mIsEnable": false,
+          "mTargetEntity": 0,
+          "mTargetJoint": -1
+        },
+        "mInheritanceTransform": "InheritAll",
+        "mLocalMatrix": [
+          0.9999964237213135,
+          0,
+          0,
+          0,
+          0,
+          0.9999964237213135,
+          0,
+          0,
+          0,
+          0,
+          0.9999964237213135,
+          0,
+          0,
+          0,
+          0,
+          0.9999964237213135
+        ],
+        "mName": [
+          "Root",
+          3066451557
+        ],
+        "mUuid": [
+          2684598987488,
+          7437975933167447511
+        ],
+        "mpChild": [
+          {
+            "GroupSceneObject": {
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenCheckBhTrans_": false,
+              "isBrokenCheckHP_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": true,
+                "mTargetEntity": 1721159342,
+                "mTargetJoint": 0
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999998211860657,
+                0,
+                0,
+                0,
+                -1.99680397826159e-30,
+                0.9999998211860657,
+                0,
+                0,
+                0,
+                0,
+                0.9999998211860657,
+                0,
+                2.0462949910926564e-12,
+                9.2699221195111e-31,
+                -1.3821759969794096e-18,
+                0.9999998211860657
+              ],
+              "mName": [
+                "LIBL_grancypher@001",
+                4119340209
+              ],
+              "mUuid": [
+                2219134033920,
+                961585841528836735
+              ],
+              "mpChild": [
+                {
+                  "GroupSceneObject": {
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": false,
+                    "forPS5_": true,
+                    "isBrokenCheckBhTrans_": false,
+                    "isBrokenCheckHP_": true,
+                    "isBrokenDisppear_": false,
+                    "isDelayAttach_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      0.999997615814209,
+                      4.135920812135506e-25,
+                      0,
+                      0,
+                      -4.13617521977744e-25,
+                      0.999997615814209,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.999997615814209,
+                      0,
+                      -7.940727233886719,
+                      -0.5798739194869995,
+                      41.24776077270508,
+                      0.999997615814209
+                    ],
+                    "mName": [
+                      "LIBL_Floor@001",
+                      3567226347
+                    ],
+                    "mUuid": [
+                      2219134029824,
+                      18149491948721738367
+                    ],
+                    "mpChild": [
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": false,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            25.929019927978516,
+                            3.2044129504365468e-24,
+                            0,
+                            0,
+                            2.324850001624581e-24,
+                            22.586790084838867,
+                            0,
+                            0,
+                            0,
+                            0,
+                            21.92382049560547,
+                            0,
+                            7.949995994567871,
+                            -1.2001490592956543,
+                            8.002099990844727,
+                            0.9999997019767761
+                          ],
+                          "mName": [
+                            "Local IBL_002@001",
+                            3171339470
+                          ],
+                          "mUuid": [
+                            2219143659520,
+                            5560639609519411839
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            17.149690628051758,
+                            -1.683357977044943e-24,
+                            0,
+                            0,
+                            -7.815760208858982e-22,
+                            7.8994669914245605,
+                            0,
+                            0,
+                            0,
+                            0,
+                            9.035173416137695,
+                            0,
+                            7.940692901611328,
+                            2.2798829078674316,
+                            -9.34642219543457,
+                            0.999993085861206
+                          ],
+                          "mName": [
+                            "Floor@020",
+                            3210555531
+                          ],
+                          "mUuid": [
+                            2217479817216,
+                            3291077344401232511
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            5.283909797668457,
+                            1.869208084288677e-24,
+                            0,
+                            0,
+                            -1.5427319835985588e-24,
+                            7.899724006652832,
+                            0,
+                            0,
+                            0,
+                            0,
+                            7.884984016418457,
+                            0,
+                            2.4102649688720703,
+                            2.27709698677063,
+                            -17.420589447021484,
+                            0.9999982118606567
+                          ],
+                          "mName": [
+                            "Floor@021",
+                            3361341469
+                          ],
+                          "mUuid": [
+                            2217479822336,
+                            9155419131944571519
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            5.743988990783691,
+                            1.5256050244853054e-24,
+                            0,
+                            0,
+                            -5.064997010094121e-24,
+                            7.869792938232422,
+                            0,
+                            0,
+                            0,
+                            0,
+                            7.804976940155029,
+                            0,
+                            7.91998815536499,
+                            2.318998098373413,
+                            -17.424060821533203,
+                            0.9999982118606567
+                          ],
+                          "mName": [
+                            "Floor@022",
+                            1364414887
+                          ],
+                          "mUuid": [
+                            2217642139648,
+                            15135490617164894847
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            5.283796787261963,
+                            1.8696989529869506e-24,
+                            0,
+                            0,
+                            -1.5435249860235322e-24,
+                            7.899612903594971,
+                            0,
+                            0,
+                            0,
+                            0,
+                            7.884871006011963,
+                            0,
+                            13.408920288085938,
+                            2.309345006942749,
+                            -17.41761016845703,
+                            0.9999877214431763
+                          ],
+                          "mName": [
+                            "Floor@023",
+                            643064113
+                          ],
+                          "mUuid": [
+                            2217642144768,
+                            6805110395034866303
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            17.149389266967773,
+                            -1.682049059587955e-24,
+                            0,
+                            0,
+                            -1.5418920439497247e-24,
+                            7.899841785430908,
+                            0,
+                            0,
+                            0,
+                            0,
+                            6.589990139007568,
+                            0,
+                            7.9408721923828125,
+                            2.2959280014038086,
+                            -24.668720245361328,
+                            0.9999982118606567
+                          ],
+                          "mName": [
+                            "Floor@024",
+                            3090216082
+                          ],
+                          "mUuid": [
+                            2217642129408,
+                            14035839351412167296
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            5.283609867095947,
+                            1.8705110852888756e-24,
+                            0,
+                            0,
+                            -1.5448520472813403e-24,
+                            7.8994269371032715,
+                            0,
+                            0,
+                            0,
+                            0,
+                            14.874910354614258,
+                            0,
+                            2.407928943634033,
+                            2.30145001411438,
+                            -35.47663116455078,
+                            0.9999939203262329
+                          ],
+                          "mName": [
+                            "Floor@025",
+                            3476538372
+                          ],
+                          "mUuid": [
+                            2217642134528,
+                            5015567745230508672
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            5.743988990783691,
+                            1.5256050244853054e-24,
+                            0,
+                            0,
+                            -5.064997010094121e-24,
+                            7.869792938232422,
+                            0,
+                            0,
+                            0,
+                            0,
+                            14.795330047607422,
+                            0,
+                            7.916697978973389,
+                            2.3426430225372314,
+                            -35.48064041137695,
+                            0.9999982118606567
+                          ],
+                          "mName": [
+                            "Floor@026",
+                            1446942142
+                          ],
+                          "mUuid": [
+                            2217642119168,
+                            7922139807136813697
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            5.28379487991333,
+                            1.869707038811229e-24,
+                            0,
+                            0,
+                            -1.5435249860235322e-24,
+                            7.899612903594971,
+                            0,
+                            0,
+                            0,
+                            0,
+                            14.875229835510254,
+                            0,
+                            13.404890060424805,
+                            2.3321239948272705,
+                            -35.47520065307617,
+                            0.9999982118606567
+                          ],
+                          "mName": [
+                            "Floor@027",
+                            557425960
+                          ],
+                          "mUuid": [
+                            2217642124288,
+                            13634638175595860609
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            17.14919090270996,
+                            -1.6811880179099063e-24,
+                            0,
+                            0,
+                            -1.5422390441404088e-24,
+                            7.899794101715088,
+                            0,
+                            0,
+                            0,
+                            0,
+                            16.169950485229492,
+                            0,
+                            7.869607925415039,
+                            2.1961569786071777,
+                            -50.90597915649414,
+                            0.9999982118606567
+                          ],
+                          "mName": [
+                            "Floor@028",
+                            2978396345
+                          ],
+                          "mUuid": [
+                            2217642108928,
+                            14021822137231151745
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            17.14919090270996,
+                            -1.6811880179099063e-24,
+                            0,
+                            0,
+                            -1.5422390441404088e-24,
+                            7.899794101715088,
+                            0,
+                            0,
+                            0,
+                            0,
+                            9.701980590820312,
+                            0,
+                            7.870995998382568,
+                            2.1879680156707764,
+                            -63.86193084716797,
+                            0.9999982118606567
+                          ],
+                          "mName": [
+                            "Floor@029",
+                            3330377775
+                          ],
+                          "mUuid": [
+                            2217642114048,
+                            1016648447544988289
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            13.207980155944824,
+                            2.199262951082943e-24,
+                            0,
+                            0,
+                            -5.421484830885307e-24,
+                            11.529979705810547,
+                            0,
+                            0,
+                            0,
+                            0,
+                            8.051969528198242,
+                            0,
+                            7.871821880340576,
+                            7.013967990875244,
+                            -72.76994323730469,
+                            0.9999985098838806
+                          ],
+                          "mName": [
+                            "Floor@030",
+                            2789605834
+                          ],
+                          "mUuid": [
+                            2217642103808,
+                            6345217782449115777
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            12.822979927062988,
+                            7.179920869647623e-24,
+                            0,
+                            0,
+                            -5.421484830885307e-24,
+                            11.529979705810547,
+                            0,
+                            0,
+                            0,
+                            0,
+                            8.051969528198242,
+                            0,
+                            7.926761150360107,
+                            7.0340189933776855,
+                            -80.89192962646484,
+                            0.9999985098838806
+                          ],
+                          "mName": [
+                            "Floor@031",
+                            3510710620
+                          ],
+                          "mUuid": [
+                            2217642098688,
+                            14137193308218135169
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            23.08135986328125,
+                            1.2262129641402309e-23,
+                            0,
+                            0,
+                            -1.0678299680971159e-23,
+                            23.083040237426758,
+                            0,
+                            0,
+                            0,
+                            0,
+                            23.45301055908203,
+                            0,
+                            7.926812171936035,
+                            8.238160133361816,
+                            -90.39395141601562,
+                            0.9999998211860657
+                          ],
+                          "mName": [
+                            "Floor@032",
+                            1212702950
+                          ],
+                          "mUuid": [
+                            2217644664832,
+                            11351751294132884097
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            6.47999906539917,
+                            -1.6278460631746458e-26,
+                            0,
+                            0,
+                            -9.182996677400042e-25,
+                            6.47999906539917,
+                            0,
+                            0,
+                            0,
+                            0,
+                            7.110000133514404,
+                            0,
+                            -3.899996042251587,
+                            1.8999990224838257,
+                            -55.10009002685547,
+                            0.9999998211860657
+                          ],
+                          "mName": [
+                            "Floor@033",
+                            1062162544
+                          ],
+                          "mUuid": [
+                            2217644680192,
+                            1236061361576809089
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            6.47999906539917,
+                            -1.6278460631746458e-26,
+                            0,
+                            0,
+                            -9.182996677400042e-25,
+                            6.47999906539917,
+                            0,
+                            0,
+                            0,
+                            0,
+                            7.110000133514404,
+                            0,
+                            -3.9283130168914795,
+                            1.8151400089263916,
+                            -64.09927368164062,
+                            0.9999998211860657
+                          ],
+                          "mName": [
+                            "Floor@034",
+                            2704000467
+                          ],
+                          "mUuid": [
+                            2217644659712,
+                            13829257991479562881
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            6.47999906539917,
+                            -1.6278460631746458e-26,
+                            0,
+                            0,
+                            -9.182996677400042e-25,
+                            6.47999906539917,
+                            0,
+                            0,
+                            0,
+                            0,
+                            7.110000133514404,
+                            0,
+                            -3.9342730045318604,
+                            6.007322788238525,
+                            -73.49877166748047,
+                            0.9999998211860657
+                          ],
+                          "mName": [
+                            "Floor@035",
+                            3593270597
+                          ],
+                          "mUuid": [
+                            2217644669952,
+                            2051473096134562433
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            6.47999906539917,
+                            -1.6278460631746458e-26,
+                            0,
+                            0,
+                            -9.182996677400042e-25,
+                            6.47999906539917,
+                            0,
+                            0,
+                            0,
+                            0,
+                            7.110000133514404,
+                            0,
+                            19.273679733276367,
+                            1.8810019493103027,
+                            -55.10905075073242,
+                            0.9999998211860657
+                          ],
+                          "mName": [
+                            "Floor@036",
+                            1327867135
+                          ],
+                          "mUuid": [
+                            2211560882176,
+                            1905823818755019393
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            3.888000011444092,
+                            9.001288484339171e-25,
+                            0,
+                            0,
+                            -7.991263028768463e-25,
+                            3.888000011444092,
+                            0,
+                            0,
+                            0,
+                            0,
+                            3.9816009998321533,
+                            0,
+                            17.95800018310547,
+                            2.6050000190734863,
+                            -64.10999298095703,
+                            0.9999998211860657
+                          ],
+                          "mName": [
+                            "Floor@037",
+                            941790313
+                          ],
+                          "mUuid": [
+                            2211560887296,
+                            6817242573839471233
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            3.1751999855041504,
+                            -5.53921315048152e-25,
+                            0,
+                            0,
+                            -4.674519046441612e-25,
+                            4.920000076293945,
+                            0,
+                            0,
+                            0,
+                            0,
+                            4.96799898147583,
+                            0,
+                            18.060489654541016,
+                            5.593997955322266,
+                            -73.49199676513672,
+                            0.9999998211860657
+                          ],
+                          "mName": [
+                            "Floor@038",
+                            2828896760
+                          ],
+                          "mUuid": [
+                            2211560892416,
+                            5106532068773270146
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      }
+                    ],
+                    "timelineMoveEnd_": [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "timelineMoveStart_": [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "useModelOpacityToChildren_": true
+                  }
+                },
+                {
+                  "GroupSceneObject": {
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenCheckBhTrans_": false,
+                    "isBrokenCheckHP_": true,
+                    "isBrokenDisppear_": false,
+                    "isDelayAttach_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      0.9999998211860657,
+                      4.135915881754848e-25,
+                      0,
+                      0,
+                      -4.135942012772334e-25,
+                      0.9999998211860657,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999998211860657,
+                      0,
+                      0.30232229828834534,
+                      22.850919723510742,
+                      86.46082305908203,
+                      0.9999998211860657
+                    ],
+                    "mName": [
+                      "sky",
+                      103183599
+                    ],
+                    "mUuid": [
+                      2688631648256,
+                      8217343598893500871
+                    ],
+                    "mpChild": [
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": true,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 3,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            13276.9501953125,
+                            2.704857984828526e-21,
+                            0,
+                            0,
+                            -4.9487671499311765e-21,
+                            12069.9501953125,
+                            0,
+                            0,
+                            0,
+                            0,
+                            12069.9501953125,
+                            0,
+                            -0.30232611298561096,
+                            10.4476900100708,
+                            86.73442077636719,
+                            1
+                          ],
+                          "mName": [
+                            "SkyAll",
+                            1058643103
+                          ],
+                          "mUuid": [
+                            5557298024448,
+                            6346444835680634730
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            224.8350067138672,
+                            4.5805079088469594e-23,
+                            0,
+                            0,
+                            -8.380396931210656e-23,
+                            204.39529418945312,
+                            0,
+                            0,
+                            0,
+                            0,
+                            204.39529418945312,
+                            0,
+                            -0.3023223876953125,
+                            10.448149681091309,
+                            86.73626708984375,
+                            0.9999992251396179
+                          ],
+                          "mName": [
+                            "Front",
+                            1060785650
+                          ],
+                          "mUuid": [
+                            2690525429760,
+                            7491985873849669156
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            192.6479949951172,
+                            3.93035115441351e-23,
+                            0,
+                            0,
+                            -3.396406864182323e-23,
+                            72.45259094238281,
+                            0,
+                            0,
+                            0,
+                            0,
+                            327.5015869140625,
+                            0,
+                            -0.16332310438156128,
+                            47.1490592956543,
+                            -82.02082824707031,
+                            0.9999994039535522
+                          ],
+                          "mName": [
+                            "Top@001",
+                            2070004990
+                          ],
+                          "mUuid": [
+                            2690525434880,
+                            882021039118079524
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": true,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            167.70790100097656,
+                            -5.1103270876325646e-23,
+                            0,
+                            0,
+                            -1.2728519985787075e-23,
+                            84.16095733642578,
+                            0,
+                            0,
+                            0,
+                            0,
+                            327.5015869140625,
+                            0,
+                            -0.16332319378852844,
+                            -20.25105094909668,
+                            -82.02095031738281,
+                            0.9999994039535522
+                          ],
+                          "mName": [
+                            "Top@002",
+                            3798504772
+                          ],
+                          "mUuid": [
+                            2690525440000,
+                            5764111601431860772
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            117.28019714355469,
+                            1.9885809224924813e-23,
+                            0,
+                            0,
+                            1.727759999171439e-24,
+                            123.28299713134766,
+                            0,
+                            0,
+                            0,
+                            0,
+                            357.66290283203125,
+                            0,
+                            68.29900360107422,
+                            -47.148868560791016,
+                            -77.86125183105469,
+                            0.999991774559021
+                          ],
+                          "mName": [
+                            "Side@001",
+                            1408572527
+                          ],
+                          "mUuid": [
+                            2690525445120,
+                            15412570200977823268
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      },
+                      {
+                        "LocalIBLSceneObject": {
+                          "_blendRate": 1,
+                          "_diffuseRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "_specularRate": [
+                            1,
+                            1,
+                            1,
+                            1,
+                            130
+                          ],
+                          "attachDefaultActive_": true,
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "forPC_": true,
+                          "forPS4_": false,
+                          "forPS5_": true,
+                          "influenceDistanceFadeCorrectly_": false,
+                          "intencityInterpolateSec_": 1,
+                          "intencityInterpolateSecUseArea_": true,
+                          "intensity_": 1,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            117.2802963256836,
+                            1.9885749271496016e-23,
+                            0,
+                            0,
+                            1.7299970114834197e-24,
+                            123.283203125,
+                            0,
+                            0,
+                            0,
+                            0,
+                            357.6628112792969,
+                            0,
+                            -68.29900360107422,
+                            -47.148841857910156,
+                            -77.86115264892578,
+                            0.9999905228614807
+                          ],
+                          "mName": [
+                            "Side@002",
+                            3405532629
+                          ],
+                          "mUuid": [
+                            2690525450240,
+                            1601488714726233637
+                          ],
+                          "specularIntensity_": 1,
+                          "specularRoughnessOffset_": 0,
+                          "useModelOpacityToChildren_": true,
+                          "useTexGlobalIBL_": false
+                        }
+                      }
+                    ],
+                    "timelineMoveEnd_": [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "timelineMoveStart_": [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "useModelOpacityToChildren_": true
+                  }
+                }
+              ],
+              "timelineMoveEnd_": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "timelineMoveStart_": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "useModelOpacityToChildren_": true
+            }
+          },
+          {
+            "LocalIBLSceneObject": {
+              "_blendRate": 1,
+              "_diffuseRate": [
+                1,
+                0.9999940991401672,
+                0.9999899864196777,
+                1,
+                131
+              ],
+              "_specularRate": [
+                1,
+                1,
+                1,
+                1,
+                130
+              ],
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "influenceDistanceFadeCorrectly_": false,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "intensity_": 7,
+              "isBrokenCheckBhTrans_": false,
+              "isBrokenCheckHP_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                16.959989547729492,
+                0,
+                0,
+                0,
+                0,
+                8.479996681213379,
+                0,
+                0,
+                0,
+                0,
+                12.028070449829102,
+                0,
+                -0.11315199732780457,
+                3.498042106628418,
+                44.35688018798828,
+                1.0000040531158447
+              ],
+              "mName": [
+                "Local IBL_001",
+                4046123026
+              ],
+              "mUuid": [
+                2286132245504,
+                13595836043609072420
+              ],
+              "specularIntensity_": 1,
+              "specularRoughnessOffset_": 0,
+              "useModelOpacityToChildren_": true,
+              "useTexGlobalIBL_": false
+            }
+          }
+        ],
+        "useModelOpacityToChildren_": true
+      }
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "SceneHierarchy": {
+    "mEditorOptions": {
+      "IsDropAuto": true,
+      "IsDropForWorld": true,
+      "IsEditForWorld": false,
+      "IsFocusAutoFit": true,
+      "IsHidePrefabSymbol": true,
+      "LeftColumnSize": 350.7986145019531,
+      "ManipulateOperation": "TRANSLATE",
+      "NameDigit": 3,
+      "NameDisplayType": 0,
+      "RotateSnap": 1,
+      "ScaleSnap": 0.10000000149011612,
+      "SurfaceHighlightMode": 0,
+      "TranslateSnap": 0.10000000149011612,
+      "WindowPos": [
+        1425,
+        306
+      ],
+      "WindowSize": [
+        987,
+        1031
+      ]
+    },
+    "mName": [
+      "Pst_sunset_bhcharge_wind_00.scene.yml",
+      326481769
+    ],
+    "mRootSceneObject": {
+      "RootSceneObject": {
+        "attachDefaultActive_": true,
+        "curvePlayer_": [
+          10
+        ],
+        "disappearCurve_": {
+          "Params": [
+            0,
+            1
+          ]
+        },
+        "disappearLv_": 0,
+        "disappearTime_": 0,
+        "forPC_": true,
+        "forPS4_": true,
+        "forPS5_": true,
+        "isBrokenCheckHP_": true,
+        "isBrokenDisppear_": false,
+        "isDelayAttach_": false,
+        "isUseModelOpacity_": false,
+        "mActive": true,
+        "mAttachModelJoint": {
+          "mIsEnable": false,
+          "mTargetEntity": 0,
+          "mTargetJoint": -1
+        },
+        "mInheritanceTransform": "InheritAll",
+        "mLocalMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mName": [
+          "Pst_sunset_bhcharge_WindScene",
+          1126281101
+        ],
+        "mUuid": [
+          2818961441488,
+          2010373926377713583
+        ],
+        "mpChild": [
+          {
+            "WindSceneObject": {
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenCheckHP_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                183.1779022216797,
+                0,
+                0,
+                0,
+                0,
+                213.17799377441406,
+                0,
+                0,
+                0,
+                0,
+                274.7659912109375,
+                0,
+                0.053605690598487854,
+                17.014150619506836,
+                -0.06674656271934509,
+                1
+              ],
+              "mName": [
+                "strong_wind_00",
+                1199754119
+              ],
+              "mUuid": [
+                2823346995200,
+                1767133787918135215
+              ],
+              "windParamData_": {
+                "OBBHalf_": [
+                  91.58895874023438,
+                  106.58899688720703,
+                  137.38299560546875
+                ],
+                "coneHeight_": 1,
+                "coneRadius_": 1,
+                "cylinderRadius_": 1,
+                "endCylinderPos_": [
+                  0,
+                  1,
+                  0
+                ],
+                "isDummyWind_": false,
+                "isStageWind_": false,
+                "isWindSpeedCurveFirst_": true,
+                "isWindSpeedCurveSecond_": true,
+                "reverseFlag_": false,
+                "shakeSpeedRate_": 1,
+                "sphereRadius_": 1,
+                "windDirOscillationFirst_": [
+                  10,
+                  0
+                ],
+                "windDirOscillationSecond_": [
+                  0,
+                  15
+                ],
+                "windDirWavePlayTimeFirst_": 0.25,
+                "windDirWavePlayTimeSecond_": 1,
+                "windInterpolateSec_": 1,
+                "windInterpolateSecUseArea_": true,
+                "windPower_": 1,
+                "windSpeedCurveFirst_": {
+                  "CurveFile": "curve/wind/velocity4_00.f-curve.yml",
+                  "Params": [
+                    0,
+                    1
+                  ]
+                },
+                "windSpeedCurveFirstPlayer_": [
+                  10
+                ],
+                "windSpeedCurveSecond_": {
+                  "CurveFile": "curve/wind/velocity4_01.f-curve.yml",
+                  "Params": [
+                    0,
+                    1
+                  ]
+                },
+                "windSpeedCurveSecondPlayer_": [
+                  6
+                ],
+                "windSpeedOscillationFirst_": 5,
+                "windSpeedOscillationSecond_": 4,
+                "windType_": 0,
+                "windVecDeg_": [
+                  -2.7320760636939667e-05,
+                  167.00039672851562,
+                  -2.7320760636939667e-05
+                ],
+                "windVecQuat_": [
+                  2.0989719473618607e-07,
+                  0.9935721755027771,
+                  2.0989719473618607e-07,
+                  0.11319980025291443
+                ],
+                "windVelocity_": 10,
+                "windWavePlayTimeFirst_": 10,
+                "windWavePlayTimeSecond_": 6
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

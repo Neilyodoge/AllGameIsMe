@@ -1,0 +1,1690 @@
+{
+  "SceneHierarchy": {
+    "mEditorOptions": {
+      "IsDropAuto": true,
+      "IsDropForWorld": true,
+      "IsEditForWorld": false,
+      "IsFocusAutoFit": true,
+      "IsHidePrefabSymbol": true,
+      "LeftColumnSize": 349.3288879394531,
+      "ManipulateOperation": "SCALE",
+      "NameDigit": 3,
+      "NameDisplayType": 0,
+      "RotateSnap": 1,
+      "ScaleSnap": 0.10000000149011612,
+      "SurfaceHighlightMode": 0,
+      "TranslateSnap": 0.10000000149011612,
+      "WindowPos": [
+        6,
+        371
+      ],
+      "WindowSize": [
+        698,
+        496
+      ]
+    },
+    "mName": [
+      "Sunny_LightOcc_00",
+      2871232835
+    ],
+    "mRootSceneObject": {
+      "RootSceneObject": {
+        "attachDefaultActive_": true,
+        "curvePlayer_": [
+          10
+        ],
+        "disappearCurve_": {
+          "Params": [
+            0,
+            1
+          ]
+        },
+        "disappearLv_": 0,
+        "disappearTime_": 0,
+        "forPC_": true,
+        "forPS4_": true,
+        "forPS5_": true,
+        "isBrokenDisppear_": false,
+        "isUseModelOpacity_": false,
+        "mActive": true,
+        "mAttachModelJoint": {
+          "mIsEnable": false,
+          "mTargetEntity": 0,
+          "mTargetJoint": -1
+        },
+        "mInheritanceTransform": "InheritAll",
+        "mLocalMatrix": [
+          0.9999998807907104,
+          0,
+          0,
+          0,
+          0,
+          0.9999998807907104,
+          0,
+          0,
+          0,
+          0,
+          0.9999998807907104,
+          0,
+          0,
+          0,
+          0,
+          0.9999998807907104
+        ],
+        "mName": [
+          "Root",
+          3066451557
+        ],
+        "mUuid": [
+          1995893301968,
+          6089174370496545037
+        ],
+        "mpChild": [
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                3.9599039554595947,
+                0,
+                0,
+                0,
+                0,
+                0.26207149028778076,
+                0,
+                0,
+                0,
+                0,
+                4.679854869842529,
+                0,
+                7.199689865112305,
+                -0.09999874234199524,
+                3.5998449325561523,
+                0.9999998211860657
+              ],
+              "mName": [
+                "Ambient Area Light_001",
+                1547953863
+              ],
+              "mUuid": [
+                1630086463488,
+                4538185629951943980
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                4.751771926879883,
+                0,
+                0,
+                0,
+                0,
+                0.2620607018470764,
+                0,
+                0,
+                0,
+                0,
+                4.679680824279785,
+                0,
+                6.385213851928711,
+                -0.031700119376182556,
+                36.93077850341797,
+                0.999997079372406
+              ],
+              "mName": [
+                "Ambient Area Light_001@005",
+                3904039893
+              ],
+              "mUuid": [
+                1631875727360,
+                12840347517515923035
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                3.0410590171813965,
+                0,
+                0,
+                0,
+                0,
+                3.5075290203094482,
+                0,
+                0,
+                0,
+                0,
+                2.31636905670166,
+                0,
+                6.4612860679626465,
+                0.13570889830589294,
+                38.35575866699219,
+                0.9999998211860657
+              ],
+              "mName": [
+                "Ambient Area Light_001@007",
+                113019641
+              ],
+              "mUuid": [
+                1631875743744,
+                14151338292655475093
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                4.751670837402344,
+                0,
+                0,
+                0,
+                0,
+                0.2620544135570526,
+                0,
+                0,
+                0,
+                0,
+                4.679580211639404,
+                0,
+                -6.621537208557129,
+                -0.10653530061244965,
+                38.1981086730957,
+                0.9999871850013733
+              ],
+              "mName": [
+                "Ambient Area Light_001@006",
+                1908128367
+              ],
+              "mUuid": [
+                1631875735552,
+                1801788568974941940
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                3.1678569316864014,
+                0,
+                0,
+                0,
+                0,
+                0.2620609998703003,
+                0,
+                0,
+                0,
+                0,
+                5.3067779541015625,
+                0,
+                7.210606098175049,
+                -0.05432574078440666,
+                -19.112520217895508,
+                1
+              ],
+              "mName": [
+                "Ambient Area Light_001@001",
+                4024381388
+              ],
+              "mUuid": [
+                1630086455296,
+                15343732230339486004
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                3.959623098373413,
+                0,
+                0,
+                0,
+                0,
+                1.7199599742889404,
+                0,
+                0,
+                0,
+                0,
+                5.896021842956543,
+                0,
+                3.0895819664001465,
+                -1.579666018486023,
+                -23.253950119018555,
+                0.9999998211860657
+              ],
+              "mName": [
+                "Ambient Area Light_001@002",
+                1993768566
+              ],
+              "mUuid": [
+                1630086471680,
+                14336498571918534168
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                3.959578037261963,
+                0,
+                0,
+                0,
+                0,
+                1.719938039779663,
+                0,
+                0,
+                0,
+                0,
+                5.895933151245117,
+                0,
+                -2.9628560543060303,
+                -1.6245110034942627,
+                -23.1798095703125,
+                0.9999887943267822
+              ],
+              "mName": [
+                "Ambient Area Light_001@003",
+                30494432
+              ],
+              "mUuid": [
+                1631875694592,
+                2676716928073609686
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                3.9594810009002686,
+                0,
+                0,
+                0,
+                0,
+                0.34397628903388977,
+                0,
+                0,
+                0,
+                0,
+                4.716568946838379,
+                0,
+                -3.0051209926605225,
+                -0.16692720353603363,
+                -16.62544059753418,
+                0.9999864101409912
+              ],
+              "mName": [
+                "Ambient Area Light_001@004",
+                2679495491
+              ],
+              "mUuid": [
+                1631875710976,
+                11666659060053862999
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "GroupSceneObject": {
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                1.0000020265579224,
+                0,
+                0,
+                0,
+                0,
+                1.0000020265579224,
+                0,
+                0,
+                0,
+                0,
+                1.0000020265579224,
+                0,
+                0.387134313583374,
+                1.5217989683151245,
+                60.406898498535156,
+                0.9999998211860657
+              ],
+              "mName": [
+                "Cargo_AO@001",
+                2497373475
+              ],
+              "mUuid": [
+                3096428199936,
+                9546648612750182133
+              ],
+              "mpChild": [
+                {
+                  "AmbientAreaLightSceneObject": {
+                    "_bakeAllLock": true,
+                    "_bgBlendRate": 1,
+                    "_blendRate": 1,
+                    "_categoryTypeFlag": 65535,
+                    "_characterBlendRate": 0,
+                    "_colorMinusX": [
+                      0.900943398475647,
+                      0.9446967244148254,
+                      1,
+                      1,
+                      131
+                    ],
+                    "_colorMinusY": [
+                      1,
+                      0.9999902248382568,
+                      0.9999902248382568,
+                      1,
+                      130
+                    ],
+                    "_colorMinusZ": [
+                      0.9056603908538818,
+                      0.947330117225647,
+                      1,
+                      1,
+                      131
+                    ],
+                    "_colorX": [
+                      0.7047147154808044,
+                      0.8351415991783142,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorY": [
+                      0.35483869910240173,
+                      0.6045784950256348,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorZ": [
+                      0.8243728280067444,
+                      0.9019472002983093,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_cubeRot": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "_cubeRotFollowJoint": false,
+                    "_intensityMinusX": 1,
+                    "_intensityMinusY": 2,
+                    "_intensityMinusZ": 2,
+                    "_intensityX": 5,
+                    "_intensityY": 15,
+                    "_intensityZ": 1,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "fadePower_": 1,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "intencityInterpolateSec_": 1,
+                    "intencityInterpolateSecUseArea_": true,
+                    "isBoxShape_": false,
+                    "isBrokenDisppear_": false,
+                    "isSubtract_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      3.9025070667266846,
+                      0,
+                      0,
+                      0,
+                      0,
+                      2.9483070373535156,
+                      0,
+                      0,
+                      0,
+                      0,
+                      5.203843116760254,
+                      0,
+                      6.4659647941589355,
+                      -0.15061450004577637,
+                      -21.916650772094727,
+                      0.9999706745147705
+                    ],
+                    "mName": [
+                      "Ambient Area Light_006@002",
+                      3304497766
+                    ],
+                    "mUuid": [
+                      3096430387200,
+                      1260900299190781685
+                    ],
+                    "specularPower_": 0.8899999856948853
+                  }
+                },
+                {
+                  "AmbientAreaLightSceneObject": {
+                    "_bakeAllLock": true,
+                    "_bgBlendRate": 1,
+                    "_blendRate": 1,
+                    "_categoryTypeFlag": 65535,
+                    "_characterBlendRate": 0,
+                    "_colorMinusX": [
+                      0.7047147154808044,
+                      0.8351415991783142,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorMinusY": [
+                      1,
+                      0.9999902248382568,
+                      0.9999902248382568,
+                      1,
+                      130
+                    ],
+                    "_colorMinusZ": [
+                      0.7047147154808044,
+                      0.8351415991783142,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorX": [
+                      0.7047147154808044,
+                      0.8351415991783142,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorY": [
+                      0.37634411454200745,
+                      0.6177592873573303,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorZ": [
+                      0.8243728280067444,
+                      0.9019472002983093,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_cubeRot": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "_cubeRotFollowJoint": false,
+                    "_intensityMinusX": 5,
+                    "_intensityMinusY": 2,
+                    "_intensityMinusZ": 5,
+                    "_intensityX": 5,
+                    "_intensityY": 2,
+                    "_intensityZ": 1,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "fadePower_": 1,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "intencityInterpolateSec_": 1,
+                    "intencityInterpolateSecUseArea_": true,
+                    "isBoxShape_": false,
+                    "isBrokenDisppear_": false,
+                    "isSubtract_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      3.9026100635528564,
+                      0,
+                      0,
+                      0,
+                      0,
+                      2.6534841060638428,
+                      0,
+                      0,
+                      0,
+                      0,
+                      2.0815420150756836,
+                      0,
+                      6.49808406829834,
+                      -0.21579790115356445,
+                      0.018562810495495796,
+                      0.999990701675415
+                    ],
+                    "mName": [
+                      "Ambient Area Light_006@003",
+                      3018953456
+                    ],
+                    "mUuid": [
+                      3096430395392,
+                      6621387992792778485
+                    ],
+                    "specularPower_": 0.8899999856948853
+                  }
+                },
+                {
+                  "AmbientAreaLightSceneObject": {
+                    "_bakeAllLock": true,
+                    "_bgBlendRate": 1,
+                    "_blendRate": 1,
+                    "_categoryTypeFlag": 65535,
+                    "_characterBlendRate": 0,
+                    "_colorMinusX": [
+                      0.9056603908538818,
+                      0.9473294019699097,
+                      1,
+                      1,
+                      131
+                    ],
+                    "_colorMinusY": [
+                      0.3647643029689789,
+                      0.6453400254249573,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorMinusZ": [
+                      0.849056601524353,
+                      0.9157270193099976,
+                      1,
+                      1,
+                      131
+                    ],
+                    "_colorX": [
+                      0.5483871102333069,
+                      0.8083767294883728,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorY": [
+                      0.3647643029689789,
+                      0.6453400254249573,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorZ": [
+                      0.5310174226760864,
+                      0.7381628155708313,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_cubeRot": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "_cubeRotFollowJoint": false,
+                    "_intensityMinusX": 3,
+                    "_intensityMinusY": 15,
+                    "_intensityMinusZ": 1,
+                    "_intensityX": 0,
+                    "_intensityY": 15,
+                    "_intensityZ": 5,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "fadePower_": 1,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "intencityInterpolateSec_": 1,
+                    "intencityInterpolateSecUseArea_": true,
+                    "isBoxShape_": false,
+                    "isBrokenDisppear_": false,
+                    "isSubtract_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      2.92679500579834,
+                      0,
+                      0,
+                      0,
+                      0,
+                      2.7704319953918457,
+                      0,
+                      0,
+                      0,
+                      0,
+                      5.088037967681885,
+                      0,
+                      6.881420135498047,
+                      -0.31318411231040955,
+                      -56.50749969482422,
+                      0.9999976754188538
+                    ],
+                    "mName": [
+                      "Ambient Area Light_006@005",
+                      1519531973
+                    ],
+                    "mUuid": [
+                      3096430411776,
+                      7187174501530158838
+                    ],
+                    "specularPower_": 1
+                  }
+                },
+                {
+                  "AmbientAreaLightSceneObject": {
+                    "_bakeAllLock": true,
+                    "_bgBlendRate": 1,
+                    "_blendRate": 1,
+                    "_categoryTypeFlag": 65535,
+                    "_characterBlendRate": 0,
+                    "_colorMinusX": [
+                      0.7971698045730591,
+                      0.886759877204895,
+                      1,
+                      1,
+                      131
+                    ],
+                    "_colorMinusY": [
+                      1,
+                      0.9999902248382568,
+                      0.9999902248382568,
+                      1,
+                      130
+                    ],
+                    "_colorMinusZ": [
+                      0.9056603908538818,
+                      0.947330117225647,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorX": [
+                      0.8820754885673523,
+                      0.9341624975204468,
+                      1,
+                      1,
+                      131
+                    ],
+                    "_colorY": [
+                      0.35483869910240173,
+                      0.6045784950256348,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorZ": [
+                      0.8243728280067444,
+                      0.9019472002983093,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_cubeRot": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "_cubeRotFollowJoint": false,
+                    "_intensityMinusX": 5,
+                    "_intensityMinusY": 2,
+                    "_intensityMinusZ": 2,
+                    "_intensityX": 1,
+                    "_intensityY": 15,
+                    "_intensityZ": 1,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "fadePower_": 1,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "intencityInterpolateSec_": 1,
+                    "intencityInterpolateSecUseArea_": true,
+                    "isBoxShape_": false,
+                    "isBrokenDisppear_": false,
+                    "isSubtract_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      3.9024229049682617,
+                      0,
+                      0,
+                      0,
+                      0,
+                      2.9483070373535156,
+                      0,
+                      0,
+                      0,
+                      0,
+                      5.203843116760254,
+                      0,
+                      -6.702655792236328,
+                      -0.21134929358959198,
+                      -21.941940307617188,
+                      0.9999790787696838
+                    ],
+                    "mName": [
+                      "Ambient Area Light_006@006",
+                      3281741439
+                    ],
+                    "mUuid": [
+                      3096430706688,
+                      2524025699630930817
+                    ],
+                    "specularPower_": 0.8899999856948853
+                  }
+                },
+                {
+                  "AmbientAreaLightSceneObject": {
+                    "_bakeAllLock": true,
+                    "_bgBlendRate": 1,
+                    "_blendRate": 1,
+                    "_categoryTypeFlag": 65535,
+                    "_characterBlendRate": 0,
+                    "_colorMinusX": [
+                      0.9056603908538818,
+                      0.9473294019699097,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorMinusY": [
+                      0.3647643029689789,
+                      0.6453400254249573,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorMinusZ": [
+                      0.849056601524353,
+                      0.9157270193099976,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorX": [
+                      0.5483871102333069,
+                      0.8083767294883728,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorY": [
+                      0.3647643029689789,
+                      0.6453400254249573,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_colorZ": [
+                      0.5310174226760864,
+                      0.7381628155708313,
+                      1,
+                      1,
+                      130
+                    ],
+                    "_cubeRot": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "_cubeRotFollowJoint": false,
+                    "_intensityMinusX": 3,
+                    "_intensityMinusY": 15,
+                    "_intensityMinusZ": 1,
+                    "_intensityX": 0,
+                    "_intensityY": 15,
+                    "_intensityZ": 5,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "fadePower_": 1,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "intencityInterpolateSec_": 1,
+                    "intencityInterpolateSecUseArea_": true,
+                    "isBoxShape_": false,
+                    "isBrokenDisppear_": false,
+                    "isSubtract_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      2.9267709255218506,
+                      0,
+                      0,
+                      0,
+                      0,
+                      2.7704079151153564,
+                      0,
+                      0,
+                      0,
+                      0,
+                      5.088037967681885,
+                      0,
+                      6.900262832641602,
+                      -0.3531743884086609,
+                      -79.45684051513672,
+                      0.9999939799308777
+                    ],
+                    "mName": [
+                      "Ambient Area Light_006@004",
+                      764741459
+                    ],
+                    "mUuid": [
+                      3096430723072,
+                      16068081174941037560
+                    ],
+                    "specularPower_": 1
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

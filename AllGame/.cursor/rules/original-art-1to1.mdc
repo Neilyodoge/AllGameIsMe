@@ -19,3 +19,7 @@ alwaysApply: true
 - 视频和过场动画不在还原范围内。
 - 从原版文件提取资源时，保留来源文件和 `path_id` 等映射；制作 prefab 时核对网格、贴图、材质、动画及引用。对关键画面和玩法做原版对照验证。
 - 若原版资源或行为暂时无法确认，可以保留明确标注的开发占位内容，但交付时必须列出差异，不能宣称该部分已 1:1 完成。
+
+- 本轮《碧蓝幻想 Relink》以 `D:\game\steam\steamapps\common\Granblue Fantasy Relink` 的序章初始可玩关卡为范围，包含关卡内人物、原版动作和渲染。保留原版静态布局、开局人物站位及不同剧情阶段的分组；场景入口为 `Assets/_GranblueFantasyRelinkStudy/Scenes/碧蓝幻想Relink·初始甲板.unity`，使用独立的 `Relink` 渲染配置并接入“游戏渲染”切换工具。后台验证、仅 Editor 查看，不打包；视频与过场动画除外。未经原版同状态、同镜头对照，不得标为 1:1 完成。
+
+- 《碧蓝幻想 Relink》新增第一主城弗尔卡（pc00）及城镇镜头范围；单独入口 `Assets/_GranblueFantasyRelinkStudy/Scenes/碧蓝幻想Relink·弗尔卡主城.unity`。城镇相机读取对应角色的 `system/camera/data/*_town.msg`，保留主城分区布局、原版人物、材质与光照来源，不用甲板或战斗镜头参数替代。两张 Relink 场景共享其独立管线，分别保存各自后期。

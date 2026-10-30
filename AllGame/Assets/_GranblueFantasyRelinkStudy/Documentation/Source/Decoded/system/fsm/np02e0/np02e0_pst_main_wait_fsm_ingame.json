@@ -1,0 +1,54 @@
+{
+  "layerNo": 0,
+  "FSMNode": {
+    "__pairs__": [
+      {
+        "guid_": 366912261,
+        "tailIndexOfChildNodeGuids_": 1,
+        "tailIndexOfComponentGuids_": 0,
+        "childLayerId_": -1,
+        "nameHash_": 4294967295,
+        "isBranch_": false,
+        "fsmName_": "",
+        "fsmFolderName_": ""
+      },
+      {
+        "guid_": 1096646895,
+        "tailIndexOfChildNodeGuids_": 0,
+        "tailIndexOfComponentGuids_": 0,
+        "childLayerId_": -1,
+        "nameHash_": 1025858923,
+        "isBranch_": false,
+        "fsmName_": "",
+        "fsmFolderName_": ""
+      }
+    ]
+  },
+  "Transition": {
+    "conditionGuid_": 0,
+    "conditionGuids_": [],
+    "toNodeGuid_": 366912261,
+    "fromNodeGuid_": 1096646895,
+    "isEndTransition_": false,
+    "params_": []
+  },
+  "addAllTransition": {},
+  "addTransition": {},
+  "EnableBaseTransition": {},
+  "EnableBaseAllTransition": {},
+  "MotionPlayAction": {
+    "guid_": 241408142,
+    "parentGuid_": 1096646895,
+    "motionIdName_": "6000",
+    "isAnimEnd_": true,
+    "loop_": true,
+    "isStartTimeRandom_": false,
+    "animMoveRateXZ_": 1,
+    "animMoveRateY_": 1,
+    "startTime_": -1,
+    "interTime_": -1,
+    "speedRate_": 1,
+    "motionSlot_": 0,
+    "motionFlag_": 0
+  }
+}

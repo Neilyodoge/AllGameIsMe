@@ -1,0 +1,377 @@
+{
+  "SceneHierarchy": {
+    "mEditorOptions": {
+      "IsDropAuto": true,
+      "IsDropForWorld": true,
+      "IsEditForWorld": true,
+      "IsFocusAutoFit": true,
+      "IsHidePrefabSymbol": true,
+      "LeftColumnSize": 704.6978759765625,
+      "ManipulateOperation": "TRANSLATE",
+      "NameDigit": 3,
+      "NameDisplayType": 1,
+      "RotateSnap": 1,
+      "ScaleSnap": 0.10000000149011612,
+      "SurfaceHighlightMode": 0,
+      "TranslateSnap": 0.10000000149011612,
+      "WindowPos": [
+        -1827,
+        304
+      ],
+      "WindowSize": [
+        1403,
+        918
+      ]
+    },
+    "mName": [
+      "placement_ui_info",
+      2476817302
+    ],
+    "mRootSceneObject": {
+      "RootSceneObject": {
+        "attachDefaultActive_": true,
+        "curvePlayer_": [
+          10
+        ],
+        "disappearCurve_": {
+          "Params": [
+            0,
+            1
+          ]
+        },
+        "disappearLv_": 0,
+        "disappearTime_": 0,
+        "forPC_": true,
+        "forPS4_": true,
+        "forPS5_": true,
+        "isBrokenCheckBhTrans_": false,
+        "isBrokenCheckHP_": true,
+        "isBrokenDisppear_": false,
+        "isDelayAttach_": false,
+        "isUseModelOpacity_": false,
+        "mActive": true,
+        "mAttachModelJoint": {
+          "mIsEnable": false,
+          "mTargetEntity": 0,
+          "mTargetJoint": -1
+        },
+        "mInheritanceTransform": "InheritAll",
+        "mLocalMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mName": [
+          "Root",
+          3066451557
+        ],
+        "mUuid": [
+          5177487137488,
+          13588108400845789420
+        ],
+        "mpChild": [
+          {
+            "PlacementController": {
+              "attachDefaultActive_": true,
+              "autoFinish_": false,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenCheckBhTrans_": false,
+              "isBrokenCheckHP_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "mName": [
+                "",
+                1324616432
+              ],
+              "mUuid": [
+                5174262674432,
+                3939389461857218517
+              ],
+              "mpChild": [
+                {
+                  "PlacementInfo": {
+                    "attachDefaultActive_": true,
+                    "cameraFadeSettings_": [],
+                    "category_": 2,
+                    "checkFinishBehaviorFunctionArgs_": [
+                      [],
+                      [],
+                      [],
+                      [],
+                      false,
+                      false
+                    ],
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "finishBehaviorFunctionArgs_": [
+                      [],
+                      [],
+                      [],
+                      [],
+                      false,
+                      false
+                    ],
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "groupType_": 1,
+                    "isBrokenCheckBhTrans_": false,
+                    "isBrokenCheckHP_": true,
+                    "isBrokenDisppear_": false,
+                    "isDelayAttach_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "mName": [
+                      "",
+                      2999633415
+                    ],
+                    "mUuid": [
+                      5174262684672,
+                      9584515959698920657
+                    ],
+                    "memberType_": 0,
+                    "mpChild": [
+                      {
+                        "PlacementInfo": {
+                          "attachDefaultActive_": true,
+                          "cameraFadeSettings_": [],
+                          "category_": 3,
+                          "checkFinishBehaviorFunctionArgs_": [
+                            [],
+                            [],
+                            [],
+                            [],
+                            false,
+                            false
+                          ],
+                          "curvePlayer_": [
+                            10
+                          ],
+                          "disappearCurve_": {
+                            "Params": [
+                              0,
+                              1
+                            ]
+                          },
+                          "disappearLv_": 0,
+                          "disappearTime_": 0,
+                          "finishBehaviorFunctionArgs_": [
+                            [],
+                            [],
+                            [],
+                            [],
+                            false,
+                            false
+                          ],
+                          "forPC_": true,
+                          "forPS4_": true,
+                          "forPS5_": true,
+                          "groupType_": 0,
+                          "isBrokenCheckBhTrans_": false,
+                          "isBrokenCheckHP_": true,
+                          "isBrokenDisppear_": false,
+                          "isDelayAttach_": false,
+                          "isUseModelOpacity_": false,
+                          "mActive": true,
+                          "mAttachModelJoint": {
+                            "mIsEnable": false,
+                            "mTargetEntity": 0,
+                            "mTargetJoint": -1
+                          },
+                          "mInheritanceTransform": "InheritAll",
+                          "mLocalMatrix": [
+                            1000,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1000,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1000,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                          ],
+                          "mName": [
+                            "",
+                            2583565813
+                          ],
+                          "mUuid": [
+                            5174262633472,
+                            6650416559039354065
+                          ],
+                          "memberType_": 4,
+                          "points_": [
+                            {
+                              "Element": [
+                                1000,
+                                0,
+                                0,
+                                0,
+                                0,
+                                1000,
+                                0,
+                                0,
+                                0,
+                                0,
+                                1000,
+                                0,
+                                0,
+                                0,
+                                0,
+                                1
+                              ]
+                            }
+                          ],
+                          "text_": "MAP_P800_01",
+                          "useModelOpacityToChildren_": true,
+                          "values_": [
+                            {
+                              "Element": 0
+                            },
+                            {
+                              "Element": 0
+                            },
+                            {
+                              "Element": 0
+                            },
+                            {
+                              "Element": 0
+                            },
+                            {
+                              "Element": 0
+                            },
+                            {
+                              "Element": 1
+                            },
+                            {
+                              "Element": 0
+                            },
+                            {
+                              "Element": 4278190335
+                            },
+                            {
+                              "Element": 3382963356
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "points_": [],
+                    "text_": "",
+                    "useModelOpacityToChildren_": true,
+                    "values_": []
+                  }
+                }
+              ],
+              "operationDetails_": {
+                "count": 0
+              },
+              "reactivateAtSavePoint_": false,
+              "resident_": false,
+              "routines_": [],
+              "startGroups_": [
+                {
+                  "Element": 9584515959698920657
+                }
+              ],
+              "startOn_": false,
+              "useModelOpacityToChildren_": true
+            }
+          }
+        ],
+        "useModelOpacityToChildren_": true
+      }
+    }
+  }
+}

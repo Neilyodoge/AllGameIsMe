@@ -1,0 +1,3601 @@
+{
+  "SceneHierarchy": {
+    "mEditorOptions": {
+      "IsDropAuto": true,
+      "IsDropForWorld": true,
+      "IsEditForWorld": false,
+      "IsFocusAutoFit": true,
+      "IsHidePrefabSymbol": true,
+      "LeftColumnSize": 445.46978759765625,
+      "ManipulateOperation": "TRANSLATE",
+      "NameDigit": 3,
+      "NameDisplayType": 0,
+      "RotateSnap": 1,
+      "ScaleSnap": 0.10000000149011612,
+      "SurfaceHighlightMode": 0,
+      "TranslateSnap": 0.10000000149011612,
+      "WindowPos": [
+        766,
+        396
+      ],
+      "WindowSize": [
+        889,
+        686
+      ]
+    },
+    "mName": [
+      "Decal",
+      366611529
+    ],
+    "mRootSceneObject": {
+      "RootSceneObject": {
+        "attachDefaultActive_": true,
+        "curvePlayer_": [
+          10
+        ],
+        "disappearCurve_": {
+          "Params": [
+            0,
+            1
+          ]
+        },
+        "disappearLv_": 0,
+        "disappearTime_": 0,
+        "forPC_": true,
+        "forPS4_": true,
+        "forPS5_": true,
+        "isBrokenDisppear_": false,
+        "isUseModelOpacity_": false,
+        "mActive": true,
+        "mAttachModelJoint": {
+          "mIsEnable": false,
+          "mTargetEntity": 0,
+          "mTargetJoint": -1
+        },
+        "mInheritanceTransform": "InheritAll",
+        "mLocalMatrix": [
+          0.9999995827674866,
+          0,
+          0,
+          0,
+          0,
+          0.9999995827674866,
+          0,
+          0,
+          0,
+          0,
+          0.9999995827674866,
+          0,
+          0,
+          0,
+          0,
+          0.9999995827674866
+        ],
+        "mName": [
+          "Root",
+          3066451557
+        ],
+        "mUuid": [
+          2054757614304,
+          16897129159035268141
+        ],
+        "mpChild": [
+          {
+            "GroupSceneObject": {
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                -9.38696575164795,
+                1.9314329624176025,
+                7.976862907409668,
+                0.9999998807907104
+              ],
+              "mName": [
+                "Right",
+                1963678224
+              ],
+              "mUuid": [
+                2054758645760,
+                15118486281529666605
+              ],
+              "mpChild": [
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.42100000381469727,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998950242996216,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999436140060425,
+                      0,
+                      0,
+                      0,
+                      0,
+                      50.092041015625,
+                      0,
+                      0.49127769470214844,
+                      -2.1312971115112305,
+                      7.367990016937256,
+                      0.9999312162399292
+                    ],
+                    "mName": [
+                      "Deferred Decal_001",
+                      2210967365
+                    ],
+                    "mUuid": [
+                      2054758752256,
+                      16430908784017222701
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.42100000381469727,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998560428619385,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.999923825263977,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1.4025360345840454,
+                      0,
+                      1.9911689758300781,
+                      -2.219841957092285,
+                      10.585610389709473,
+                      0.9999654293060303
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@011",
+                      12867767
+                    ],
+                    "mUuid": [
+                      2054758760448,
+                      18089580541907119149
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.42100000381469727,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998380422592163,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999151229858398,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1.4025180339813232,
+                      0,
+                      2.011337995529175,
+                      -2.2334160804748535,
+                      8.577499389648438,
+                      0.9999911189079285
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@012",
+                      2580351245
+                    ],
+                    "mUuid": [
+                      2054758768640,
+                      2994254008235928621
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.46399998664855957,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998770236968994,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999346137046814,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.9395112991333,
+                      0,
+                      0.5959203839302063,
+                      -2.2426741123199463,
+                      -29.00075912475586,
+                      0.9999775290489197
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@004",
+                      1773510009
+                    ],
+                    "mUuid": [
+                      2054758776832,
+                      11551679073649503277
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.42500001192092896,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998310089111328,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999117255210876,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.939142227172852,
+                      0,
+                      0.3682487905025482,
+                      1.0855000019073486,
+                      -40.75339889526367,
+                      0.9999768137931824
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@006",
+                      2277243989
+                    ],
+                    "mUuid": [
+                      2054758785024,
+                      9430795382179310637
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.46700000762939453,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.699766993522644,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.14998020231723785,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.938631057739258,
+                      0,
+                      -0.09763342887163162,
+                      1.5480070114135742,
+                      -40.77812957763672,
+                      0.9999576210975647
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@007",
+                      4038905027
+                    ],
+                    "mUuid": [
+                      2054759448576,
+                      10244098644277013549
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4790000021457672,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6997129917144775,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.14997349679470062,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.938202857971191,
+                      0,
+                      -0.2729220986366272,
+                      1.7311389446258545,
+                      -40.80796813964844,
+                      0.9999731183052063
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@008",
+                      1610862930
+                    ],
+                    "mUuid": [
+                      2054759456768,
+                      7401970449228311597
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4749999940395355,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6996630430221558,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.14996710419654846,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.937796592712402,
+                      0,
+                      -0.7099624872207642,
+                      1.9797710180282593,
+                      -40.836021423339844,
+                      0.9999744296073914
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@009",
+                      386195908
+                    ],
+                    "mUuid": [
+                      2054759464960,
+                      358735399644900397
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4749999940395355,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6996270418167114,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.14996269345283508,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.937514305114746,
+                      0,
+                      -0.9763603210449219,
+                      2.242750883102417,
+                      -40.8661003112793,
+                      0.9999821186065674
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@010",
+                      2009294881
+                    ],
+                    "mUuid": [
+                      2054759473152,
+                      16924999446632148013
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.46399998664855957,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998399496078491,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999160170555115,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.939210891723633,
+                      0,
+                      0.7473652958869934,
+                      -2.1612770557403564,
+                      -13.07837963104248,
+                      0.9999809265136719
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@005",
+                      515026415
+                    ],
+                    "mUuid": [
+                      2054759481344,
+                      8373054738013432877
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4410000145435333,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.243203043937683,
+                      0,
+                      1.1593040227890015,
+                      0,
+                      0,
+                      0.9999250173568726,
+                      0,
+                      0,
+                      -4.919312000274658,
+                      0,
+                      5.275322914123535,
+                      0,
+                      -2.011672019958496,
+                      -1.7479820251464844,
+                      -24.18437957763672,
+                      0.9999731183052063
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@003",
+                      4157671642
+                    ],
+                    "mUuid": [
+                      2054759489536,
+                      17159541241230208045
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4560000002384186,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6975029706954956,
+                      0,
+                      -0.08896225690841675,
+                      0,
+                      0,
+                      0.9998875260353088,
+                      0,
+                      0,
+                      0.31458011269569397,
+                      0,
+                      6.002589225769043,
+                      0,
+                      0.6920806765556335,
+                      -0.1957165002822876,
+                      35.682159423828125,
+                      0.9999427199363708
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@001",
+                      434072054
+                    ],
+                    "mUuid": [
+                      2054759497728,
+                      6714071526275099693
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4519999921321869,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6255240440368652,
+                      0,
+                      -0.49697360396385193,
+                      0,
+                      0,
+                      0.9998630285263062,
+                      0,
+                      0,
+                      1.757354974746704,
+                      0,
+                      5.748042106628418,
+                      0,
+                      1.793997049331665,
+                      -0.23109540343284607,
+                      40.866451263427734,
+                      0.9999744296073914
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@002",
+                      2161522764
+                    ],
+                    "mUuid": [
+                      2054759505920,
+                      2486854036539649069
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "GroupSceneObject": {
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                8.034379005432129,
+                -0.3276784121990204,
+                16.991300582885742,
+                0.9999998807907104
+              ],
+              "mName": [
+                "Left",
+                3663022166
+              ],
+              "mUuid": [
+                2054758649856,
+                5660625153620519981
+              ],
+              "mpChild": [
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.42100000381469727,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998579502105713,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999247193336487,
+                      0,
+                      0,
+                      0,
+                      0,
+                      50.090850830078125,
+                      0,
+                      0.4563443064689636,
+                      0.04915665090084076,
+                      -1.6058000326156616,
+                      0.9999809265136719
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@013",
+                      4006230427
+                    ],
+                    "mUuid": [
+                      2054759514112,
+                      15373117948863523885
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.42100000381469727,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998330354690552,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999120235443115,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1.402513027191162,
+                      0,
+                      -0.45609718561172485,
+                      -0.02834703028202057,
+                      1.6063189506530762,
+                      0.9999880194664001
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@014",
+                      1890495544
+                    ],
+                    "mUuid": [
+                      2054759522304,
+                      10004666183303900205
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.42100000381469727,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998380422592163,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999151229858398,
+                      0,
+                      0,
+                      0,
+                      0,
+                      1.4025180339813232,
+                      0,
+                      -0.42850399017333984,
+                      -0.049162860959768295,
+                      -0.39843299984931946,
+                      0.9999995231628418
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@015",
+                      128556206
+                    ],
+                    "mUuid": [
+                      2054759530496,
+                      9508693350055750701
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.42500001192092896,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6998059749603271,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9998990297317505,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.938939094543457,
+                      0,
+                      0.5649518966674805,
+                      3.2363789081573486,
+                      -49.71192169189453,
+                      0.9999871253967285
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@016",
+                      2661338388
+                    ],
+                    "mUuid": [
+                      2054759538688,
+                      4303383013836794925
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.46700000762939453,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6997519731521606,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.1499783992767334,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.938509941101074,
+                      0,
+                      1.398406982421875,
+                      3.699841022491455,
+                      -49.73677062988281,
+                      0.999992311000824
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@017",
+                      3920100738
+                    ],
+                    "mUuid": [
+                      2054759546880,
+                      17265047194460826669
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4790000021457672,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6996710300445557,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.1499682068824768,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.937862396240234,
+                      0,
+                      1.6228829622268677,
+                      3.8833019733428955,
+                      -49.76620101928711,
+                      0.9999784231185913
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@018",
+                      2031673363
+                    ],
+                    "mUuid": [
+                      2054759555072,
+                      9481040555307772973
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4749999940395355,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.6996430158615112,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.1499646008014679,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.937634468078613,
+                      0,
+                      1.8379290103912354,
+                      4.113894939422607,
+                      -49.80112075805664,
+                      0.9999896287918091
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@019",
+                      236966021
+                    ],
+                    "mUuid": [
+                      2054759563264,
+                      12528720993175284781
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4749999940395355,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.699607014656067,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.1499602049589157,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.937350273132324,
+                      0,
+                      2.1710290908813477,
+                      4.377058029174805,
+                      -49.8314094543457,
+                      0.9999896287918091
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@020",
+                      1559116770
+                    ],
+                    "mUuid": [
+                      2054759571456,
+                      7961874021001276461
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.46399998664855957,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.699823021888733,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999070167541504,
+                      0,
+                      0,
+                      0,
+                      0,
+                      8.939067840576172,
+                      0,
+                      0.47343671321868896,
+                      -0.010773730464279652,
+                      -22.049560546875,
+                      0.9999908208847046
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@021",
+                      736693108
+                    ],
+                    "mUuid": [
+                      2054759579648,
+                      15236243040561605677
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4410000145435333,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      -0.7716857194900513,
+                      0,
+                      1.5145299434661865,
+                      0,
+                      0,
+                      0.9998676180839539,
+                      0,
+                      0,
+                      -6.426629066467285,
+                      0,
+                      -3.2744998931884766,
+                      0,
+                      3.158245086669922,
+                      0.568960428237915,
+                      -33.403900146484375,
+                      0.9999573230743408
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@022",
+                      3001047758
+                    ],
+                    "mUuid": [
+                      2054759587840,
+                      15411321068781120557
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4560000002384186,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.697482943534851,
+                      0,
+                      0.08896157890558243,
+                      0,
+                      0,
+                      0.9998723268508911,
+                      0,
+                      0,
+                      -0.3145759105682373,
+                      0,
+                      6.002494812011719,
+                      0,
+                      0.5557088851928711,
+                      1.9835829734802246,
+                      25.79907989501953,
+                      0.9999852180480957
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@023",
+                      3320277592
+                    ],
+                    "mUuid": [
+                      2054759596032,
+                      299060711717415981
+                    ]
+                  }
+                },
+                {
+                  "DeferredDecalObject": {
+                    "SaveData": {
+                      "AffectAngleAlpha": true,
+                      "AlbedoPath": "",
+                      "CutOcclusion": true,
+                      "MROPath": "",
+                      "MaskPath": "",
+                      "NormalPath": "",
+                      "OverrideRoughness": 0.5,
+                      "Priority": 0,
+                      "UvClipX": [
+                        0,
+                        1
+                      ],
+                      "UvClipY": [
+                        0,
+                        1
+                      ],
+                      "UvFluffy": 0,
+                      "UvMaskTiling": [
+                        1,
+                        1
+                      ],
+                      "UvScrollSpeed": [
+                        0,
+                        0
+                      ],
+                      "UvTiling": [
+                        1,
+                        1
+                      ],
+                      "albedoIntensity": 1,
+                      "alpha": 0.4519999921321869,
+                      "bakeShadow": false,
+                      "brightness": 0,
+                      "cliffAlpha": 0.0010000000474974513,
+                      "contrast": 1,
+                      "directivityCameraAngle": 0,
+                      "directivityCameraRadius": 0,
+                      "directivityCameraRate": 1,
+                      "hue": 0,
+                      "lengthFadeAlphaDistance": 5,
+                      "lengthFadeMax": 1,
+                      "lengthFadeMin": 0,
+                      "lengthFadePower": 1,
+                      "lengthFadeReverse": false,
+                      "parallaxStepScale": 0.014999999664723873,
+                      "saturation": 1,
+                      "shaderType": 4,
+                      "stepCount": 5,
+                      "useAlbedo": false,
+                      "useDirectivityAlphaReverse": false,
+                      "useDirectivityCamera": false,
+                      "useDirectivityReverse": false,
+                      "useMRO": false,
+                      "useMask_A": false,
+                      "useMask_Albedo_A": false,
+                      "useMask_B": false,
+                      "useMask_Box": true,
+                      "useMask_G": false,
+                      "useMask_R": false,
+                      "useMask_Sphere": false,
+                      "useMaskTexture": false,
+                      "useMetallic": true,
+                      "useNormal": false,
+                      "useOcclusion": true,
+                      "useOverrideRoughness": false,
+                      "useRoughness": true,
+                      "useWet": false,
+                      "uselengthFade": false
+                    },
+                    "alphaInterpolateSec_": 0,
+                    "alphaInterpolateSecUseArea_": true,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      1.576004981994629,
+                      0,
+                      0.6367480158805847,
+                      0,
+                      0,
+                      0.9998465776443481,
+                      0,
+                      0,
+                      -2.251579999923706,
+                      0,
+                      5.572936058044434,
+                      0,
+                      -0.9038184881210327,
+                      1.9452060461044312,
+                      32.285118103027344,
+                      0.9999833703041077
+                    ],
+                    "mName": [
+                      "Deferred Decal_001@024",
+                      1535377403
+                    ],
+                    "mUuid": [
+                      2054759604224,
+                      8579029476765150253
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "DeferredDecalObject": {
+              "SaveData": {
+                "AffectAngleAlpha": true,
+                "AlbedoPath": "",
+                "CutOcclusion": false,
+                "MROPath": "",
+                "MaskPath": "",
+                "NormalPath": "",
+                "OverrideRoughness": 0.5,
+                "Priority": 0,
+                "UvClipX": [
+                  0,
+                  1
+                ],
+                "UvClipY": [
+                  0,
+                  1
+                ],
+                "UvFluffy": 0,
+                "UvMaskTiling": [
+                  1,
+                  1
+                ],
+                "UvScrollSpeed": [
+                  0,
+                  0
+                ],
+                "UvTiling": [
+                  1,
+                  1
+                ],
+                "albedoIntensity": 1,
+                "alpha": 0.46399998664855957,
+                "bakeShadow": false,
+                "brightness": 0,
+                "cliffAlpha": 0.0010000000474974513,
+                "contrast": 1,
+                "directivityCameraAngle": 0,
+                "directivityCameraRadius": 0,
+                "directivityCameraRate": 1,
+                "hue": 0,
+                "lengthFadeAlphaDistance": 5,
+                "lengthFadeMax": 1,
+                "lengthFadeMin": 0,
+                "lengthFadePower": 1,
+                "lengthFadeReverse": false,
+                "parallaxStepScale": 0.014999999664723873,
+                "saturation": 1,
+                "shaderType": 4,
+                "stepCount": 5,
+                "useAlbedo": false,
+                "useDirectivityAlphaReverse": false,
+                "useDirectivityCamera": false,
+                "useDirectivityReverse": false,
+                "useMRO": false,
+                "useMask_A": false,
+                "useMask_Albedo_A": false,
+                "useMask_B": false,
+                "useMask_Box": false,
+                "useMask_G": false,
+                "useMask_R": false,
+                "useMask_Sphere": true,
+                "useMaskTexture": false,
+                "useMetallic": true,
+                "useNormal": false,
+                "useOcclusion": true,
+                "useOverrideRoughness": false,
+                "useRoughness": true,
+                "useWet": false,
+                "uselengthFade": false
+              },
+              "alphaInterpolateSec_": 0,
+              "alphaInterpolateSecUseArea_": true,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                6.839827060699463,
+                0,
+                0,
+                0,
+                0,
+                2.7359280586242676,
+                0,
+                0,
+                0,
+                0,
+                6.839827060699463,
+                0,
+                0,
+                -0.3999998867511749,
+                -7.399888038635254,
+                0.9999610185623169
+              ],
+              "mName": [
+                "Deferred Decal_002",
+                448921343
+              ],
+              "mUuid": [
+                2054759612416,
+                15001938044690443309
+              ]
+            }
+          },
+          {
+            "DeferredDecalObject": {
+              "SaveData": {
+                "AffectAngleAlpha": true,
+                "AlbedoPath": "",
+                "CutOcclusion": false,
+                "MROPath": "",
+                "MaskPath": "",
+                "NormalPath": "",
+                "OverrideRoughness": 0.5,
+                "Priority": 0,
+                "UvClipX": [
+                  0,
+                  1
+                ],
+                "UvClipY": [
+                  0,
+                  1
+                ],
+                "UvFluffy": 0,
+                "UvMaskTiling": [
+                  1,
+                  1
+                ],
+                "UvScrollSpeed": [
+                  0,
+                  0
+                ],
+                "UvTiling": [
+                  1,
+                  1
+                ],
+                "albedoIntensity": 1,
+                "alpha": 0.4440000057220459,
+                "bakeShadow": false,
+                "brightness": 0,
+                "cliffAlpha": 0.0010000000474974513,
+                "contrast": 1,
+                "directivityCameraAngle": 0,
+                "directivityCameraRadius": 0,
+                "directivityCameraRate": 1,
+                "hue": 0,
+                "lengthFadeAlphaDistance": 5,
+                "lengthFadeMax": 1,
+                "lengthFadeMin": 0,
+                "lengthFadePower": 1,
+                "lengthFadeReverse": false,
+                "parallaxStepScale": 0.014999999664723873,
+                "saturation": 1,
+                "shaderType": 4,
+                "stepCount": 5,
+                "useAlbedo": false,
+                "useDirectivityAlphaReverse": false,
+                "useDirectivityCamera": false,
+                "useDirectivityReverse": false,
+                "useMRO": false,
+                "useMask_A": false,
+                "useMask_Albedo_A": false,
+                "useMask_B": false,
+                "useMask_Box": false,
+                "useMask_G": false,
+                "useMask_R": false,
+                "useMask_Sphere": true,
+                "useMaskTexture": false,
+                "useMetallic": true,
+                "useNormal": false,
+                "useOcclusion": true,
+                "useOverrideRoughness": false,
+                "useRoughness": true,
+                "useWet": false,
+                "uselengthFade": false
+              },
+              "alphaInterpolateSec_": 0,
+              "alphaInterpolateSecUseArea_": true,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                6.0939040184021,
+                0,
+                0,
+                0,
+                0,
+                1.4625179767608643,
+                0,
+                0,
+                0,
+                0,
+                6.0939040184021,
+                0,
+                0.07246187329292297,
+                1.5854140520095825,
+                39.906349182128906,
+                0.9999297261238098
+              ],
+              "mName": [
+                "Deferred Decal_002@001",
+                1585386278
+              ],
+              "mUuid": [
+                2054759620608,
+                7475734012866145325
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

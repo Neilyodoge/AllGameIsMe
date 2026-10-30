@@ -1,0 +1,1060 @@
+{
+  "SceneHierarchy": {
+    "mEditorOptions": {
+      "IsDropAuto": true,
+      "IsDropForWorld": true,
+      "IsEditForWorld": false,
+      "IsFocusAutoFit": true,
+      "IsHidePrefabSymbol": true,
+      "LeftColumnSize": 300,
+      "ManipulateOperation": "TRANSLATE",
+      "NameDigit": 3,
+      "NameDisplayType": 0,
+      "RotateSnap": 1,
+      "ScaleSnap": 0.10000000149011612,
+      "SurfaceHighlightMode": 0,
+      "TranslateSnap": 0.10000000149011612,
+      "WindowPos": [
+        1203,
+        526
+      ],
+      "WindowSize": [
+        600,
+        500
+      ]
+    },
+    "mName": [
+      "Sunny_LightOcc_01",
+      3693394389
+    ],
+    "mRootSceneObject": {
+      "RootSceneObject": {
+        "attachDefaultActive_": true,
+        "curvePlayer_": [
+          10
+        ],
+        "disappearCurve_": {
+          "Params": [
+            0,
+            1
+          ]
+        },
+        "disappearLv_": 0,
+        "disappearTime_": 0,
+        "forPC_": true,
+        "forPS4_": true,
+        "forPS5_": true,
+        "isBrokenDisppear_": false,
+        "isUseModelOpacity_": false,
+        "mActive": true,
+        "mAttachModelJoint": {
+          "mIsEnable": false,
+          "mTargetEntity": 0,
+          "mTargetJoint": -1
+        },
+        "mInheritanceTransform": "InheritAll",
+        "mLocalMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mName": [
+          "Root",
+          3066451557
+        ],
+        "mUuid": [
+          1995893301968,
+          3530224647857318027
+        ],
+        "mpChild": [
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                -0.005245585925877094
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                4.355785846710205,
+                0,
+                0,
+                0,
+                0,
+                0.26206308603286743,
+                0,
+                0,
+                0,
+                0,
+                2.3585898876190186,
+                0,
+                6.453211784362793,
+                -0.038707438856363297,
+                6.299524784088135,
+                0.9999971985816956
+              ],
+              "mName": [
+                "Ambient Area Light_001@001",
+                4024381388
+              ],
+              "mUuid": [
+                3096441135104,
+                7618516946083403769
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0.0012112760450690985,
+                -13.002459526062012,
+                -0.005383624229580164
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                4.24406099319458,
+                0,
+                0.9798203706741333,
+                0,
+                0,
+                0.2620568871498108,
+                0,
+                0,
+                -0.530561625957489,
+                0,
+                2.298114061355591,
+                0,
+                2.8185338973999023,
+                -0.06944545358419418,
+                5.746784210205078,
+                0.9999998807907104
+              ],
+              "mName": [
+                "Ambient Area Light_001@002",
+                1993768566
+              ],
+              "mUuid": [
+                3096441176064,
+                9029728407958702151
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                -9.163354116026312e-05,
+                1.000777006149292,
+                -0.005246390122920275
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                4.79040002822876,
+                0,
+                -0.08360795676708221,
+                0,
+                0,
+                0.26205000281333923,
+                0,
+                0,
+                0.04939449951052666,
+                0,
+                2.8297839164733887,
+                0,
+                -6.264113903045654,
+                -0.0946272537112236,
+                6.7014479637146,
+                0.9999998807907104
+              ],
+              "mName": [
+                "Ambient Area Light_001@003",
+                30494432
+              ],
+              "mUuid": [
+                3096441184256,
+                6155862410342315861
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorX": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorY": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0,
+                0,
+                0,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                -9.163354116026312e-05,
+                1.000777006149292,
+                -0.005246390122920275
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 50,
+              "_intensityMinusY": 50,
+              "_intensityMinusZ": 50,
+              "_intensityX": 50,
+              "_intensityY": 50,
+              "_intensityZ": 50,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                6.227228164672852,
+                0,
+                -0.10868600010871887,
+                0,
+                0,
+                0.262035995721817,
+                0,
+                0,
+                0.0706312283873558,
+                0,
+                4.046432018280029,
+                0,
+                -5.41225004196167,
+                -0.08125875145196915,
+                -13.570730209350586,
+                0.9999998807907104
+              ],
+              "mName": [
+                "Ambient Area Light_001@004",
+                2679495491
+              ],
+              "mUuid": [
+                3097530826752,
+                13203296795480244331
+              ],
+              "specularPower_": 1
+            }
+          },
+          {
+            "DeferredDecalObject": {
+              "SaveData": {
+                "AffectAngleAlpha": true,
+                "AlbedoPath": "",
+                "CutOcclusion": true,
+                "MROPath": "",
+                "MaskPath": "",
+                "NormalPath": "",
+                "OverrideRoughness": 0.5,
+                "Priority": 0,
+                "UvClipX": [
+                  0,
+                  1
+                ],
+                "UvClipY": [
+                  0,
+                  1
+                ],
+                "UvFluffy": 0,
+                "UvMaskTiling": [
+                  1,
+                  1
+                ],
+                "UvScrollSpeed": [
+                  0,
+                  0
+                ],
+                "UvTiling": [
+                  1,
+                  1
+                ],
+                "albedoIntensity": 1,
+                "alpha": 0.5,
+                "bakeShadow": false,
+                "brightness": 0,
+                "cliffAlpha": 0.0010000000474974513,
+                "contrast": 1,
+                "directivityCameraAngle": 0,
+                "directivityCameraRadius": 0,
+                "directivityCameraRate": 1,
+                "hue": 0,
+                "lengthFadeAlphaDistance": 5,
+                "lengthFadeMax": 1,
+                "lengthFadeMin": 0,
+                "lengthFadePower": 1,
+                "lengthFadeReverse": false,
+                "parallaxStepScale": 0.014999999664723873,
+                "saturation": 1,
+                "shaderType": 4,
+                "stepCount": 5,
+                "useAlbedo": false,
+                "useDirectivityAlphaReverse": false,
+                "useDirectivityCamera": false,
+                "useDirectivityReverse": false,
+                "useMRO": false,
+                "useMask_A": false,
+                "useMask_Albedo_A": false,
+                "useMask_B": false,
+                "useMask_Box": true,
+                "useMask_G": false,
+                "useMask_R": false,
+                "useMask_Sphere": false,
+                "useMaskTexture": false,
+                "useMetallic": true,
+                "useNormal": false,
+                "useOcclusion": true,
+                "useOverrideRoughness": false,
+                "useRoughness": true,
+                "useWet": false,
+                "uselengthFade": false
+              },
+              "alphaInterpolateSec_": 0,
+              "alphaInterpolateSecUseArea_": true,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                6.667673110961914,
+                0,
+                -3.695941925048828,
+                0,
+                0,
+                0.9998478889465332,
+                0,
+                0,
+                1.6828290224075317,
+                0,
+                3.0359110832214355,
+                0,
+                -6.877862930297852,
+                -0.213809996843338,
+                7.118513107299805,
+                0.9999949932098389
+              ],
+              "mName": [
+                "Deferred Decal_001@001",
+                434072054
+              ],
+              "mUuid": [
+                3096441151488,
+                8426797531693107024
+              ]
+            }
+          },
+          {
+            "DeferredDecalObject": {
+              "SaveData": {
+                "AffectAngleAlpha": true,
+                "AlbedoPath": "",
+                "CutOcclusion": true,
+                "MROPath": "",
+                "MaskPath": "",
+                "NormalPath": "",
+                "OverrideRoughness": 0.5,
+                "Priority": 0,
+                "UvClipX": [
+                  0,
+                  1
+                ],
+                "UvClipY": [
+                  0,
+                  1
+                ],
+                "UvFluffy": 0,
+                "UvMaskTiling": [
+                  1,
+                  1
+                ],
+                "UvScrollSpeed": [
+                  0,
+                  0
+                ],
+                "UvTiling": [
+                  1,
+                  1
+                ],
+                "albedoIntensity": 1,
+                "alpha": 0.5,
+                "bakeShadow": false,
+                "brightness": 0,
+                "cliffAlpha": 0.0010000000474974513,
+                "contrast": 1,
+                "directivityCameraAngle": 0,
+                "directivityCameraRadius": 0,
+                "directivityCameraRate": 1,
+                "hue": 0,
+                "lengthFadeAlphaDistance": 5,
+                "lengthFadeMax": 1,
+                "lengthFadeMin": 0,
+                "lengthFadePower": 1,
+                "lengthFadeReverse": false,
+                "parallaxStepScale": 0.014999999664723873,
+                "saturation": 1,
+                "shaderType": 4,
+                "stepCount": 5,
+                "useAlbedo": false,
+                "useDirectivityAlphaReverse": false,
+                "useDirectivityCamera": false,
+                "useDirectivityReverse": false,
+                "useMRO": false,
+                "useMask_A": false,
+                "useMask_Albedo_A": false,
+                "useMask_B": false,
+                "useMask_Box": true,
+                "useMask_G": false,
+                "useMask_R": false,
+                "useMask_Sphere": false,
+                "useMaskTexture": false,
+                "useMetallic": true,
+                "useNormal": false,
+                "useOcclusion": true,
+                "useOverrideRoughness": false,
+                "useRoughness": true,
+                "useWet": false,
+                "uselengthFade": false
+              },
+              "alphaInterpolateSec_": 0,
+              "alphaInterpolateSecUseArea_": true,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                7.507518768310547,
+                0,
+                1.3237769603729248,
+                0,
+                0,
+                0.999823272228241,
+                0,
+                0,
+                -0.6027365922927856,
+                0,
+                3.4182980060577393,
+                0,
+                4.419634819030762,
+                -0.2557387948036194,
+                6.041581153869629,
+                0.9999911189079285
+              ],
+              "mName": [
+                "Deferred Decal_001@002",
+                2161522764
+              ],
+              "mUuid": [
+                3096442961920,
+                14126464977413551124
+              ]
+            }
+          },
+          {
+            "DeferredDecalObject": {
+              "SaveData": {
+                "AffectAngleAlpha": true,
+                "AlbedoPath": "",
+                "CutOcclusion": true,
+                "MROPath": "",
+                "MaskPath": "",
+                "NormalPath": "",
+                "OverrideRoughness": 0.5,
+                "Priority": 0,
+                "UvClipX": [
+                  0,
+                  1
+                ],
+                "UvClipY": [
+                  0,
+                  1
+                ],
+                "UvFluffy": 0,
+                "UvMaskTiling": [
+                  1,
+                  1
+                ],
+                "UvScrollSpeed": [
+                  0,
+                  0
+                ],
+                "UvTiling": [
+                  1,
+                  1
+                ],
+                "albedoIntensity": 1,
+                "alpha": 0.5,
+                "bakeShadow": false,
+                "brightness": 0,
+                "cliffAlpha": 0.0010000000474974513,
+                "contrast": 1,
+                "directivityCameraAngle": 0,
+                "directivityCameraRadius": 0,
+                "directivityCameraRate": 1,
+                "hue": 0,
+                "lengthFadeAlphaDistance": 5,
+                "lengthFadeMax": 1,
+                "lengthFadeMin": 0,
+                "lengthFadePower": 1,
+                "lengthFadeReverse": false,
+                "parallaxStepScale": 0.014999999664723873,
+                "saturation": 1,
+                "shaderType": 4,
+                "stepCount": 5,
+                "useAlbedo": false,
+                "useDirectivityAlphaReverse": false,
+                "useDirectivityCamera": false,
+                "useDirectivityReverse": false,
+                "useMRO": false,
+                "useMask_A": false,
+                "useMask_Albedo_A": false,
+                "useMask_B": false,
+                "useMask_Box": true,
+                "useMask_G": false,
+                "useMask_R": false,
+                "useMask_Sphere": false,
+                "useMaskTexture": false,
+                "useMetallic": true,
+                "useNormal": false,
+                "useOcclusion": true,
+                "useOverrideRoughness": false,
+                "useRoughness": true,
+                "useWet": false,
+                "uselengthFade": false
+              },
+              "alphaInterpolateSec_": 0,
+              "alphaInterpolateSecUseArea_": true,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                7.548992156982422,
+                0,
+                -1.0609400272369385,
+                0,
+                0,
+                0.9997928142547607,
+                0,
+                0,
+                0.4830678105354309,
+                0,
+                3.437177896499634,
+                0,
+                -5.042294979095459,
+                -0.3676269054412842,
+                -12.11303997039795,
+                0.9999967813491821
+              ],
+              "mName": [
+                "Deferred Decal_001@003",
+                4157671642
+              ],
+              "mUuid": [
+                3096442978304,
+                1079223345783488035
+              ]
+            }
+          },
+          {
+            "AmbientAreaLightSceneObject": {
+              "_bakeAllLock": true,
+              "_bgBlendRate": 1,
+              "_blendRate": 1,
+              "_categoryTypeFlag": 65535,
+              "_characterBlendRate": 0,
+              "_colorMinusX": [
+                0.900943398475647,
+                0.9446967244148254,
+                1,
+                1,
+                130
+              ],
+              "_colorMinusY": [
+                1,
+                0.9999902248382568,
+                0.9999902248382568,
+                1,
+                130
+              ],
+              "_colorMinusZ": [
+                0.9056603908538818,
+                0.947330117225647,
+                1,
+                1,
+                130
+              ],
+              "_colorX": [
+                0.7047147154808044,
+                0.8351415991783142,
+                1,
+                1,
+                130
+              ],
+              "_colorY": [
+                0.35483869910240173,
+                0.6045784950256348,
+                1,
+                1,
+                130
+              ],
+              "_colorZ": [
+                0.8243728280067444,
+                0.9019472002983093,
+                1,
+                1,
+                130
+              ],
+              "_cubeRot": [
+                0,
+                0,
+                0
+              ],
+              "_cubeRotFollowJoint": false,
+              "_intensityMinusX": 1,
+              "_intensityMinusY": 2,
+              "_intensityMinusZ": 2,
+              "_intensityX": 5,
+              "_intensityY": 15,
+              "_intensityZ": 1,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "fadePower_": 1,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "intencityInterpolateSec_": 1,
+              "intencityInterpolateSecUseArea_": true,
+              "isBoxShape_": false,
+              "isBrokenDisppear_": false,
+              "isSubtract_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                3.9025070667266846,
+                0,
+                0,
+                0,
+                0,
+                2.9483070373535156,
+                0,
+                0,
+                0,
+                0,
+                5.203843116760254,
+                0,
+                6.673871040344238,
+                1.2213599681854248,
+                38.48807144165039,
+                0.9999998807907104
+              ],
+              "mName": [
+                "Ambient Area Light_006@001",
+                1577055196
+              ],
+              "mUuid": [
+                3096441159680,
+                14925014077659449713
+              ],
+              "specularPower_": 0.8899999856948853
+            }
+          }
+        ]
+      }
+    }
+  }
+}

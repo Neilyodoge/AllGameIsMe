@@ -28,7 +28,8 @@ public static class GameRenderConfigurationSwitcher
         new Game("Blackveil", "黑纱掠袭", "Assets/_BlackveilStudy/Scenes/黑纱掠袭demo.unity"),
         new Game("Wayfinder", "寻路者", "Assets/_WayfinderStudy/Scenes/寻路者·初期高地.unity"),
         new Game("Duckov", "逃离鸭科夫", "Assets/_DuckovStudy/Scenes/逃离鸭科夫·教学关卡.unity"),
-        new Game("Cult", "咩咩启示录", "Assets/_CultOfTheLambStudy/Scenes/咩咩启示录·家园.unity")
+        new Game("Cult", "咩咩启示录", "Assets/_CultOfTheLambStudy/Scenes/咩咩启示录·家园.unity"),
+        new Game("Relink", "碧蓝幻想Relink", "Assets/_GranblueFantasyRelinkStudy/Scenes/碧蓝幻想Relink·弗尔卡主城.unity")
     };
 
     static GameRenderConfigurationSwitcher()
@@ -50,7 +51,7 @@ public static class GameRenderConfigurationSwitcher
         if (!scene.IsValid() || string.IsNullOrEmpty(scene.path)) return;
         foreach (Game game in Games)
         {
-            if (!string.Equals(scene.path, game.scene, StringComparison.OrdinalIgnoreCase)) continue;
+            if (!string.Equals(scene.path, game.scene, StringComparison.OrdinalIgnoreCase) && !(game.key == "Relink" && scene.path.StartsWith("Assets/_GranblueFantasyRelinkStudy/Scenes/", StringComparison.OrdinalIgnoreCase))) continue;
             RenderPipelineAsset expected = game.key == "Cult" ? null :
                 AssetDatabase.LoadAssetAtPath<RenderPipelineAsset>(PipelinePath(game));
             ColorSpace colorSpace = game.key == "Cult" ? ColorSpace.Gamma : ColorSpace.Linear;
@@ -79,6 +80,8 @@ public static class GameRenderConfigurationSwitcher
 
     [MenuItem("游戏渲染/切换/咩咩启示录")]
     public static void SwitchCult() => Switch("Cult", false);
+    [MenuItem("游戏渲染/切换/碧蓝幻想Relink")]
+    public static void SwitchRelink() => Switch("Relink", false);
 
     [MenuItem("游戏渲染/生成缺失的独立配置")]
     public static void CreateMissingPresets()
@@ -296,6 +299,7 @@ public static class GameRenderConfigurationSwitcher
                 EditorGUILayout.Space(6);
                 if (GUILayout.Button("切换 " + game.label, GUILayout.Height(30))) Switch(game.key, false);
                 if (GUILayout.Button("切换并打开 " + game.label + " 场景")) Switch(game.key, true);
+                if (game.key == "Relink" && GUILayout.Button("打开弗尔卡独立调色与后处理")) GranblueStudy.RelinkPostProcessingWindow.Open();
             }
         }
     }

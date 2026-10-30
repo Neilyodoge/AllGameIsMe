@@ -1,0 +1,1234 @@
+{
+  "SceneHierarchy": {
+    "mEditorOptions": {
+      "IsDropAuto": true,
+      "IsDropForWorld": true,
+      "IsEditForWorld": false,
+      "IsFocusAutoFit": true,
+      "IsHidePrefabSymbol": true,
+      "LeftColumnSize": 941.288818359375,
+      "ManipulateOperation": "TRANSLATE",
+      "NameDigit": 3,
+      "NameDisplayType": 0,
+      "RotateSnap": 1,
+      "ScaleSnap": 0.10000000149011612,
+      "SurfaceHighlightMode": 0,
+      "TranslateSnap": 0.10000000149011612,
+      "WindowPos": [
+        2337,
+        1212
+      ],
+      "WindowSize": [
+        1468,
+        812
+      ]
+    },
+    "mName": [
+      "Effect_Sunny_00",
+      644180738
+    ],
+    "mRootSceneObject": {
+      "RootSceneObject": {
+        "attachDefaultActive_": true,
+        "curvePlayer_": [
+          10
+        ],
+        "disappearCurve_": {
+          "Params": [
+            0,
+            1
+          ]
+        },
+        "disappearLv_": 0,
+        "disappearTime_": 0,
+        "forPC_": true,
+        "forPS4_": true,
+        "forPS5_": true,
+        "isBrokenDisppear_": false,
+        "isDelayAttach_": false,
+        "isUseModelOpacity_": false,
+        "mActive": true,
+        "mAttachModelJoint": {
+          "mIsEnable": false,
+          "mTargetEntity": 0,
+          "mTargetJoint": -1
+        },
+        "mInheritanceTransform": "InheritAll",
+        "mLocalMatrix": [
+          0.9999998211860657,
+          0,
+          0,
+          0,
+          0,
+          0.9999998211860657,
+          0,
+          0,
+          0,
+          0,
+          0.9999998211860657,
+          0,
+          0,
+          0,
+          0,
+          0.9999998211860657
+        ],
+        "mName": [
+          "Root",
+          3066451557
+        ],
+        "mUuid": [
+          2057554813664,
+          7534728859010334619
+        ],
+        "mpChild": [
+          {
+            "EffectTriggerSceneObject": {
+              "_maniRadius": 0,
+              "_shapeColor": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_shapeType": 1,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104
+              ],
+              "mName": [
+                "",
+                317473875
+              ],
+              "mUuid": [
+                2054759628800,
+                2745780443536293787
+              ],
+              "mpChild": [
+                {
+                  "EffectEmitterSceneObject": {
+                    "_category": 1,
+                    "_categoryExtNo": 2049,
+                    "_color": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      130
+                    ],
+                    "_estIndex": 0,
+                    "_isLooping": false,
+                    "_objNo": 0,
+                    "_objType": 0,
+                    "_timeScale": 1,
+                    "_useTrigger": false,
+                    "_useTriggerParent": false,
+                    "_withoutPosSet": false,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "effectParentEntity_": {
+                      "isEnable_": false,
+                      "targetEntity_": 0
+                    },
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isDelayAttach_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      0.9999998211860657,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999998211860657,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999998211860657,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999998211860657
+                    ],
+                    "mName": [
+                      "Effect Emitter_001",
+                      3310993908
+                    ],
+                    "mUuid": [
+                      2054753722368,
+                      11779905286342573979
+                    ],
+                    "opacityInterpolateSec_": 0,
+                    "opacityInterpolateSecUseArea_": true
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "EffectTriggerSceneObject": {
+              "_maniRadius": 0.4394530951976776,
+              "_shapeColor": [
+                0.12060549855232239,
+                0.4499512016773224,
+                -1.5083080082601308e-21,
+                1863.416015625,
+                130
+              ],
+              "_shapeType": 1,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                0.0011977669782936573,
+                -0.016293879598379135,
+                -0.01624559983611107,
+                1
+              ],
+              "mName": [
+                "",
+                3807489604
+              ],
+              "mUuid": [
+                2054759636992,
+                15167671151786852251
+              ],
+              "mpChild": [
+                {
+                  "EffectEmitterSceneObject": {
+                    "_category": 1,
+                    "_categoryExtNo": 2049,
+                    "_color": [
+                      0,
+                      0,
+                      0,
+                      0,
+                      130
+                    ],
+                    "_estIndex": 20,
+                    "_isLooping": false,
+                    "_objNo": 0,
+                    "_objType": 0,
+                    "_timeScale": 1,
+                    "_useTrigger": false,
+                    "_useTriggerParent": false,
+                    "_withoutPosSet": false,
+                    "attachDefaultActive_": true,
+                    "curvePlayer_": [
+                      10
+                    ],
+                    "disappearCurve_": {
+                      "Params": [
+                        0,
+                        1
+                      ]
+                    },
+                    "disappearLv_": 0,
+                    "disappearTime_": 0,
+                    "effectParentEntity_": {
+                      "isEnable_": true,
+                      "targetEntity_": 0
+                    },
+                    "forPC_": true,
+                    "forPS4_": true,
+                    "forPS5_": true,
+                    "isBrokenDisppear_": false,
+                    "isDelayAttach_": false,
+                    "isUseModelOpacity_": false,
+                    "mActive": true,
+                    "mAttachModelJoint": {
+                      "mIsEnable": false,
+                      "mTargetEntity": 0,
+                      "mTargetJoint": -1
+                    },
+                    "mInheritanceTransform": "InheritAll",
+                    "mLocalMatrix": [
+                      0.9999998807907104,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999998807907104,
+                      0,
+                      0,
+                      0,
+                      0,
+                      0.9999998807907104,
+                      0,
+                      -1.614381961445588e-10,
+                      -9.711910164966753e-10,
+                      8.943321083698663e-10,
+                      0.9999998807907104
+                    ],
+                    "mName": [
+                      "Effect Emitter_001@001",
+                      163445213
+                    ],
+                    "mUuid": [
+                      2054753727488,
+                      2505607173719064475
+                    ],
+                    "opacityInterpolateSec_": 0,
+                    "opacityInterpolateSecUseArea_": true
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 260,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": true,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                0,
+                0,
+                0,
+                0.9999998807907104,
+                0,
+                -0.49252888560295105,
+                5.145359039306641,
+                34.228729248046875,
+                1
+              ],
+              "mName": [
+                "",
+                4081734332
+              ],
+              "mUuid": [
+                1666590991360,
+                3092790119280484989
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 300,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999843239784241,
+                0,
+                0,
+                0,
+                0,
+                0.9999843239784241,
+                0,
+                0,
+                0,
+                0,
+                0.9999843239784241,
+                0,
+                34.43539047241211,
+                108.39869689941406,
+                -46.2853889465332,
+                0.9999843835830688
+              ],
+              "mName": [
+                "",
+                2182334375
+              ],
+              "mUuid": [
+                1595935591424,
+                7387212387834158838
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 300,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999489784240723,
+                0,
+                0,
+                0,
+                0,
+                0.9999489784240723,
+                0,
+                0,
+                0,
+                0,
+                0.9999489784240723,
+                0,
+                25.48434066772461,
+                84.19737243652344,
+                -107.88330078125,
+                0.9999647736549377
+              ],
+              "mName": [
+                "",
+                2831336252
+              ],
+              "mUuid": [
+                1595876155392,
+                7570890426639566456
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 300,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999352097511292,
+                0,
+                0,
+                0,
+                0,
+                0.9999352097511292,
+                0,
+                0,
+                0,
+                0,
+                0.9999352097511292,
+                0,
+                -25.494909286499023,
+                84.37947082519531,
+                -107.82499694824219,
+                0.9999861717224121
+              ],
+              "mName": [
+                "",
+                3754292138
+              ],
+              "mUuid": [
+                1595876165632,
+                888315531931842563
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 300,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999769926071167,
+                0,
+                0,
+                0,
+                0,
+                0.9999769926071167,
+                0,
+                0,
+                0,
+                0,
+                0.9999769926071167,
+                0,
+                34.4587516784668,
+                58.053619384765625,
+                -41.644718170166016,
+                0.9999927878379822
+              ],
+              "mName": [
+                "",
+                1187815952
+              ],
+              "mUuid": [
+                1595935596544,
+                11599818085296583157
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 300,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999753832817078,
+                0,
+                0,
+                0,
+                0,
+                0.9999753832817078,
+                0,
+                0,
+                0,
+                0,
+                0.9999753832817078,
+                0,
+                -34.214900970458984,
+                108.33799743652344,
+                -46.35544967651367,
+                0.9999911785125732
+              ],
+              "mName": [
+                "",
+                916870815
+              ],
+              "mUuid": [
+                1595935560704,
+                2790261384292154550
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 300,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999691247940063,
+                0,
+                0,
+                0,
+                0,
+                0.9999691247940063,
+                0,
+                0,
+                0,
+                0,
+                0.9999691247940063,
+                0,
+                -34.341339111328125,
+                57.75967025756836,
+                -41.413509368896484,
+                0.9999938011169434
+              ],
+              "mName": [
+                "",
+                835424902
+              ],
+              "mUuid": [
+                1595876145152,
+                4376626182343457835
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 300,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999676942825317,
+                0,
+                0,
+                0,
+                0,
+                0.9999676942825317,
+                0,
+                0,
+                0,
+                0,
+                0.9999676942825317,
+                0,
+                16.38970947265625,
+                53.970489501953125,
+                70.90918731689453,
+                0.9999834895133972
+              ],
+              "mName": [
+                "",
+                2947483429
+              ],
+              "mUuid": [
+                1595935570944,
+                15898915550696975588
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 300,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999611973762512,
+                0,
+                0,
+                0,
+                0,
+                0.9999611973762512,
+                0,
+                0,
+                0,
+                0,
+                0.9999611973762512,
+                0,
+                -17.159509658813477,
+                53.84312057495117,
+                71.09699249267578,
+                0.999993622303009
+              ],
+              "mName": [
+                "",
+                3634902963
+              ],
+              "mUuid": [
+                1595935581184,
+                3308397799270954529
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 320,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999626278877258,
+                0,
+                0,
+                0,
+                0,
+                0.9999626278877258,
+                0,
+                0,
+                0,
+                0,
+                0.9999626278877258,
+                0,
+                14.699950218200684,
+                -2.2676260471343994,
+                44.029109954833984,
+                0.9999626874923706
+              ],
+              "mName": [
+                "Effect Emitter_002",
+                1548783694
+              ],
+              "mUuid": [
+                1595876150272,
+                1978256052722044705
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          },
+          {
+            "EffectEmitterSceneObject": {
+              "_category": 1,
+              "_categoryExtNo": 2049,
+              "_color": [
+                0,
+                0,
+                0,
+                0,
+                130
+              ],
+              "_estIndex": 320,
+              "_isLooping": false,
+              "_objNo": 0,
+              "_objType": 0,
+              "_timeScale": 1,
+              "_useTrigger": false,
+              "_useTriggerParent": false,
+              "_withoutPosSet": false,
+              "attachDefaultActive_": true,
+              "curvePlayer_": [
+                10
+              ],
+              "disappearCurve_": {
+                "Params": [
+                  0,
+                  1
+                ]
+              },
+              "disappearLv_": 0,
+              "disappearTime_": 0,
+              "effectParentEntity_": {
+                "isEnable_": false,
+                "targetEntity_": 0
+              },
+              "forPC_": true,
+              "forPS4_": true,
+              "forPS5_": true,
+              "isBrokenDisppear_": false,
+              "isDelayAttach_": false,
+              "isUseModelOpacity_": false,
+              "mActive": false,
+              "mAttachModelJoint": {
+                "mIsEnable": false,
+                "mTargetEntity": 0,
+                "mTargetJoint": -1
+              },
+              "mInheritanceTransform": "InheritAll",
+              "mLocalMatrix": [
+                0.9999412894248962,
+                0,
+                0,
+                0,
+                0,
+                0.9999412894248962,
+                0,
+                0,
+                0,
+                0,
+                0.9999412894248962,
+                0,
+                -14.64684009552002,
+                -1.573328971862793,
+                44.320831298828125,
+                0.9999539852142334
+              ],
+              "mName": [
+                "Effect Emitter_002@001",
+                1310556941
+              ],
+              "mUuid": [
+                1595876140032,
+                17904978058922968361
+              ],
+              "opacityInterpolateSec_": 0,
+              "opacityInterpolateSecUseArea_": true
+            }
+          }
+        ]
+      }
+    }
+  }
+}
