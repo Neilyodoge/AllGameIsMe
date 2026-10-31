@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2068036461c85c64188d10d59240947e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  kind: 0
+  displayName: "\u526F\u53A8\u5E08"
+  sourceId: 5639
+  visualPrefab: {fileID: 8264748849940844478, guid: d491dceef16c5ca4aa17ad37157c3c5d,
+    type: 3}
+  capsuleRadius: 1.25
+  capsuleHeight: 4
+  capsuleCenter: {x: 0, y: 2, z: 0}
+  tuning:
+    speed: 6.5
+    health: 225
+    moveTurn: 5
+    prepareTurn: 20
+    idleTime: 1
+    preSpawnTime: 0.2
+    spawnTime: 0.75
+    deathTime: 1
+    repositionDistance: 3
+    animDampTime: 0.05
+    damage: 20
+    cooldown: 2
+    range: 8
+    angle: 10
+    aimSpeed: 0
+    startCooldown: 1
+    hitBox: 0
+    hitNode: 51
+    windup: 1
+    activeTime: 3
+    recovery: 2
+    damageInterval: 0.5
+    spinSpeedMultiplier: 1.2
+    homingDegrees: 65
+    stopDistance: 0.75
+    resumeDistance: 0.5
+    projectileCount: 0
+    orbitRadius: 0
+    orbitHeight: 0
+    orbitDegrees: 0
+    orbitOrientation: 0
+    orbitSpeed: 0
+    projectileRadius: 0
+    strikes: []

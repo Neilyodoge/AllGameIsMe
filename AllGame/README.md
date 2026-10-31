@@ -175,7 +175,15 @@ $data = 'D:\BaiduNetdiskDownload\Raiders.of.Blackveil.Build.24202833\Raiders.of.
 
 本轮 30 项操作断言、镜头参数及阻尼检查、73 个 GPU 场景渲染均已通过；23,006 个静态网格的 UV2 已修复，72 个 Unity 主网格资产名称映射已核对。验证记录见 `Documentation/rea_editor_validation.json`、`controls_validation.json`、`original_lightmap_uv_restore_report.json`；完整 REA 证据索引见 [rea_comparison.md](Assets/_BlackveilStudy/Documentation/rea_comparison.md)。
 
-**剩余差异：**原版骨骼动画及完整技能状态机、冲刺穿缝行为、震屏与大招镜头、2 秒镜头切换混合、反射探针、角色补光、部分自定义材质、后期和动态特效尚未全部复原。场景切换关系、碰撞与同状态同视角画面仍需逐关对照，当前不能标记为 1:1 完成。
+**剩余差异：**除下述三种小怪外，原版骨骼动画及完整技能状态机、冲刺穿缝行为、震屏与大招镜头、2 秒镜头切换混合、反射探针、角色补光、部分自定义材质、后期和动态特效尚未全部复原。场景切换关系、碰撞与同状态同视角画面仍需逐关对照，当前不能标记为 1:1 完成。
+
+## 黑纱掠袭：三种小怪动作与行为（2026-10-30）
+
+独立展示入口：[黑纱掠袭·小怪展示.unity](Assets/_BlackveilStudy/Scenes/黑纱掠袭·小怪展示.unity)。也可在菜单 `黑纱掠袭 > 小怪 > 打开小怪展示关卡` 打开，直接按 Play。默认在原版小型工厂中并排展示树液螨、副厨师、诅咒魔书；`1–5` 切换待机、移动、攻击、受控、死亡，`Tab` 切换三怪对战，`Backspace` 重置。对战使用布莱兹，支持 WASD、左键/J、Q/E 与空格/Shift；默认开启自动回血，可点击关闭。场景自动切换黑纱掠袭独立渲染，不读写战役存档，不需要打包。
+
+树液螨、副厨师和诅咒魔书已从静态网格升级为原版蒙皮、27 段动作及三套 Animator，并自动接入 `黑纱掠袭demo.unity` 的战役刷怪。恢复树液螨的锁向攻击、副厨师的旋转追击、魔书的双旋转扩散弹幕，以及各自的生成、移速、命中体、收招和死亡状态。REA 对原版 NPC、能力和弹幕 CIL 的读取与 prefab 参数共同作为依据。
+
+在 Editor 打开原启动场景并开始新一局即可查看，无需打包。可视 prefab 在 `Assets/_BlackveilStudy/Prefabs/Enemies/`，数值在 `Resources/BlackveilEnemies/`；菜单 `黑纱掠袭 > 小怪` 提供重建、骨骼验证和后台战斗测试。43 项资产检查和 26 项战斗检查通过，测试不写入正式存档。完整来源、再生成步骤与差异见 [小怪3C还原说明](Assets/_BlackveilStudy/Documentation/小怪3C还原说明.md)。原版导航、完整异常状态、角色受力及自定义特效着色仍待恢复，尚未逐帧对照原游戏，不能标记为 1:1 完成。
 
 ## 重新提取与生成
 

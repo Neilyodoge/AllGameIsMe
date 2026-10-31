@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace BlackveilStudy.Gameplay
 {
-    /// <summary>Four readable enemy roles: melee, ranged, elite and room boss.</summary>
+    /// <summary>Campaign enemies; selected kinds use original rig and NPC phase profiles.</summary>
     public sealed class RaidEnemy : MonoBehaviour
     {
         public enum Kind
@@ -36,16 +36,20 @@ namespace BlackveilStudy.Gameplay
         private bool windingUp;
         private bool alive;
         private bool enraged;
+        private RaidEnemyMotion sourceMotion;
+        public RaidEnemyMotion SourceMotion => sourceMotion;
+        public float SourceDamageMultiplier { get; private set; } = 1f;
 
         public bool IsAlive => alive;
         public bool IsEnraged => enraged;
         public float Health => health;
         public bool IsRooted => Time.time < rootedUntil;
         private bool IsBoss => kind == Kind.Boss || kind == Kind.QuincyBoss || kind == Kind.WardenBoss;
-        public Vector3 Center => transform.position + Vector3.up * (IsBoss ? 0.25f : 0f);
+        public Vector3 Center => sourceMotion != null ? transform.TransformPoint(motor.center) :
+            transform.position + Vector3.up * (IsBoss ? 0.25f : 0f);
         public Vector3 GroundPosition => transform.position + Vector3.up *
             (motor != null ? motor.center.y - motor.height * 0.5f : 0f);
-        public float HitRadius => IsBoss ? 1.3f : 0.65f;
+        public float HitRadius => sourceMotion != null ? motor.radius : IsBoss ? 1.3f : 0.65f;
         public Kind EnemyKind => kind;
 
         public void ApplyRoot(float seconds)
@@ -64,6 +68,8 @@ namespace BlackveilStudy.Gameplay
         public static RaidEnemy Spawn(RaidRunController owner, Kind enemyKind,
             Vector3 groundPosition, float difficultyScale = 1f)
         {
+            RaidEnemyMotionProfile original = RaidEnemyMotionProfile.Load(enemyKind);
+            if (original != null) return SpawnOriginal(owner, original, groundPosition, difficultyScale);
             bool boss = enemyKind == Kind.Boss || enemyKind == Kind.QuincyBoss ||
                 enemyKind == Kind.WardenBoss;
             float height = boss ? 3.1f : 2f;
@@ -91,6 +97,33 @@ namespace BlackveilStudy.Gameplay
             enemy.visual = body.GetComponent<Renderer>();
             enemy.Configure(enemyKind, difficultyScale);
             return enemy;
+        }
+
+        private static RaidEnemy SpawnOriginal(RaidRunController owner, RaidEnemyMotionProfile profile,
+            Vector3 groundPosition, float difficultyScale)
+        {
+            var root = new GameObject(profile.displayName);
+            root.transform.position = groundPosition;
+            var controller = root.AddComponent<CharacterController>();
+            controller.radius = profile.capsuleRadius; controller.height = profile.capsuleHeight;
+            controller.center = profile.capsuleCenter; controller.stepOffset = 0.25f;
+            var visualRoot = Instantiate(profile.visualPrefab, root.transform, false);
+            var rig = visualRoot.GetComponent<RaidEnemyRig>();
+            var enemy = root.AddComponent<RaidEnemy>();
+            enemy.kind = profile.kind; enemy.run = owner; enemy.motor = controller;
+            enemy.visual = rig.body; enemy.alive = true;
+            enemy.maxHealth = profile.tuning.health * Mathf.Max(0.5f,difficultyScale); enemy.health = enemy.maxHealth;
+            enemy.SourceDamageMultiplier = 1 + (Mathf.Max(0.5f,difficultyScale)-1)*0.55f;
+            enemy.sourceMotion = root.AddComponent<RaidEnemyMotion>();
+            enemy.sourceMotion.Initialize(enemy,owner,profile,rig);
+            return enemy;
+        }
+
+        internal Vector3 ConsumeSourceKnockback(float deltaTime)
+        {
+            Vector3 value = knockback;
+            knockback = Vector3.MoveTowards(knockback,Vector3.zero,18f*deltaTime);
+            return value;
         }
 
         private void Configure(Kind enemyKind, float difficultyScale)
@@ -207,6 +240,7 @@ namespace BlackveilStudy.Gameplay
 
         private void Update()
         {
+            if (sourceMotion != null) { sourceMotion.Advance(Time.deltaTime); return; }
             if (!alive || run == null || run.Phase != RaidRunController.RunPhase.Combat ||
                 run.Player == null || !run.Player.IsAlive)
                 return;
@@ -367,13 +401,15 @@ namespace BlackveilStudy.Gameplay
                 baseColor = Color.Lerp(baseColor, new Color(1f, 0.26f, 0.2f), 0.4f);
             }
             flashEndsAt = Time.time + 0.13f;
+            if (sourceMotion != null) sourceMotion.Hit();
             pushDirection.y = 0f;
             knockback += pushDirection.normalized * (IsBoss ? 1.5f : 5f);
             if (health <= 0f)
             {
                 alive = false;
-                run.EnemyDefeated(this);
-                Destroy(gameObject);
+                if (run != null) run.EnemyDefeated(this);
+                if (sourceMotion != null) sourceMotion.Die();
+                else Destroy(gameObject);
             }
         }
 

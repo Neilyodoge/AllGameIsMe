@@ -1,0 +1,786 @@
+{
+  "nodes": [
+    {
+      "name": "CursedBook_Projectile",
+      "parent": -1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "CursedCandle_Projectile_VFX",
+      "parent": 0,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Embers",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Fire",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Glow",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Smoke_Const",
+      "parent": 1,
+      "position": [
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        -0.0,
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "active": true
+    },
+    {
+      "name": "Trail_Front_01",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Trail_Front_02",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Trail_Mid",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Trail_Mid_02",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Trail_Back",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Runes",
+      "parent": 1,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "CursedCandle_Projectile_Burst_VFX",
+      "parent": 0,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "active": true
+    },
+    {
+      "name": "Embers",
+      "parent": 12,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Embers_Burst",
+      "parent": 12,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "active": true
+    },
+    {
+      "name": "Hit_Strike",
+      "parent": 12,
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "active": true
+    }
+  ],
+  "components": [
+    {
+      "node": 1,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_34097.json",
+      "materials": [],
+      "sourceId": 34097,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0
+      ]
+    },
+    {
+      "node": 1,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_42005.json",
+      "materials": [],
+      "sourceId": 42005,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 2,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_37092.json",
+      "materials": [],
+      "sourceId": 37092,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0
+      ]
+    },
+    {
+      "node": 2,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_41533.json",
+      "materials": [
+        {
+          "name": "M_FX_Fire_Ember_01",
+          "sourceId": 292,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Ember_01_914.png",
+          "color": [
+            0.0,
+            1.0,
+            0.16466069221496582,
+            0.3843137323856354
+          ]
+        }
+      ],
+      "sourceId": 41533,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 3,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_36415.json",
+      "materials": [],
+      "sourceId": 36415,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0
+      ]
+    },
+    {
+      "node": 3,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_38621.json",
+      "materials": [
+        {
+          "name": "M_FX_CurseFire_01",
+          "sourceId": 273,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Fire_01_706.png",
+          "color": [
+            0.0,
+            1.0,
+            0.16466069221496582,
+            0.3843137323856354
+          ]
+        }
+      ],
+      "sourceId": 38621,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 4,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_35451.json",
+      "materials": [],
+      "sourceId": 35451,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "node": 4,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_39813.json",
+      "materials": [
+        {
+          "name": "M_FX_Glow_01_Additive",
+          "sourceId": 266,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/Default-Particle_660.png",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "sourceId": 39813,
+      "builtinMeshId": 10208,
+      "subEmitterIds": []
+    },
+    {
+      "node": 5,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_36236.json",
+      "materials": [],
+      "sourceId": 36236,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0
+      ]
+    },
+    {
+      "node": 5,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_41593.json",
+      "materials": [
+        {
+          "name": "M_FX_Smoke_01",
+          "sourceId": 379,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Smoke_02_891.png",
+          "color": [
+            0.0,
+            1.0,
+            0.16466069221496582,
+            0.3843137323856354
+          ]
+        }
+      ],
+      "sourceId": 41593,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 6,
+      "type": "TrailRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_32377.json",
+      "materials": [
+        {
+          "name": "M_FX_Fire_Trail_01",
+          "sourceId": 297,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_TrailHead_01_862.png",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "sourceId": 32377,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 7,
+      "type": "TrailRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_32440.json",
+      "materials": [
+        {
+          "name": "M_FX_Fire_02 1",
+          "sourceId": 396,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Flare_11_805.png",
+          "color": [
+            0.0,
+            1.0,
+            0.16466069221496582,
+            0.3843137323856354
+          ]
+        }
+      ],
+      "sourceId": 32440,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 8,
+      "type": "TrailRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_32408.json",
+      "materials": [
+        {
+          "name": "M_FX_Curse_Trail_03",
+          "sourceId": 283,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Trail_02_721.png",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "sourceId": 32408,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 9,
+      "type": "TrailRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_32329.json",
+      "materials": [
+        {
+          "name": "M_FX_Curse_Trail_04",
+          "sourceId": 284,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Trail_01_859.png",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "sourceId": 32329,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 10,
+      "type": "TrailRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_32471.json",
+      "materials": [
+        {
+          "name": "M_FX_Curse_Trail_02",
+          "sourceId": 282,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_TrailHead_02_856.png",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "sourceId": 32471,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 11,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_34660.json",
+      "materials": [],
+      "sourceId": 34660,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0
+      ]
+    },
+    {
+      "node": 11,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_39358.json",
+      "materials": [
+        {
+          "name": "M_FX_Runes_Warlock_Cursed_01",
+          "sourceId": 327,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Warlock_Rune_Cursed_01_688.png",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "sourceId": 39358,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 12,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_34036.json",
+      "materials": [],
+      "sourceId": 34036,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0,
+        35677,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35549
+      ]
+    },
+    {
+      "node": 12,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_38213.json",
+      "materials": [],
+      "sourceId": 38213,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 13,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_35677.json",
+      "materials": [],
+      "sourceId": 35677,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0
+      ]
+    },
+    {
+      "node": 13,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_41720.json",
+      "materials": [
+        {
+          "name": "M_FX_Fire_Ember_01",
+          "sourceId": 292,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Ember_01_914.png",
+          "color": [
+            0.0,
+            1.0,
+            0.16466069221496582,
+            0.3843137323856354
+          ]
+        }
+      ],
+      "sourceId": 41720,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 14,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_37195.json",
+      "materials": [],
+      "sourceId": 37195,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0
+      ]
+    },
+    {
+      "node": 14,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_40554.json",
+      "materials": [
+        {
+          "name": "M_FX_Fire_Ember_01",
+          "sourceId": 292,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Ember_01_914.png",
+          "color": [
+            0.0,
+            1.0,
+            0.16466069221496582,
+            0.3843137323856354
+          ]
+        }
+      ],
+      "sourceId": 40554,
+      "builtinMeshId": 0,
+      "subEmitterIds": []
+    },
+    {
+      "node": 15,
+      "type": "ParticleSystem",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_35549.json",
+      "materials": [],
+      "sourceId": 35549,
+      "builtinMeshId": 0,
+      "subEmitterIds": [
+        0
+      ]
+    },
+    {
+      "node": 15,
+      "type": "ParticleSystemRenderer",
+      "path": "Assets/_BlackveilStudy/Art/EnemyMotion/projectile_41084.json",
+      "materials": [
+        {
+          "name": "M_FX_Fire_HitStrike_01",
+          "sourceId": 293,
+          "base": "Assets/_BlackveilStudy/Art/EnemyMotion/T_Hit_02_759.png",
+          "color": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "sourceId": 41084,
+      "builtinMeshId": 10207,
+      "subEmitterIds": []
+    }
+  ],
+  "unresolvedReferences": [
+    {
+      "path": "ParticleSystemRenderer.m_Mesh",
+      "reference": {
+        "m_FileID": 2,
+        "m_PathID": 10208
+      }
+    },
+    {
+      "path": "ParticleSystem.SubModule.subEmitters.*.emitter",
+      "reference": {
+        "m_FileID": 0,
+        "m_PathID": 35677
+      }
+    },
+    {
+      "path": "ParticleSystem.SubModule.subEmitters.*.emitter",
+      "reference": {
+        "m_FileID": 0,
+        "m_PathID": 35549
+      }
+    },
+    {
+      "path": "ParticleSystemRenderer.m_Mesh",
+      "reference": {
+        "m_FileID": 2,
+        "m_PathID": 10207
+      }
+    }
+  ]
+}

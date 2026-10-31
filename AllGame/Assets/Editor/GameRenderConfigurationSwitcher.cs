@@ -51,7 +51,9 @@ public static class GameRenderConfigurationSwitcher
         if (!scene.IsValid() || string.IsNullOrEmpty(scene.path)) return;
         foreach (Game game in Games)
         {
-            if (!string.Equals(scene.path, game.scene, StringComparison.OrdinalIgnoreCase) && !(game.key == "Relink" && scene.path.StartsWith("Assets/_GranblueFantasyRelinkStudy/Scenes/", StringComparison.OrdinalIgnoreCase))) continue;
+            if (!string.Equals(scene.path, game.scene, StringComparison.OrdinalIgnoreCase) &&
+                !(game.key == "Relink" && scene.path.StartsWith("Assets/_GranblueFantasyRelinkStudy/Scenes/", StringComparison.OrdinalIgnoreCase)) &&
+                !(game.key == "Blackveil" && scene.path == "Assets/_BlackveilStudy/Scenes/黑纱掠袭·小怪展示.unity")) continue;
             RenderPipelineAsset expected = game.key == "Cult" ? null :
                 AssetDatabase.LoadAssetAtPath<RenderPipelineAsset>(PipelinePath(game));
             ColorSpace colorSpace = game.key == "Cult" ? ColorSpace.Gamma : ColorSpace.Linear;

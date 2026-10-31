@@ -1,0 +1,155 @@
+{
+  "tool": "rea-agents 6.8.0",
+  "evidenceId": "ev_da84ea85b03fb9f6c28b4694f529d586980b44d3bf3b805c445971b1b9f79740",
+  "assembly": {
+    "byte_length": 3732480,
+    "format": "pe",
+    "path": "D:\\BaiduNetdiskDownload\\Raiders.of.Blackveil.Build.24202833\\Raiders.of.Blackveil.Build.24202833\\RoB_Data\\Managed\\Assembly-CSharp.dll",
+    "sha256": "be19e0e836a0f12dc57edf7cd6f5ad2bdfe9a4e3a50a6be298006c9add00cab9"
+  },
+  "selection": {
+    "type_names": [
+      "RR.Game.Character.NetworkNPCBase",
+      "RR.Game.Enemies.NetworkEnemyBase",
+      "EnemyAbilityBase",
+      "EnemyAbilityMeleeAttack",
+      "EnemyAbilitySpinAttack",
+      "EnemyAbilityRotatingProjectilesAttack",
+      "RR.Game.Character.ProjectileCasterBase"
+    ],
+    "unmatched_type_names": []
+  },
+  "coverage": {
+    "issues": [],
+    "state": "complete"
+  },
+  "methods": [
+    {
+      "type": "EnemyAbilityBase",
+      "method": "ExecuteAbility",
+      "token": "0x060001e3",
+      "cilSha256": null,
+      "instructions": 0
+    },
+    {
+      "type": "EnemyAbilityBase",
+      "method": "SetupPhases",
+      "token": "0x060001e5",
+      "cilSha256": null,
+      "instructions": 0
+    },
+    {
+      "type": "EnemyAbilityMeleeAttack",
+      "method": "SetupPhases",
+      "token": "0x06000397",
+      "cilSha256": "c8e2d227bc1d67650e156312afcddc5263d0fd3c76e961e60a49d86d78dfcf53",
+      "instructions": 201
+    },
+    {
+      "type": "EnemyAbilityMeleeAttack",
+      "method": "ExecuteAbility",
+      "token": "0x0600039b",
+      "cilSha256": "53a6dc08f73cb26d6626f8867ea596f6132b51f8d695236fad9c04a277ab037b",
+      "instructions": 172
+    },
+    {
+      "type": "EnemyAbilityRotatingProjectilesAttack",
+      "method": "SetupPhases",
+      "token": "0x06000464",
+      "cilSha256": "f3f765f16cdccae0e2bc47dc6914b67b89f19bc5f30817073a69c3a4d4bf07bb",
+      "instructions": 34
+    },
+    {
+      "type": "EnemyAbilityRotatingProjectilesAttack",
+      "method": "ExecuteAbility",
+      "token": "0x06000467",
+      "cilSha256": "2a5f7bbd46f520bab31afbd5b27589860812f713984c7119f2d70d60c798b1d7",
+      "instructions": 81
+    },
+    {
+      "type": "EnemyAbilitySpinAttack",
+      "method": "SetupPhases",
+      "token": "0x060004dc",
+      "cilSha256": "afd674061b295d2a29d4917428762e0c13ab4d316fcd69f59f8545864ab011a2",
+      "instructions": 37
+    },
+    {
+      "type": "EnemyAbilitySpinAttack",
+      "method": "ExecuteAbility",
+      "token": "0x060004df",
+      "cilSha256": "ae6db1282a680413f5e7d5f2705b3e95105f51e7e3fd1b5cfc0e2c39972464b7",
+      "instructions": 1
+    },
+    {
+      "type": "EnemyAbilitySpinAttack",
+      "method": "UpdateMovement",
+      "token": "0x060004e1",
+      "cilSha256": "b98f56005c2b09a867fe0172f67575b2cb5f9e9faeaeca6ef66956d6b09af115",
+      "instructions": 77
+    },
+    {
+      "type": "RR.Game.Character.NetworkNPCBase",
+      "method": "UpdateMovement",
+      "token": "0x06002d8a",
+      "cilSha256": "9f3ae89e608254ea2b3384fa00dcae990f3d95a02d169628ae3a1152b8a964d1",
+      "instructions": 527
+    },
+    {
+      "type": "RR.Game.Character.NetworkNPCBase",
+      "method": "TurnTowards",
+      "token": "0x06002d98",
+      "cilSha256": "8826736f47619d13450806cfad272194c146e07cec221219d82c70f51a4ce335",
+      "instructions": 27
+    },
+    {
+      "type": "RR.Game.Character.NetworkNPCBase",
+      "method": "DistanceToTarget",
+      "token": "0x06002d9d",
+      "cilSha256": "78f04558fc72edb1ddc9184eca517fa73e113b8b2fe468d0a9fcbeb65d332169",
+      "instructions": 15
+    },
+    {
+      "type": "RR.Game.Character.NetworkNPCBase",
+      "method": "DistanceToTarget",
+      "token": "0x06002d9e",
+      "cilSha256": "c6b4d20c55a5732679cae6beb0eef11f5e4b224edd00746ed80497106dfb5b01",
+      "instructions": 23
+    },
+    {
+      "type": "RR.Game.Character.ProjectileCasterBase",
+      "method": "FireRotatingProjectile",
+      "token": "0x06002e09",
+      "cilSha256": "fc8d9c18efede6586513a3f9eb2b55e06cb6cf8978c05fe77ef146e42f0ab744",
+      "instructions": 37
+    }
+  ],
+  "limitations": [
+    "Metadata tokens are build-local coordinates and are only meaningful with the reported artifact SHA-256 and MVID.",
+    "CIL instruction anchors are decoded from file-backed method bodies only; no target assembly is loaded or executed.",
+    "Exported types are reported from ExportedType rows as declared; forwarded types are not resolved in their implementing assemblies.",
+    "User strings are the #US literals loaded by ldstr in the inspected method bodies, with their own coverage; instruction anchors and normalized CIL digests keep their build-local tokens.",
+    "Member signatures decode ECMA-335 primitive, class, valuetype, generic instantiation, generic variable, pointer, byref, single-dimension and general array, function pointer including VARARG sentinels, custom modifier, and typed reference forms; class and valuetype operands keep their encoded TypeDefOrRefOrSpec values.",
+    "Types, fields, methods, call edges, field accesses, and user strings cover only the selected declaring types; coverage describes that selection. Edge targets outside it keep their names but are not described."
+  ],
+  "editor": {
+    "evidenceId": "ev_e11e8986e8213d80d7c89a042c87ae374710a5db143b47f3fe068a48ae297f13",
+    "assembly": {
+      "byte_length": 135680,
+      "format": "pe",
+      "path": "D:\\other\\Fork\\AllGameIsMe\\AllGame\\Library\\ScriptAssemblies\\Assembly-CSharp.dll",
+      "sha256": "5d4497f2ee9b2ab23b283ad0047b1ccf4eed71ae800f6b720880238f783a07b6"
+    },
+    "selection": {
+      "type_names": [
+        "BlackveilStudy.Gameplay.RaidEnemyMotion",
+        "BlackveilStudy.Gameplay.RaidEnemyOrbit",
+        "BlackveilStudy.Gameplay.RaidEnemy"
+      ],
+      "unmatched_type_names": []
+    },
+    "coverage": {
+      "issues": [],
+      "state": "complete"
+    }
+  }
+}

@@ -180,6 +180,11 @@ namespace BlackveilStudy.Gameplay
                 Destroy(enemy.gameObject);
             }
             RaidEnemy.Active.Clear();
+            foreach (RaidEnemyOrbit projectile in FindObjectsOfType<RaidEnemyOrbit>())
+            {
+                projectile.gameObject.SetActive(false);
+                Destroy(projectile.gameObject);
+            }
             foreach (RaidProjectile projectile in FindObjectsOfType<RaidProjectile>())
             {
                 projectile.gameObject.SetActive(false);

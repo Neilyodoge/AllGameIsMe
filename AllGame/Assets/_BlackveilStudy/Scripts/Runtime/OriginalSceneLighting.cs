@@ -56,6 +56,7 @@ namespace BlackveilStudy.Gameplay
 
         public void Apply()
         {
+            ReleaseRuntimeMaps();
             int count = sourceLightmaps != null ? sourceLightmaps.Length : 0;
             var maps = new LightmapData[count];
             bool directional = count > 0;
@@ -128,10 +129,15 @@ namespace BlackveilStudy.Gameplay
 
         private void OnDestroy()
         {
+            ReleaseRuntimeMaps();
+        }
+
+        private void ReleaseRuntimeMaps()
+        {
             foreach (Texture2D texture in runtimeMaps)
             {
                 if (texture == null) continue;
-                if (Application.isEditor && Application.isBatchMode)
+                if (!Application.isPlaying || (Application.isEditor && Application.isBatchMode))
                     DestroyImmediate(texture);
                 else Destroy(texture);
             }
