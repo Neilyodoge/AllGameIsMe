@@ -1,0 +1,47 @@
+{
+  "scene": "Assets/_LegoHorizonStudy/Scenes/乐高地平线大冒险·序章森林.unity",
+  "pipeline": "乐高地平线大冒险",
+  "sceneReopened": true,
+  "compileErrors": false,
+  "meshes": 6314,
+  "missingOrError": 0,
+  "terrainColliders": 230,
+  "skinBones": 68,
+  "skinVertices": 35486,
+  "animationClips": 3,
+  "leafEmitters": 3,
+  "leafMeshes": 2,
+  "groundErrorMetres": 0.004379511,
+  "probe": "林间环境反射",
+  "referenceFrameCompared": false,
+  "playTest": {
+    "playingOnEnter": true,
+    "clips": {
+      "待机": {
+        "lengthSec": 12.63,
+        "sampleTimesSec": [
+          0.1,
+          6.3
+        ],
+        "sampledMaxDeltaMetres": 0.9655
+      },
+      "警觉": {
+        "lengthSec": 6.63,
+        "sampleTimesSec": [
+          0.05,
+          0.42
+        ],
+        "sampledMaxDeltaMetres": 0.999
+      },
+      "冲锋": {
+        "lengthSec": 0.34,
+        "sampleTimesSec": [
+          0.05,
+          0.258
+        ],
+        "sampledMaxDeltaMetres": 3.644
+      }
+    },
+    "method": "Unity Play, Animation.Sample, SkinnedMeshRenderer.BakeMesh, every fourth vertex"
+  }
+}

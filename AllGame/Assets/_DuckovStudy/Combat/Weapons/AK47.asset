@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3762854fa85b3c4b93961bca9f98323, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: AK-47
+  sourcePathId: 21822
+  graphic: {fileID: 8034385003092080292, guid: 57a20017793085a4db1802463b956e13, type: 3}
+  muzzleEffect: {fileID: 1958204157703043764, guid: cf1e0113c5651314cbc2bfe867fbf1c9,
+    type: 3}
+  projectileGraphic: {fileID: 7593077203018449925, guid: 7944db4a199fccd4a91df867b52fed48,
+    type: 3}
+  capacity: 30
+  initialReserve: 120
+  damage: 16
+  shotsPerSecond: 10
+  reloadTime: 3
+  bulletSpeed: 118
+  range: 23
+  moveMultiplier: 0.85
+  adsMoveMultiplier: 0.45
+  scatter: 0.301
+  maxScatter: 0.96
+  scatterGrow: 0.261
+  scatterRecover: 0.22
+  scatterFactor: 37.5
+  adsScatter: 0.324
+  adsMaxScatter: 0.945
+  adsScatterFactor: 10.79
+  automatic: 1

@@ -7,6 +7,12 @@
 /Builds/
 /RecoveredArt/
 /RecoveredCode/
+# Risk of Rain 2 source payloads and generated meshes/clips are regenerated locally.
+/Assets/_RiskOfRain2Study/Art/
+/Assets/_RiskOfRain2Study/Source/
+/Assets/_RiskOfRain2Study/OriginalScenes/
+/Assets/_RiskOfRain2Study/Generated/
+/Assets/_RiskOfRain2Study/Commando/
 /Assets/_WayfinderStudy/Art/
 /Assets/_DuckovStudy/Art/
 /Assets/_CultOfTheLambStudy/Art/
@@ -55,3 +61,15 @@ __pycache__/
 /Assets/_GranblueFantasyRelinkStudy/Rendering/*局部环境光_specular.asset.meta
 /Assets/_GranblueFantasyRelinkStudy/Rendering/*原版BRDF.asset
 /Assets/_GranblueFantasyRelinkStudy/Rendering/*原版BRDF.asset.meta
+
+# Reproducible Gujian3 extraction cache.
+/Reconstruction/Gujian3/Work/
+
+# Local Disco Elysium conversion intermediates and Python dependencies.
+/Reconstruction/DiscoElysium/Work/
+
+# Local cooked maps and intermediate LEGO scene data.
+/Reconstruction/LegoHorizon/Work/
+
+# Rebuildable original cabin mesh streams.
+/Reconstruction/Direland/Work/

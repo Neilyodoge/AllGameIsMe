@@ -1,0 +1,141 @@
+{
+  "scene": "Assets/_DuckovStudy/Scenes/逃离鸭科夫·教学关卡.unity",
+  "time": "2026-11-08T21:20:49",
+  "checks": [
+    {
+      "name": "角色引用和原始蒙皮",
+      "passed": true,
+      "detail": "允许源数据中没有权重的两个空骨骼槽"
+    },
+    {
+      "name": "原版动作和持枪状态机",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "原版中文字体已绑定",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "原版枪口爆发粒子实际生成",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "弹壳粒子原网格引用",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "原版光体参数已绑定",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "步行与地面碰撞",
+      "passed": true,
+      "detail": "3.401 米"
+    },
+    {
+      "name": "移动动画正在混合",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "翻滚输入与体力消耗",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "翻滚位移和结束",
+      "passed": true,
+      "detail": "4.611 米"
+    },
+    {
+      "name": "射击扣弹",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "换弹开始",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "换弹中禁止射击",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "换弹时长和弹药守恒",
+      "passed": true,
+      "detail": "弹匣 13 / 储备 119"
+    },
+    {
+      "name": "无遮挡视线",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "弹道命中与敌人死亡",
+      "passed": true,
+      "detail": "命中 2，目标生命 0"
+    },
+    {
+      "name": "尸体搜索只结算一次",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "敌人发现、射击和玩家受伤",
+      "passed": true,
+      "detail": "玩家受击 1 次"
+    },
+    {
+      "name": "近战守卫挥击与伤害窗口",
+      "passed": true,
+      "detail": "伤害延迟 0.12 秒"
+    },
+    {
+      "name": "实体墙阻止角色穿透",
+      "passed": true,
+      "detail": "(484.215, 0.030, 102.574)"
+    },
+    {
+      "name": "墙体弹道测试前玩家存活",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "高速弹道被实体墙截断",
+      "passed": true,
+      "detail": "Col_Prison_Cage4 / 7 次撞墙"
+    },
+    {
+      "name": "E交互打开原版门叶",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "再次交互关闭门叶",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "死亡后禁止移动操作与射击",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "导航已烘焙",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "fixture": "(483.310, 0.070, 96.690)",
+  "direction": "(0.000, 0.000, 1.000)",
+  "passed": true,
+  "projectileHits": 3,
+  "worldImpacts": 22
+}

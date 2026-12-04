@@ -29,7 +29,13 @@ public static class GameRenderConfigurationSwitcher
         new Game("Wayfinder", "寻路者", "Assets/_WayfinderStudy/Scenes/寻路者·初期高地.unity"),
         new Game("Duckov", "逃离鸭科夫", "Assets/_DuckovStudy/Scenes/逃离鸭科夫·教学关卡.unity"),
         new Game("Cult", "咩咩启示录", "Assets/_CultOfTheLambStudy/Scenes/咩咩启示录·家园.unity"),
-        new Game("Relink", "碧蓝幻想Relink", "Assets/_GranblueFantasyRelinkStudy/Scenes/碧蓝幻想Relink·弗尔卡主城.unity")
+        new Game("Relink", "碧蓝幻想Relink", "Assets/_GranblueFantasyRelinkStudy/Scenes/碧蓝幻想Relink·弗尔卡主城.unity"),
+        new Game("RiskOfRain2", "雨中冒险2", "Assets/_RiskOfRain2Study/Scenes/雨中冒险2·地图随机与小怪展示.unity"),
+        new Game("DiscoElysium", "极乐迪斯科", "Assets/_DiscoElysiumStudy/Scenes/极乐迪斯科·褴褛飞旋客房.unity"),
+        new Game("SinkingStar","沉星之序","Assets/_SinkingStarStudy/Scenes/沉星之序·世界地图城门.unity"),
+        new Game("Direland", "Direland 木屋", "Assets/_DirelandStudy/Scenes/荒境·林间木屋.unity"),
+        new Game("LegoHorizon", "乐高地平线大冒险", "Assets/_LegoHorizonStudy/Scenes/乐高地平线大冒险·序章森林.unity"),
+        new Game("Gujian3", "古剑奇谭三", "Assets/_Gujian3Study/Scenes/古剑奇谭三·遗迹与北洛.unity")
     };
 
     static GameRenderConfigurationSwitcher()
@@ -53,10 +59,12 @@ public static class GameRenderConfigurationSwitcher
         {
             if (!string.Equals(scene.path, game.scene, StringComparison.OrdinalIgnoreCase) &&
                 !(game.key == "Relink" && scene.path.StartsWith("Assets/_GranblueFantasyRelinkStudy/Scenes/", StringComparison.OrdinalIgnoreCase)) &&
+                !(game.key == "RiskOfRain2" && scene.path.StartsWith("Assets/_RiskOfRain2Study/Scenes/", StringComparison.OrdinalIgnoreCase)) &&
+                !(game.key == "SinkingStar" && scene.path == "Assets/_SinkingStarStudy/Scenes/沉星之序·材质展厅.unity") &&
                 !(game.key == "Blackveil" && scene.path == "Assets/_BlackveilStudy/Scenes/黑纱掠袭·小怪展示.unity")) continue;
             RenderPipelineAsset expected = game.key == "Cult" ? null :
                 AssetDatabase.LoadAssetAtPath<RenderPipelineAsset>(PipelinePath(game));
-            ColorSpace colorSpace = game.key == "Cult" ? ColorSpace.Gamma : ColorSpace.Linear;
+            ColorSpace colorSpace = (game.key == "Cult" || game.key == "DiscoElysium") ? ColorSpace.Gamma : ColorSpace.Linear;
             if ((game.key != "Cult" && expected == null) ||
                 GraphicsSettings.defaultRenderPipeline != expected ||
                 QualitySettings.renderPipeline != expected ||
@@ -84,6 +92,18 @@ public static class GameRenderConfigurationSwitcher
     public static void SwitchCult() => Switch("Cult", false);
     [MenuItem("游戏渲染/切换/碧蓝幻想Relink")]
     public static void SwitchRelink() => Switch("Relink", false);
+    [MenuItem("游戏渲染/切换/雨中冒险2")]
+    public static void SwitchRiskOfRain2() => Switch("RiskOfRain2", false);
+    [MenuItem("游戏渲染/切换/极乐迪斯科")]
+    public static void SwitchDisco() => Switch("DiscoElysium", false);
+    [MenuItem("游戏渲染/切换/沉星之序")]
+    public static void SwitchSinkingStar() => Switch("SinkingStar", false);
+    [MenuItem("游戏渲染/切换/Direland 木屋")]
+    public static void SwitchDireland() => Switch("Direland", false);
+    [MenuItem("游戏渲染/切换/乐高地平线大冒险")]
+    public static void SwitchLegoHorizon() => Switch("LegoHorizon", false);
+    [MenuItem("游戏渲染/切换/古剑奇谭三")]
+    public static void SwitchGujian3() => Switch("Gujian3", false);
 
     [MenuItem("游戏渲染/生成缺失的独立配置")]
     public static void CreateMissingPresets()
@@ -127,7 +147,7 @@ public static class GameRenderConfigurationSwitcher
         }
         QualitySettings.SetQualityLevel(originalQuality, false);
         GraphicsSettings.defaultRenderPipeline = pipeline;
-        PlayerSettings.colorSpace = key == "Cult" ? ColorSpace.Gamma : ColorSpace.Linear;
+        PlayerSettings.colorSpace = (key == "Cult" || key == "DiscoElysium") ? ColorSpace.Gamma : ColorSpace.Linear;
         EditorPrefs.SetString("AllGameIsMe.LastRenderGame", key);
         AssetDatabase.SaveAssets();
         if (openScene && EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
@@ -160,6 +180,16 @@ public static class GameRenderConfigurationSwitcher
             if (game.key == "Duckov") SetInt(serialized, "m_RenderingMode", 1); // source uses Deferred
             serialized.ApplyModifiedPropertiesWithoutUndo();
             EditorUtility.SetDirty(renderer);
+            if (game.key == "Direland")
+                foreach (var feature in renderer.rendererFeatures)
+                    if (feature && feature.name == "SSAO" && AssetDatabase.GetAssetPath(feature) == rendererPath)
+                    {
+                        var settings = new SerializedObject(feature);
+                        SetFloat(settings, "m_Settings.Intensity", .58f);
+                        SetFloat(settings, "m_Settings.Radius", .19f);
+                        settings.ApplyModifiedPropertiesWithoutUndo();
+                        EditorUtility.SetDirty(feature);
+                    }
         }
         if (game.key == "Duckov") TuneDuckovOcclusion(renderer);
         if (newPipeline)
@@ -169,6 +199,15 @@ public static class GameRenderConfigurationSwitcher
             renderers.arraySize = 1;
             renderers.GetArrayElementAtIndex(0).objectReferenceValue = renderer;
             SetInt(serialized, "m_DefaultRendererIndex", 0);
+            if (game.key == "Direland")
+            {
+                SetFloat(serialized, "m_ShadowDistance", 38f);
+                SetInt(serialized, "m_ShadowCascadeCount", 2);
+                SetInt(serialized, "m_MainLightShadowmapResolution", 2048);
+                SetInt(serialized, "m_AdditionalLightsPerObjectLimit", 6);
+                SetBool(serialized, "m_RequireDepthTexture", true);
+                SetInt(serialized, "m_MSAA", 4);
+            }
             if (game.key == "Duckov")
             {
                 // globalgamemanagers.assets / UniversalRenderPipelineAsset path_id 5150.
@@ -306,3 +345,4 @@ public static class GameRenderConfigurationSwitcher
         }
     }
 }
+

@@ -38,7 +38,7 @@ namespace DuckovStudy
         {
             var scene = EditorSceneManager.OpenScene(ScenePath);
             var roots = scene.GetRootGameObjects();
-            var objects = roots.SelectMany(root => root.GetComponentsInChildren<Transform>(true))
+            var objects = roots.Where(root => root.name != "鸭科夫·角色与战斗").SelectMany(root => root.GetComponentsInChildren<Transform>(true))
                 .Select(transform => transform.gameObject).ToArray();
             var renderers = objects.SelectMany(go => go.GetComponents<MeshRenderer>()).ToArray();
             var terrains = objects.SelectMany(go => go.GetComponents<Terrain>()).ToArray();

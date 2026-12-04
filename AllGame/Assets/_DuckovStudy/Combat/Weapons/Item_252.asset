@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3762854fa85b3c4b93961bca9f98323, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  displayName: AK-74
+  sourcePathId: 84116
+  graphic: {fileID: 3072321353130676681, guid: 4af097aebd5d50b4f88e0ee87bb0382b, type: 3}
+  muzzleEffect: {fileID: 1958204157703043764, guid: cf1e0113c5651314cbc2bfe867fbf1c9,
+    type: 3}
+  projectileGraphic: {fileID: 7593077203018449925, guid: 7944db4a199fccd4a91df867b52fed48,
+    type: 3}
+  capacity: 30
+  initialReserve: 120
+  damage: 12
+  shotsPerSecond: 12
+  reloadTime: 2.7
+  bulletSpeed: 83
+  range: 21.5
+  moveMultiplier: 0.95
+  adsMoveMultiplier: 0.55
+  scatter: 0.4
+  maxScatter: 0.933
+  scatterGrow: 0.333
+  scatterRecover: 0.2
+  scatterFactor: 18
+  adsScatter: 0.356
+  adsMaxScatter: 0.881
+  adsScatterFactor: 11.24
+  automatic: 1

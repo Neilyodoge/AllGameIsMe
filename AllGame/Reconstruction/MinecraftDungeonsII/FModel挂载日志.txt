@@ -1,0 +1,18 @@
+game presets containing Dungeon/Minecraft: 
+provider=CUE4Parse version preset UE5.6
+Initialize: mounted=0 unloaded=3 files=0 requiredKeyIds=1 suppliedKeys=0
+  unmounted PakFileReader Name=Dungeons-Windows.pak IsEncrypted=True FileCount=0 HasDirectoryIndex=True
+  unmounted IoStoreReader Name=Dungeons-Windows.utoc IsEncrypted=True FileCount=0 HasDirectoryIndex=True
+  unmounted IoStoreReader Name=global.utoc IsEncrypted=False FileCount=0 HasDirectoryIndex=False
+Calling official method: FModel.ViewModels.CUE4ParseViewModel.LoadVfs
+[10:35:16 INF] Project:  | Mounted: 0/3 | AES: 0/1 | Files: x0
+FModel.LoadVfs(empty): mounted=0 unloaded=3 files=0 requiredKeyIds=1 suppliedKeys=0
+  unmounted PakFileReader Name=Dungeons-Windows.pak IsEncrypted=True FileCount=0 HasDirectoryIndex=True
+  unmounted IoStoreReader Name=Dungeons-Windows.utoc IsEncrypted=True FileCount=0 HasDirectoryIndex=True
+  unmounted IoStoreReader Name=global.utoc IsEncrypted=False FileCount=0 HasDirectoryIndex=False
+explicit normal Mount() with no keys: 0
+Final: mounted=0 unloaded=3 files=0 requiredKeyIds=1 suppliedKeys=0
+  unmounted PakFileReader Name=Dungeons-Windows.pak IsEncrypted=True FileCount=0 HasDirectoryIndex=True
+  unmounted IoStoreReader Name=Dungeons-Windows.utoc IsEncrypted=True FileCount=0 HasDirectoryIndex=True
+  unmounted IoStoreReader Name=global.utoc IsEncrypted=False FileCount=0 HasDirectoryIndex=False
+visible map paths=0

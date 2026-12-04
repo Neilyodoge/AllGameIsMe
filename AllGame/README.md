@@ -1,12 +1,54 @@
 # AllGameIsMe / 本地游戏美术学习工程
 
-这是一个用于**本地美术研究**的 Unity 工程。当前分别研究 *Raiders of Blackveil*、*Wayfinder*、*Escape from Duckov*、*Cult of the Lamb* 与 *Granblue Fantasy Relink*。提取出的第三方资源与反编译代码仅用于个人学习、对照和实验；请勿将其当作自有素材发布或分发。
+这是一个用于**本地美术研究**的 Unity 工程。当前分别研究 *Raiders of Blackveil*、*Wayfinder*、*Escape from Duckov*、*Cult of the Lamb*、*Granblue Fantasy Relink* 、*Risk of Rain 2*、*古剑奇谭三*、*极乐迪斯科*、*乐高地平线大冒险* 与 *Direland*。提取出的第三方资源与反编译代码仅用于个人学习、对照和实验；请勿将其当作自有素材发布或分发。
 
 **复刻目标：**每个纳入范围的游戏场景都使用该游戏的原版美术资源，按参考游戏逐场景 1:1 还原布局、物件与机关、材质、烘焙光照、雾和后期、镜头、遮挡及可走区域。只有同视角画面和实际行走、碰撞对照通过，才算该场景完成；导出场景 prefab 或通过流程测试只是中间结果。视频与过场动画除外。持续规则见 `.cursor/rules/original-art-1to1.mdc`。
 
+## 沉星之序：材质与纹理展厅
+
+在 Unity 打开 [沉星之序·材质展厅](Assets/_SinkingStarStudy/Scenes/沉星之序·材质展厅.unity)。一个连续展区按材质合并成 560 组，收录 3,412 张原版贴图和 1,630 个可切换的材质变体。左侧看着色效果，右侧对照基础色、混合遮罩、法线及染色图。在 **工具 → 沉星之序 → 材质展厅导航** 切换或搜索；选中输入图可查看原尺寸。[展台实拍](Reconstruction/OrderOfTheSinkingStar/材质同组展台.jpg) · [颜色来源和浏览说明](Assets/_SinkingStarStudy/README.md)。
+
+## 沉星之序：世界地图城门
+
+打开 [沉星之序·世界地图城门.unity](Assets/_SinkingStarStudy/Scenes/沉星之序·世界地图城门.unity)，可检查原版地图的局部摆放、围栏、木桥和门符。[早期固定视角对照](Reconstruction/OrderOfTheSinkingStar/compare.jpg) · [来源及还原范围](Assets/_SinkingStarStudy/README.md)。
+
 ## 一键切换游戏渲染配置
 
-Unity 菜单 `游戏渲染 > 打开切换窗口` 提供五个游戏的按钮；也可直接用 `游戏渲染 > 切换/...`。窗口另有“切换并打开场景”按钮。黑纱掠袭、寻路者、逃离鸭科夫各有独立的 URP 管线和 Renderer 资产，位于 `Assets/_RenderingProfiles/<游戏>/`；咩咩启示录切到原版内置管线及 Gamma 色彩空间。切换时同时更新 Graphics 默认管线和全部质量档。直接打开已登记的游戏场景也会自动应用对应配置。切换游戏无需手改 Project Settings。黑纱掠袭与寻路者的独立管线目前从工程 High Fidelity 设置派生，尚需按各自原版画面对照调校。
+Unity 菜单 `游戏渲染 > 打开切换窗口` 提供十个游戏的按钮；也可直接用 `游戏渲染 > 切换/...`。窗口另有“切换并打开场景”按钮。各游戏的独立 URP 管线和 Renderer 位于 `Assets/_RenderingProfiles/<游戏>/`；咩咩启示录使用内置管线与 Gamma；极乐迪斯科使用独立 URP 与 Gamma。切换时同时更新 Graphics 默认管线和全部质量档。直接打开已登记的游戏场景也会自动应用对应配置。切换游戏无需手改 Project Settings。独立配置仍需按各自原版画面对照调校。
+
+## Direland：林间木屋（官方实机近似）
+
+打开 [荒境·林间木屋](Assets/_DirelandStudy/Scenes/荒境·林间木屋.unity)。依据公开的木屋画面在 Unity 内重新搭建，使用自制模型与独立 RenderData，可走动、上下楼梯、开门和与旅商交谈。此项按要求制作近似版，非原版资产提取。详见 [操作与配置](Assets/_DirelandStudy/README.md)。
+
+## 乐高地平线大冒险：序章森林与宽头兽
+
+打开 [乐高地平线大冒险·序章森林](Assets/_LegoHorizonStudy/Scenes/乐高地平线大冒险·序章森林.unity)。原版序章第三个房间包含雪林、积木桥、水面、远景和宽头兽。Play 后按 **1 / 2 / 3** 切换动作，**Tab** 切换观察机位。独立 URP、逐砖改色、源数据和还原边界见 [关卡说明](Assets/_LegoHorizonStudy/README.md)。
+
+## 极乐迪斯科：褴褛飞旋二楼客房与哈里
+
+打开 [极乐迪斯科·褴褛飞旋客房.unity](Assets/_DiscoElysiumStudy/Scenes/极乐迪斯科·褴褛飞旋客房.unity)，按 Play 看哈里的原版待机。客房使用从游戏虚拟纹理恢复的四块原画、逐像素高度和室内光场；前景窗玻璃、吊扇与散落衣物按二楼布局摆放。独立渲染配置随场景切换。可查看 [Editor 预览](Reconstruction/DiscoElysium/Preview/褴褛飞旋客房.jpg) 或 [角色与来源说明](Assets/_DiscoElysiumStudy/README.md)。这是固定开局时段的场景展示，不含对话或行走，尚未做原版同镜头 1:1 对照。
+
+## 古剑奇谭三：北洛与原版遗迹场景（2026-11-18）
+
+打开 [古剑奇谭三·遗迹与北洛.unity](Assets/_Gujian3Study/Scenes/古剑奇谭三·遗迹与北洛.unity)。本轮恢复北洛默认原版角色、骨骼与蒙皮，以及 m02 地图的 1488 个静态实例、原 LOD、贴图、28 盏灯和 5 处 HDR 反射探针。独立渲染配置已接入“游戏渲染”工具。Play 后按住右键使用 WASD/Q/E 观察，F 看角色，Tab 看全景，Home 回到初始镜头。
+
+北洛与遗迹的 430 个模型材质已使用[古剑三专用 Shader](Assets/_Gujian3Study/Documentation/shader-restore.md)，可查看[同镜头材质对比](Reconstruction/Gujian3/Preview/材质还原对比.jpg)。当前为原资源研究场景；角色尚未播放原版 Havok 动作，PopcornFX 和 Yebis 后期仍未完整转换，未通过原版同镜头 1:1 验收。入口、来源和具体差异见 [古剑三说明](Assets/_Gujian3Study/README.md)。后台验证，仅 Editor 查看。
+
+## 雨中冒险2：突击队员射击训练（2026-11-08）
+
+打开 [雨中冒险2·突击队员射击训练.unity](Assets/_RiskOfRain2Study/Scenes/雨中冒险2·突击队员射击训练.unity)，按 Play 后点击 Game 画面。使用原版突击队员、双枪、18 段动作和远方栖木地图；前方甲虫作为固定木桩，有枪口／弹道／命中特效、受击闪光、伤害数字和击倒后自动重置。WASD 移动，鼠标转向，左键连射，空格跳跃，左 Ctrl 奔跑，左 Shift 翻滚，R 重置，Esc 释放鼠标。
+
+18 段动作完成 90 次原生 AssetBundle 与重建曲线采样对照，位置最大误差约 `2.4e-7` 米，旋转误差为 0；后台 Play 的 14 项移动、跳跃、翻滚、射击、木桩重置和遮挡检查通过。原生粒子／纹理已恢复，特效着色器为 URP 适配；未接入 Wwise 音效、完整技能、装备和多人系统。当前是可玩的 3C 射击训练，未进行原版同镜头画面 1:1 验收。入口、来源与重建说明见 [雨中冒险2说明](Assets/_RiskOfRain2Study/README.md)。
+
+## 雨中冒险2：地图随机与三种小怪（2026-11-02）
+
+打开 [雨中冒险2·地图随机与小怪展示.unity](Assets/_RiskOfRain2Study/Scenes/雨中冒险2·地图随机与小怪展示.unity)，或菜单 `雨中冒险2 > 打开展示场景`，按 Play。中文面板可以换布局种子、跳到桥梁／下层门观察位，以及切换甲虫、蜥蜴、小精灵的出场、移动、攻击、受击、死亡和重置。按住右键用 WASD 飞行，Q/E 升降，Shift 加速，Tab 隐藏面板。只在 Editor 查看，不打包。
+
+选取原版 `blackbeach`（远方栖木），保留 4,706 个源物件的层级与变换，恢复 2,346 个静态渲染器、330 个碰撞体和 1,722 个 LODGroup。地图使用原版预设开关组合，包括柱体、桥梁、下层门与祭坛；桥梁的 OnEnableEvent 外部引用也已恢复。**原游戏先选择手工场景，再随机布局开关和 Director 节点布置，不是逐块拼接地形。**本展示实现开关随机，保留 737 个地面节点和 1,578 个空中节点供研究；没有实现完整 Director 刷怪与宝箱投放。
+
+三种小怪均使用原版蒙皮和默认皮肤，提取了甲虫 19、蜥蜴 24、小精灵 8 个骨骼动画片段，共 51 个；独立 prefab 位于 `Assets/_RiskOfRain2Study/Prefabs/`，重建的展示 Animator 位于 `Generated/Animations/`。1024 个种子与原版 RNG 程序集核对通过，覆盖 64 种开关组合；51 段动画完成 459 次蒙皮采样，运行模式下 29 项状态切换检查通过。
+
+独立 `RiskOfRain2` 渲染配置已接入切换工具，保留源灯光、贴图、法线和三向地形纹理，另有原关卡 RampFog 参数的 URP 适配。**当前交付是地图随机与动画研究场景，尚未完成原版视觉 1:1 对照。**原版分层动画混合、Root Motion／命中曲线、粒子和小精灵火焰、部分自定义材质及场景动态角色仍未恢复。来源、重建命令、具体差异见 [雨中冒险2说明](Assets/_RiskOfRain2Study/README.md)。
 
 ## 碧蓝幻想 Relink：初始甲板与弗尔卡主城
 
@@ -26,19 +68,22 @@ Unity 菜单 `游戏渲染 > 打开切换窗口` 提供五个游戏的按钮；�
 
 当前场景中未恢复原版材质与 Shader 的 964 个源网格渲染器暂时关闭，以免产生粉色缺材质网格；这些网格、部分动态物件与特效、原版镜头和玩法运行时行为仍需恢复及对照。Editor 静态截图与资源引用检查通过，并不代表视觉或玩法已经 1:1 完成。
 
-## 逃离鸭科夫：初始教学关卡
+## 逃离鸭科夫：教学关卡、角色与战斗
 
-本轮仅处理**一张初始可玩教学关卡，不制作角色**。原版安装目录为 `D:\game\steam\steamapps\common\Escape from Duckov`。根据原版 `globalgamemanagers` 中的 BuildSettings，选择 `level23`（`Assets/Scenes/Level_Guide/Level_Guide_1.unity`），同时恢复其配套 `level25`（`Level_Guide_Main.unity`）的全局场景内容。开场 Prologue、后续地图、角色与过场动画不在本轮范围内。
+在已有 `Level_Guide_1`（level23）与 `Level_Guide_Main`（level25）上补充角色、战斗和独立渲染。本机来源是 `D:\game\steam\steamapps\common\Escape from Duckov\Duckov_Data`，版本 2.3.30；保持原地图层级和资源映射，直接 Editor 查看，不打包。
 
-- Unity Editor 中直接打开 `Assets/_DuckovStudy/Scenes/逃离鸭科夫·教学关卡.unity`。地图与全局设置各有一个原版层级 prefab：`OriginalScenes/Resources/OriginalScenes/level23.prefab`、`level25.prefab`。不打包。
-- `Tools/extract_duckov_initial.py` 直接从原版 Unity 数据中选择性导出 204 个环境网格、152 张贴图和 105 个材质，排除了原关卡内两处玩家鸭头网格引用；源文件名与 `path_id`、逐物件层级和变换保存在 `Assets/_DuckovStudy/OriginalScenes/Manifests/`。原版地形高度、3 个地表图层与权重贴图另存于 `OriginalScenes/SourceData/Terrains/`。
-- 隔离 Unity 工程后台重建结果：地图 3,764 个物件、1,940 个网格渲染器、27 盏灯、2,319 个原版碰撞体；全局场景另有 81 个物件和 8 个网格渲染器。两段构建报告均为 0 个结构问题。合并场景审计为 1,948 个网格渲染器、1 块地形、0 个缺失网格；详情见 `Assets/_DuckovStudy/Documentation/`，预览图在 `Logs/DuckovBuild/逃离鸭科夫教学关卡.png`。
+- 入口：`Assets/_DuckovStudy/Scenes/逃离鸭科夫·教学关卡.unity`，打开后按 Play。
+- 操作：WASD 移动，Shift 奔跑，空格翻滚，左键射击，右键瞄准，R 换弹，1/2 切枪，E 开门或搜索倒下的守卫，回车重新开始。
+- 原版玩家骨架与鸭身、脸部组件、武器、白大褂和眼镜已组装为 prefab；恢复 10 段动作资产，接入四向移动、翻滚、右臂持枪和近战动画。场景增加 5 名原教学守卫（2 持枪、2 近战、1 武装守卫）。
+- 战斗按原版参数重写移动、体力、射速、伤害、弹容、换弹、散布、子弹飞行和敌人警戒；包含碰撞、寻路、受伤死亡、门交互与简化尸体补给。原剧情区域在运行时变为触发器的初始化也已恢复。
+- 原地图统计仍为 1,948 个网格渲染器、27 盏灯、2,319 个碰撞体和 1 块地形；角色另在 `鸭科夫·角色与战斗` 根节点下，不混入地图数量审计。
+- 独立 Deferred URP、原版早晨室内参数、20° 镜头、LUT、Bloom、ACES、调色与景深；镜头跟随角色并跟焦。`SodaSurface` 重写原材质输入，补齐 DepthNormalsOnly，使 Deferred 下的景深与遮蔽取得正确深度。使用“游戏渲染”菜单切换对应游戏配置。
 
-**渲染恢复：**原版 `level25` 的 20° 主镜头、启用的 TopDownVolume 镜头臂（俯角 80°、方位角 -30°、距离 53）、早晨室内光照，以及 `sharedassets0.assets/178` 的全局后期数值已用于 Editor 场景。原版 `LUT_VisionX` 从 `sharedassets0.assets/36` 单独提取并绑定；其导入关闭 sRGB 与 mipmap。后期配置保存在 `Assets/_DuckovStudy/Rendering/鸭科夫·原版全局后期.asset`。镜头焦点按场景目标距离计算，以替代原版 Cinemachine 运行时跟焦。来源细节见 `Assets/_DuckovStudy/Documentation/render_source.md`。
+重新选择性提取角色资源：先安装 `Reconstruction/Duckov/requirements.txt` 到 `Temp/DuckovWork/PythonDeps`，再运行 `python Reconstruction/Duckov/export_combat.py`。该脚本直接读取原版文件，不依赖临时 probe 数据；Unity 菜单 `鸭科夫/恢复角色、战斗与专用渲染` 生成资源并保存场景。现有地图沿用已导出的 Manifests 和 SourceData，旧 Tools 脚本本轮不恢复。来源原始数据留在被忽略的 `Art/CombatSource`，生成资产在 `Combat/`。
 
-**尚未达到 1:1 的部分：**原版 `SodaLit` 自定义材质当前用保留原贴图和染色参数的 Simple Lit 显示；43 个 `ZeroPoint` 程序化光体暂设为透明；两个 `CloudShadow` 渲染器的运行时材质仍缺。原版 Renderer 的 HBAO、描边、雾战等自定义通道以及粒子、天气/昼夜运行逻辑尚未移植。当前静态镜头不包含玩家跟随；画面还未与原版同状态同视角截图核对，因此不能标记为 1:1 完成。中文场景名和游戏内中文约定适用 `.cursor/rules/chinese-game-presentation.mdc`。
+验证入口是运行模式下 `鸭科夫/静默验证角色与战斗（运行模式）`，会临时移动测试角色，结束后退出 Play 恢复站位。结果在 `Documentation/combat_playmode_audit.json`。资源来源、还原差异和渲染细节见 `Assets/_DuckovStudy/Documentation/combat_restore.md` 与 `render_source.md`。
 
-重做本地资源时运行 `python Tools/extract_duckov_initial.py` 与 `python Tools/extract_duckov_render_lut.py`，再在隔离工程调用 `DuckovStudy.BuildDuckovOriginalScenes.BuildInitial`；`Tools/sync_duckov_validation.py` 用于在当前工程与隔离工程之间同步验证产物。`Assets/_DuckovStudy/Art/` 中的原版导出资源由 `.gitignore` 排除，仅保存在本机学习工程内。后台静默验证入口为 `ValidateGameRenderConfigurations.Run`；最后一次报告在 `Logs/DuckovBuild/render_validation.txt`，画面预览在 `Logs/DuckovBuild/逃离鸭科夫教学关卡.png`，无打包产物。
+**尚未通过 1:1 验收：**没有原版同镜头截图对照；MagicBlend 的持枪叠加、死亡表现和 HUD 为简化实现，未接入完整背包、任务、装备词条和原版音效。43 个原光体已接入 SodaSurface，其他材质尚未覆盖；CloudShadow、FogOfWar 和部分自定义渲染通道仍缺，HBAO 用 SSAO 近似。当前是原版资源支持的教学战斗研究版本，不代表完整游戏已复刻。
 
 ## Wayfinder 局部提取
 

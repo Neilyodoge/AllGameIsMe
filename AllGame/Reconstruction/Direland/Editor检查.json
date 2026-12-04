@@ -1,0 +1,66 @@
+{
+  "scene": "Assets/_DirelandStudy/Scenes/荒境·林间木屋.unity",
+  "sceneReopened": true,
+  "editorPlaying": false,
+  "compileErrors": false,
+  "meshRenderers": 43,
+  "invalidMeshOrMaterial": 0,
+  "statsBoxColliders": 44,
+  "playerSpawn": "(1.220, 0.018, 1.410)",
+  "rendererData": "Assets/_RenderingProfiles/Direland/Direland-Renderer.asset",
+  "rendererIsDedicated": true,
+  "ssaoStrength": 0.58,
+  "ssaoRadius": 0.19,
+  "volume": "Assets/_DirelandStudy/Rendering/木屋·暮色调色.asset",
+  "anchorsPresent": true,
+  "movementChecks": {
+    "method": "Unity Play, CabinTraveller.MoveStep and CharacterController collisions, scene units in metres",
+    "clearPathDisplacement": 1.096667,
+    "stairTopY": 1.7,
+    "afterDescentY": 0.028,
+    "closedBedroomDoorStopZ": 3.523,
+    "openBedroomDoorAngleDeg": -94,
+    "passedBedroomDoorZ": 5.481333,
+    "outerThresholdStopZ": -0.233,
+    "merchantInteraction": "已显示中文对话",
+    "chineseFontGlyphsChecked": true
+  },
+  "visualPatchMedianSRGB": {
+    "地板": {
+      "reference": [
+        91,
+        77,
+        80
+      ],
+      "unity": [
+        93,
+        79,
+        81
+      ]
+    },
+    "后墙": {
+      "reference": [
+        80,
+        54,
+        52
+      ],
+      "unity": [
+        78,
+        56,
+        58
+      ]
+    },
+    "床罩": {
+      "reference": [
+        56,
+        97,
+        90
+      ],
+      "unity": [
+        56,
+        100,
+        94
+      ]
+    }
+  }
+}

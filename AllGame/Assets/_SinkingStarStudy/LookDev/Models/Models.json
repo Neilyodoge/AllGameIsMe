@@ -1,0 +1,368 @@
+{
+ "models": [
+  {
+   "mesh": "GAME_SKIP_Lilypad_A",
+   "label": "跳石荷叶 A",
+   "family": "skip_lilypad",
+   "parts": [
+    {
+     "name": "GAME_SKIP_Lilypad_A",
+     "base": "skip_lilypad_DIFFR.png",
+     "normal": "skip_lilypad-normal.png",
+     "mask": "skip_lilypad_TintMask.png",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.09176299721002579,
+      0.5256879925727844,
+      0.03004699945449829
+     ],
+     "b": [
+      1.0,
+      0.704541027545929,
+      0.2120569944381714
+     ],
+     "src": "城门地图实例"
+    }
+   ]
+  },
+  {
+   "mesh": "GAME_SKIP_Lilypad_B",
+   "label": "跳石荷叶 B",
+   "family": "skip_lilypad_b",
+   "parts": [
+    {
+     "name": "GAME_SKIP_Lilypad_B",
+     "base": "skip_lilypad_B_DIFFR.png",
+     "normal": "skip_lilypad_B-normal.png",
+     "mask": "skip_lilypad_B_TintMask.png",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.09176299721002579,
+      0.5256879925727844,
+      0.03004699945449829
+     ],
+     "b": [
+      1.0,
+      0.704541027545929,
+      0.2120569944381714
+     ],
+     "src": "借用原版同系列 A 的颜色"
+    }
+   ]
+  },
+  {
+   "mesh": "GAME_SKIP_Lilypad_C",
+   "label": "跳石荷叶 C",
+   "family": "skip_lilypad_c",
+   "parts": [
+    {
+     "name": "GAME_SKIP_Lilypad_C",
+     "base": "skip_lilypad_C_DIFFR.png",
+     "normal": "skip_lilypad_C-normal.png",
+     "mask": "skip_lilypad_C_TintMask.png",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.09176299721002579,
+      0.5256879925727844,
+      0.03004699945449829
+     ],
+     "b": [
+      1.0,
+      0.704541027545929,
+      0.2120569944381714
+     ],
+     "src": "借用原版同系列 A 的颜色"
+    }
+   ]
+  },
+  {
+   "mesh": "GAME_SKIP_Lilypad_D",
+   "label": "跳石荷叶 D",
+   "family": "skip_lilypad_d",
+   "parts": [
+    {
+     "name": "GAME_SKIP_Lilypad_D",
+     "base": "skip_lilypad_D_DIFFR.png",
+     "normal": "skip_lilypad_D-normal.png",
+     "mask": "skip_lilypad_D_TintMap.png",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.09176299721002579,
+      0.5256879925727844,
+      0.03004699945449829
+     ],
+     "b": [
+      1.0,
+      0.704541027545929,
+      0.2120569944381714
+     ],
+     "src": "借用原版同系列 A 的颜色"
+    }
+   ]
+  },
+  {
+   "mesh": "FOL_SWAM_Aquatic_Lotus_Flower_A",
+   "label": "水生莲花",
+   "family": "fol_swam_aquatic_waterlily_flower-a",
+   "parts": [
+    {
+     "name": "FOL_SWAM_Aquatic_Lotus_Flower_BB",
+     "base": "FOL_SWAM_Aquatic_Waterlily_Flower-A-diffuse.png",
+     "normal": "",
+     "mask": "",
+     "opacity": "",
+     "oc": 3,
+     "mc": 0,
+     "a": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "b": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "原版材质参数"
+    }
+   ]
+  },
+  {
+   "mesh": "FOL_SWAM_Aquatic_Lotus_Leaf_B",
+   "label": "荷叶丛",
+   "family": "fol_swam_aquatic_waterlily_leaf-a",
+   "parts": [
+    {
+     "name": "FOL_SWAM_Aquatic_Lotus_Leaf_BB",
+     "base": "FOL_SWAM_Aquatic_Waterlily_Leaf-A-diffuse.png",
+     "normal": "",
+     "mask": "",
+     "opacity": "FOL_SWAM_Aquatic_Waterlily_Leaf-A-diffuse.png",
+     "oc": 3,
+     "mc": 0,
+     "a": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "b": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "原版材质参数"
+    }
+   ]
+  },
+  {
+   "mesh": "GAME_SKIP_Stone_A",
+   "label": "覆叶跳石 A",
+   "family": "skipping_stone_fol_a",
+   "parts": [
+    {
+     "name": "Skipping_Stone_A",
+     "base": "GAME_SKIP_Stone_B-diffuse.png",
+     "normal": "GAME_SKIP_Stone_B-normal.png",
+     "mask": "",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.66,
+      0.71,
+      0.76
+     ],
+     "b": [
+      0.66,
+      0.71,
+      0.76
+     ],
+     "src": "展厅估色 · 无实例色"
+    },
+    {
+     "name": "Skipping_Stone_Fol_A",
+     "base": "Skipping_Stone_Fol_A-diffuse.png",
+     "normal": "",
+     "mask": "",
+     "opacity": "Skipping_Stone_Fol_A-opacity.png",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "b": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "原版材质参数"
+    }
+   ]
+  },
+  {
+   "mesh": "GAME_SKIP_Stone_B",
+   "label": "覆叶跳石 B",
+   "family": "skipping_stone_fol_b",
+   "parts": [
+    {
+     "name": "Skipping_Stone_B",
+     "base": "GAME_SKIP_Stone_A-diffuse.png",
+     "normal": "GAME_SKIP_Stone_A-normal.png",
+     "mask": "",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.66,
+      0.71,
+      0.76
+     ],
+     "b": [
+      0.66,
+      0.71,
+      0.76
+     ],
+     "src": "展厅估色 · 无实例色"
+    },
+    {
+     "name": "Skipping_Stone_Fol_B",
+     "base": "Skipping_Stone_Fol_B-diffuse.png",
+     "normal": "",
+     "mask": "",
+     "opacity": "Skipping_Stone_Fol_B-opacity.png",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "b": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "原版材质参数"
+    }
+   ]
+  },
+  {
+   "mesh": "TER_DET_Boulder_A",
+   "label": "散落岩块",
+   "family": "base_rock_a",
+   "parts": [
+    {
+     "name": "Base_Rock_A",
+     "base": "Base_Rock_A-DIFFR.png",
+     "normal": "Base_Rock_A-normal.png",
+     "mask": "",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.6434891819953918,
+      0.40531906485557556,
+      0.25205379724502563
+     ],
+     "b": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "城门地图实例"
+    }
+   ]
+  },
+  {
+   "mesh": "TER_Cliff_Boulder_C",
+   "label": "峭壁岩块",
+   "family": "disp_sharp_a",
+   "parts": [
+    {
+     "name": "DISP_RockCraggy_B_PBR",
+     "base": "DISP_Sharp_A-DIFFR.png",
+     "normal": "DISP_Sharp_A-NORMAL.png",
+     "mask": "",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.25107815861701965,
+      0.3507213294506073,
+      0.19624070823192596
+     ],
+     "b": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "城门地图实例"
+    }
+   ]
+  },
+  {
+   "mesh": "GAME_PROM_Boulder_A",
+   "label": "机关巨石",
+   "family": "game_prom_boulder_a",
+   "parts": [
+    {
+     "name": "Boulder_A",
+     "base": "GAME_PROM_Boulder_A_DIFFR.png",
+     "normal": "GAME_PROM_Boulder_A-normal.png",
+     "mask": "GAME_PROM_Boulder_A_Mask.png",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.6032170057296753,
+      0.13096599280834198,
+      0.03784799948334694
+     ],
+     "b": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "原版实例：GAME_PROM_Boulder_B"
+    }
+   ]
+  },
+  {
+   "mesh": "STAT_Lotus_H",
+   "label": "石雕莲花",
+   "family": "stat_lotus",
+   "parts": [
+    {
+     "name": "STAT_Lotus",
+     "base": "STAT_Lotus-diffuse.png",
+     "normal": "Fish_Part_A-normal.png",
+     "mask": "",
+     "opacity": "",
+     "oc": 0,
+     "mc": 0,
+     "a": [
+      0.8248444199562073,
+      0.7314258813858032,
+      0.634872555732727
+     ],
+     "b": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "src": "城门地图实例"
+    }
+   ]
+  }
+ ]
+}
