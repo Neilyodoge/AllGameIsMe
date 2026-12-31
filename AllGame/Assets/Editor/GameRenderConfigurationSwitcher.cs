@@ -35,7 +35,8 @@ public static class GameRenderConfigurationSwitcher
         new Game("SinkingStar","沉星之序","Assets/_SinkingStarStudy/Scenes/沉星之序·世界地图城门.unity"),
         new Game("Direland", "Direland 木屋", "Assets/_DirelandStudy/Scenes/荒境·林间木屋.unity"),
         new Game("LegoHorizon", "乐高地平线大冒险", "Assets/_LegoHorizonStudy/Scenes/乐高地平线大冒险·序章森林.unity"),
-        new Game("Gujian3", "古剑奇谭三", "Assets/_Gujian3Study/Scenes/古剑奇谭三·遗迹与北洛.unity")
+        new Game("Gujian3", "古剑奇谭三", "Assets/_Gujian3Study/Scenes/古剑奇谭三·遗迹与北洛.unity"),
+        new Game("Planet", "星布谷地", "Assets/_PlanetStudy/Scenes/星布谷地·当前帧还原.unity")
     };
 
     static GameRenderConfigurationSwitcher()
@@ -104,6 +105,8 @@ public static class GameRenderConfigurationSwitcher
     public static void SwitchLegoHorizon() => Switch("LegoHorizon", false);
     [MenuItem("游戏渲染/切换/古剑奇谭三")]
     public static void SwitchGujian3() => Switch("Gujian3", false);
+    [MenuItem("游戏渲染/切换/星布谷地")]
+    public static void SwitchPlanet() => Switch("Planet", false);
 
     [MenuItem("游戏渲染/生成缺失的独立配置")]
     public static void CreateMissingPresets()

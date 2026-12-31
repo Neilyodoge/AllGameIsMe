@@ -258,3 +258,9 @@ $managed = Join-Path $data 'Managed'
 ```
 
 `RecoveredArt/summary.json` 记录全量导出结果：2,494 张 `Texture2D`、1,141 张 `Sprite`、2,159 个 `Mesh`，失败 0 项；另有 11 个零尺寸动态字体纹理和 34 个无可导出几何的运行时网格被跳过。全量导出不是原始 Unity 工程的完整还原，不能恢复原项目文件结构、Shader Graph、FMOD 音频工程或所有 prefab 的行为。`RecoveredArt/` 和 `RecoveredCode/` 已被 Git 忽略，仅保留在本机。
+
+## Git 获取工程资源
+
+源码、ProjectSettings、Packages、场景、Prefab 及其引用的原始模型、贴图、动画和独立渲染资源保留在仓库。超大模型、动画和源数据使用 Git LFS；克隆后请运行 `git lfs install` 和 `git lfs pull`，再用 Unity 打开 AllGame。
+
+Library、Temp、Logs、UserSettings、工具 bin/obj、打包输出及本地完整提取缓存不上传。未被场景或 Prefab 引用的巨型导出副本继续留在本机；实际引用的美术资产及 .meta 已纳入版本控制。

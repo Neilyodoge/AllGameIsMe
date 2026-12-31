@@ -1,0 +1,1141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1102 &-6809633152584983179
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Rest
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 0}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!319 &-6143163188253439776
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LeftArm
+  m_Mask: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  m_Elements:
+  - m_Path: mdlCommandoDualies
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.l/IKArmPole.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.l/IKArmPole.l/IKArmPole.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.r/IKArmPole.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.r/IKArmPole.r/IKArmPole.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l/calf.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l/calf.l/foot.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l/calf.l/foot.l/toe.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l/calf.l/foot.l/toe.l/toe.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r/calf.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r/calf.r/foot.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r/calf.r/foot.r/toe.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r/calf.r/foot.r/toe.r/toe.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/head
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/head/head_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/head/Hurtbox
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1.1.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1.1.l/finger1.2.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1.1.l/finger1.2.l/finger1.3.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1.1.l/finger1.2.l/finger1.3.l/finger1.3.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1IKBender.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1IKBender.l/finger1IKTarget.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1IKBender.l/finger1IKTarget.l/finger1IKTarget.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2.1.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2.1.l/finger2.2.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2.1.l/finger2.2.l/finger2.3.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2.1.l/finger2.2.l/finger2.3.l/finger2.3.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2IKBender.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2IKBender.l/finger2IKTarget.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2IKBender.l/finger2IKTarget.l/finger2IKTarget.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3.1.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3.1.l/finger3.2.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3.1.l/finger3.2.l/finger3.3.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3.1.l/finger3.2.l/finger3.3.l/finger3.3.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3IKBender.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3IKBender.l/finger3IKTarget.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3IKBender.l/finger3IKTarget.l/finger3IKTarget.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4.1.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4.1.l/finger4.2.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4.1.l/finger4.2.l/finger4.3.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4.1.l/finger4.2.l/finger4.3.l/finger4.3.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4IKBender.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4IKBender.l/finger4IKTarget.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4IKBender.l/finger4IKTarget.l/finger4IKTarget.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/gun.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/GunMesh.001
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/MuzzleLeft
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/CommandoReloadFX
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/CommandoReloadFX/SwingTrail,
+      Distortion
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/CommandoReloadFX/SwingTrail
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumb.1.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumb.1.l/thumb.2.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumb.1.l/thumb.2.l/thumb.2.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumbIKBender.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumbIKBender.l/thumbIKTarget.l
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumbIKBender.l/thumbIKTarget.l/thumbIKTarget.l_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1.1.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1.1.r/finger1.2.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1.1.r/finger1.2.r/finger1.3.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1.1.r/finger1.2.r/finger1.3.r/finger1.3.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1IKBender.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1IKBender.r/finger1IKTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1IKBender.r/finger1IKTarget.r/finger1IKTarget.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2.1.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2.1.r/finger2.2.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2.1.r/finger2.2.r/finger2.3.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2.1.r/finger2.2.r/finger2.3.r/finger2.3.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2IKBender.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2IKBender.r/finger2IKTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2IKBender.r/finger2IKTarget.r/finger2IKTarget.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3.1.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3.1.r/finger3.2.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3.1.r/finger3.2.r/finger3.3.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3.1.r/finger3.2.r/finger3.3.r/finger3.3.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3IKBender.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3IKBender.r/finger3IKTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3IKBender.r/finger3IKTarget.r/finger3IKTarget.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4.1.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4.1.r/finger4.2.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4.1.r/finger4.2.r/finger4.3.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4.1.r/finger4.2.r/finger4.3.r/finger4.3.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4IKBender.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4IKBender.r/finger4IKTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4IKBender.r/finger4IKTarget.r/finger4IKTarget.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/gun.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/GunMesh
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/MuzzleRight
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/CommandoReloadFX
+      (1)
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/CommandoReloadFX
+      (1)/SwingTrail, Distortion
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/CommandoReloadFX
+      (1)/SwingTrail
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumb.1.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumb.1.r/thumb.2.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumb.1.r/thumb.2.r/thumb.2.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumbIKBender.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumbIKBender.r/thumbIKTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumbIKBender.r/thumbIKTarget.r/thumbIKTarget.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/LeftJet
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/RightJet
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/Point Light,
+      Left
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/Point Light,
+      Right
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.l/IKLegPole.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.l/IKLegPole.l/IKLegPole.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.r/IKLegPole.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.r/IKLegPole.r/IKLegPole.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/MuzzleCenter
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoMesh
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/TempHurtbox
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/FocusPoint
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/FocusPoint/CameraPosition
+    m_Weight: 0
+--- !u!1107 &-6112578455565150943
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RightFire
+  m_ChildStates:
+  - serializedVersion: 1
+    m_State: {fileID: -6809633152584983179}
+    m_Position: {x: 200, y: 0, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: 4388365429059960283}
+    m_Position: {x: 235, y: 65, z: 0}
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: -6809633152584983179}
+--- !u!1102 &-5346247073695706437
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RollForward
+  m_Speed: 1.875
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: c97053917f49f3b4d8c07596a4901d8f, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!319 &-5251291691357330451
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RightArm
+  m_Mask: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  m_Elements:
+  - m_Path: mdlCommandoDualies
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.l/IKArmPole.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.l/IKArmPole.l/IKArmPole.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.r/IKArmPole.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/IKArmTarget.r/IKArmPole.r/IKArmPole.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l/calf.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l/calf.l/foot.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l/calf.l/foot.l/toe.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.l/calf.l/foot.l/toe.l/toe.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r/calf.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r/calf.r/foot.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r/calf.r/foot.r/toe.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/pelvis/thigh.r/calf.r/foot.r/toe.r/toe.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/head
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/head/head_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/head/Hurtbox
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1.1.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1.1.l/finger1.2.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1.1.l/finger1.2.l/finger1.3.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1.1.l/finger1.2.l/finger1.3.l/finger1.3.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1IKBender.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1IKBender.l/finger1IKTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger1IKBender.l/finger1IKTarget.l/finger1IKTarget.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2.1.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2.1.l/finger2.2.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2.1.l/finger2.2.l/finger2.3.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2.1.l/finger2.2.l/finger2.3.l/finger2.3.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2IKBender.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2IKBender.l/finger2IKTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger2IKBender.l/finger2IKTarget.l/finger2IKTarget.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3.1.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3.1.l/finger3.2.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3.1.l/finger3.2.l/finger3.3.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3.1.l/finger3.2.l/finger3.3.l/finger3.3.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3IKBender.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3IKBender.l/finger3IKTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger3IKBender.l/finger3IKTarget.l/finger3IKTarget.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4.1.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4.1.l/finger4.2.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4.1.l/finger4.2.l/finger4.3.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4.1.l/finger4.2.l/finger4.3.l/finger4.3.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4IKBender.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4IKBender.l/finger4IKTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/finger4IKBender.l/finger4IKTarget.l/finger4IKTarget.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/gun.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/GunMesh.001
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/MuzzleLeft
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/CommandoReloadFX
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/CommandoReloadFX/SwingTrail,
+      Distortion
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/gun.l/CommandoReloadFX/SwingTrail
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumb.1.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumb.1.l/thumb.2.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumb.1.l/thumb.2.l/thumb.2.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumbIKBender.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumbIKBender.l/thumbIKTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/hand.l/thumbIKBender.l/thumbIKTarget.l/thumbIKTarget.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1.1.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1.1.r/finger1.2.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1.1.r/finger1.2.r/finger1.3.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1.1.r/finger1.2.r/finger1.3.r/finger1.3.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1IKBender.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1IKBender.r/finger1IKTarget.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger1IKBender.r/finger1IKTarget.r/finger1IKTarget.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2.1.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2.1.r/finger2.2.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2.1.r/finger2.2.r/finger2.3.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2.1.r/finger2.2.r/finger2.3.r/finger2.3.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2IKBender.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2IKBender.r/finger2IKTarget.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger2IKBender.r/finger2IKTarget.r/finger2IKTarget.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3.1.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3.1.r/finger3.2.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3.1.r/finger3.2.r/finger3.3.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3.1.r/finger3.2.r/finger3.3.r/finger3.3.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3IKBender.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3IKBender.r/finger3IKTarget.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger3IKBender.r/finger3IKTarget.r/finger3IKTarget.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4.1.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4.1.r/finger4.2.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4.1.r/finger4.2.r/finger4.3.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4.1.r/finger4.2.r/finger4.3.r/finger4.3.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4IKBender.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4IKBender.r/finger4IKTarget.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/finger4IKBender.r/finger4IKTarget.r/finger4IKTarget.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/gun.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/GunMesh
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/MuzzleRight
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/CommandoReloadFX
+      (1)
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/CommandoReloadFX
+      (1)/SwingTrail, Distortion
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/gun.r/CommandoReloadFX
+      (1)/SwingTrail
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumb.1.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumb.1.r/thumb.2.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumb.1.r/thumb.2.r/thumb.2.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumbIKBender.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumbIKBender.r/thumbIKTarget.r
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/hand.r/thumbIKBender.r/thumbIKTarget.r/thumbIKTarget.r_end
+    m_Weight: 1
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/LeftJet
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/RightJet
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/Point Light,
+      Left
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/base/stomach/chest/Point Light,
+      Right
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.l/IKLegPole.l
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.l/IKLegPole.l/IKLegPole.l_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.r/IKLegPole.r
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/ROOT/IKLegTarget.r/IKLegPole.r/IKLegPole.r_end
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoArmature/MuzzleCenter
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/CommandoMesh
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/TempHurtbox
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/FocusPoint
+    m_Weight: 0
+  - m_Path: mdlCommandoDualies/FocusPoint/CameraPosition
+    m_Weight: 0
+--- !u!1107 &-4921730748594258571
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "\u57FA\u7840\u79FB\u52A8"
+  m_ChildStates:
+  - serializedVersion: 1
+    m_State: {fileID: 2823345533783826629}
+    m_Position: {x: 200, y: 0, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: 2199805017936378043}
+    m_Position: {x: 235, y: 65, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: 2147029612245103223}
+    m_Position: {x: 270, y: 130, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: 7897243820536302216}
+    m_Position: {x: 305, y: 195, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: -2799581342356075173}
+    m_Position: {x: 340, y: 260, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: -5346247073695706437}
+    m_Position: {x: 375, y: 325, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: -275674677870095670}
+    m_Position: {x: 410, y: 390, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: 5981051093561303932}
+    m_Position: {x: 445, y: 455, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: 6102832681074975831}
+    m_Position: {x: 480, y: 520, z: 0}
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: 2823345533783826629}
+--- !u!1102 &-3901571697590219853
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Rest
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 0}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!206 &-3811405374406284505
+BlendTree:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "\u539F\u7248\u56DB\u5411\u79FB\u52A8"
+  m_Childs:
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: f592a0992fe7d934f8ca4c214b58084a, type: 2}
+    m_Threshold: 0
+    m_Position: {x: 0, y: 0}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Blend
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: a83980502c317284a93cb99cfc57291d, type: 2}
+    m_Threshold: 0
+    m_Position: {x: 0, y: 1}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Blend
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: c72c5eb958a18504e99fc8df997ad54b, type: 2}
+    m_Threshold: 0
+    m_Position: {x: 0, y: -1}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Blend
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: f34bcc7bd04b06841897ee0bf2fe1f52, type: 2}
+    m_Threshold: 0
+    m_Position: {x: -1, y: 0}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Blend
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 7400000, guid: 2394be8faf926a647ad7d668c976452c, type: 2}
+    m_Threshold: 0
+    m_Position: {x: 1, y: 0}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Blend
+    m_Mirror: 0
+  m_BlendParameter: MoveX
+  m_BlendParameterY: MoveY
+  m_MinThreshold: 0
+  m_MaxThreshold: 1
+  m_UseAutomaticThresholds: 0
+  m_NormalizedBlendValues: 0
+  m_BlendType: 2
+--- !u!1107 &-3168618647516409846
+AnimatorStateMachine:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LeftFire
+  m_ChildStates:
+  - serializedVersion: 1
+    m_State: {fileID: -3901571697590219853}
+    m_Position: {x: 200, y: 0, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: 3633397558668075846}
+    m_Position: {x: 235, y: 65, z: 0}
+  m_ChildStateMachines: []
+  m_AnyStateTransitions: []
+  m_EntryTransitions: []
+  m_StateMachineTransitions: {}
+  m_StateMachineBehaviours: []
+  m_AnyStatePosition: {x: 50, y: 20, z: 0}
+  m_EntryPosition: {x: 50, y: 120, z: 0}
+  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
+  m_DefaultState: {fileID: -3901571697590219853}
+--- !u!1102 &-2799581342356075173
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AirDown
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: 633deb27f96ef9541b4c3713f1306897, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1102 &-275674677870095670
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RollBackward
+  m_Speed: 1.875
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: 4025bc00316a1ab4b8e3cce0e8a3620c, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!91 &9100000
+AnimatorController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "\u7A81\u51FB\u961F\u5458"
+  serializedVersion: 5
+  m_AnimatorParameters:
+  - m_Name: MoveX
+    m_Type: 1
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+    m_Controller: {fileID: 9100000}
+  - m_Name: MoveY
+    m_Type: 1
+    m_DefaultFloat: 0
+    m_DefaultInt: 0
+    m_DefaultBool: 0
+    m_Controller: {fileID: 9100000}
+  m_AnimatorLayers:
+  - serializedVersion: 5
+    m_Name: Body
+    m_StateMachine: {fileID: -4921730748594258571}
+    m_Mask: {fileID: 0}
+    m_Motions: []
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: -1
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: LeftArm
+    m_StateMachine: {fileID: -3168618647516409846}
+    m_Mask: {fileID: -6143163188253439776}
+    m_Motions: []
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: -1
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+  - serializedVersion: 5
+    m_Name: RightArm
+    m_StateMachine: {fileID: -6112578455565150943}
+    m_Mask: {fileID: -5251291691357330451}
+    m_Motions: []
+    m_Behaviours: []
+    m_BlendingMode: 0
+    m_SyncedLayerIndex: -1
+    m_DefaultWeight: 1
+    m_IKPass: 0
+    m_SyncedLayerAffectsTiming: 0
+    m_Controller: {fileID: 9100000}
+--- !u!1102 &2147029612245103223
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Jump
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: 22fe1499529d04945b4e46ce6ded6a57, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1102 &2199805017936378043
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sprint
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: a272b61de53ad324b884cd2e4ab28f3e, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1101 &2429291667930729292
+AnimatorStateTransition:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_Conditions: []
+  m_DstStateMachine: {fileID: 0}
+  m_DstState: {fileID: -3901571697590219853}
+  m_Solo: 0
+  m_Mute: 0
+  m_IsExit: 0
+  serializedVersion: 3
+  m_TransitionDuration: 0.035
+  m_TransitionOffset: 0
+  m_ExitTime: 1
+  m_HasExitTime: 1
+  m_HasFixedDuration: 1
+  m_InterruptionSource: 0
+  m_OrderedInterruption: 1
+  m_CanTransitionToSelf: 1
+--- !u!1101 &2470032190231544342
+AnimatorStateTransition:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_Conditions: []
+  m_DstStateMachine: {fileID: 0}
+  m_DstState: {fileID: -6809633152584983179}
+  m_Solo: 0
+  m_Mute: 0
+  m_IsExit: 0
+  serializedVersion: 3
+  m_TransitionDuration: 0.035
+  m_TransitionOffset: 0
+  m_ExitTime: 1
+  m_HasExitTime: 1
+  m_HasFixedDuration: 1
+  m_InterruptionSource: 0
+  m_OrderedInterruption: 1
+  m_CanTransitionToSelf: 1
+--- !u!1102 &2823345533783826629
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Move
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: -3811405374406284505}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1102 &3633397558668075846
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FireLeft
+  m_Speed: 5.333333
+  m_CycleOffset: 0
+  m_Transitions:
+  - {fileID: 2429291667930729292}
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: c687cc16ff79e4d499553846f1ee64f2, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1102 &4388365429059960283
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FireRight
+  m_Speed: 5.333333
+  m_CycleOffset: 0
+  m_Transitions:
+  - {fileID: 2470032190231544342}
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: a1109f004da69ab4b99ad24086cfc17a, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1102 &5981051093561303932
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RollLeft
+  m_Speed: 1.875
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: b3bf3cfa3ec70744ba8fdd4d813e0c24, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1102 &6102832681074975831
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: RollRight
+  m_Speed: 1.875
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: 765185b7f2b253c46bb1086e4a2f5858, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1102 &7897243820536302216
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AirUp
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: d60ae0af1161f1a4b82d9fd225e6a57b, type: 2}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 

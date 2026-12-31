@@ -73,3 +73,11 @@ __pycache__/
 
 # Rebuildable original cabin mesh streams.
 /Reconstruction/Direland/Work/
+
+# Uploads retain required Assets and exclude local generated output.
+*.log
+**/bin/
+**/obj/
+**/__pycache__/
+**/.vs/
+**/.idea/
